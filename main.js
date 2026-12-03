@@ -9,6 +9,16 @@
     return '<span class="w" style="animation-delay:' + (300 + i * 45) + 'ms">' + w + '</span>';
   }).join(' ');
 
+  /* Language menu: the globe opens the list; the choice is remembered for the next visit. */
+  var lb = document.querySelector('.lang__b'), lm = document.querySelector('.lang__m');
+  function langMenu(open) { lm.hidden = !open; lb.setAttribute('aria-expanded', String(open)); }
+  lb.addEventListener('click', function (e) { e.stopPropagation(); langMenu(lm.hidden); });
+  document.addEventListener('click', function () { langMenu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') langMenu(false); });
+  $('a', lm).forEach(function (a) {
+    a.addEventListener('click', function () { try { localStorage.setItem('lang', a.dataset.lang); } catch (x) {} });
+  });
+
   /* One class, many ways of learning: 24 students leave the same point, each on a path of their own. */
   var fan = document.getElementById('fan');
   if (fan) {
