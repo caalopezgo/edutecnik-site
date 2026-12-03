@@ -32,7 +32,12 @@ small{font:500 12px 'Inter Tight',sans-serif;color:var(--ink6);border:1px dashed
 .header__end{margin-left:auto;display:flex;align-items:center;gap:18px}
 .lang{display:flex;font-size:14px;color:var(--ink6)}.lang a{padding:8px 6px}.lang a[aria-current]{color:var(--ink);font-weight:600}
 /* hero */
-.hero{padding-top:clamp(36px,6vw,76px);display:grid;grid-template-columns:1.75fr 1fr;gap:32px 48px;align-items:end}
+.hero{padding-top:clamp(36px,6vw,76px)}
+.hero__side{margin-top:clamp(22px,2.6vw,34px);max-width:40em}
+.voice{border-left:2px solid var(--ai-l);padding:2px 0 2px 20px}
+.voice__who{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--ai);margin-bottom:6px}.voice__who .dot{margin:0}
+.voice__t{display:block;font:400 clamp(20px,1.9vw,24px)/1.42 var(--serif);color:var(--ink7);text-wrap:pretty}
+.w{display:inline-block;animation:word .5s ease-out both}@keyframes word{from{opacity:0;filter:blur(3px)}}
 .stage{grid-column:1/-1;margin-top:20px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .stage__top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 24px;border-bottom:1px solid var(--s3);font-size:15px}
 .stage__course span{color:var(--ink6);margin-left:8px}
@@ -136,7 +141,7 @@ dl>div{padding:22px 0;border-top:1px solid var(--line)}dt{font-weight:600}dd{col
 .js .prop b{opacity:0;transition:opacity .6s 1.4s}.js .in .prop b{opacity:1}
 .js .ln path{stroke-dashoffset:1;transition:stroke-dashoffset 1.6s var(--ease) .3s}.js .in .ln path{stroke-dashoffset:0}
 .js .u path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1s var(--ease) .3s}.js .in .u path{stroke-dashoffset:0}
-@media(max-width:900px){.nav{display:none}.hero,.grade,.trust,.start__in{grid-template-columns:1fr}.trust h2{position:static}
+@media(max-width:900px){.nav{display:none}.grade,.trust,.start__in{grid-template-columns:1fr}.trust h2{position:static}
 .thread{display:none}.step{grid-template-columns:1fr;gap:24px}.step:nth-of-type(even) .step__t{order:0}
 .stage__body{grid-template-columns:1fr}.work{border-right:0;border-bottom:1px solid var(--s3)}
 .talk{grid-template-columns:1fr}.talk__tabs{border-right:0;border-bottom:1px solid var(--line);flex-direction:row}.talk__tabs button{padding:14px 12px;border-bottom:0;font-size:15px}.talk__tabs span{font-size:13px}}

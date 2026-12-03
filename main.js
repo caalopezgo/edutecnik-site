@@ -3,6 +3,12 @@
   var $ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* Edutecnik's first words write themselves in, as in the app. */
+  var vt = document.querySelector('.voice__t');
+  if (vt && !reduced) vt.innerHTML = vt.textContent.split(' ').map(function (w, i) {
+    return '<span class="w" style="animation-delay:' + (300 + i * 45) + 'ms">' + w + '</span>';
+  }).join(' ');
+
   /* The teacher grades Ana; Edutecnik proposes the same level for those who wrote the same, then the class. */
   var stage = document.getElementById('stage');
   var box = document.getElementById('people');
