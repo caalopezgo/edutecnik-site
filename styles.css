@@ -273,3 +273,6 @@ em[data-m~=hl]{background:linear-gradient(rgba(184,234,224,.8),rgba(184,234,224,
 .demo{padding-top:clamp(40px,6vw,80px)}
 .demo .stage{margin-top:0}
 @media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.fan{max-height:300px;order:-1;margin-bottom:-10px}}
+.dash{background:#008573;color:#fff}.dash h2{color:#fff}.dash .lead{color:#d6f5ee}
+.dash .tile{border-color:transparent;box-shadow:0 24px 48px -30px rgba(0,40,30,.6)}
+.dash__soon{color:#d6f5ee}.dash__soon small{color:#d6f5ee;border-color:rgba(255,255,255,.45)}
