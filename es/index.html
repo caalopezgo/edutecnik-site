@@ -24,8 +24,8 @@
 <script>document.documentElement.className += ' js';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
-<link rel="stylesheet" href="/styles.css?v=13">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+<link rel="stylesheet" href="/styles.css?v=14">
 </head>
 <body>
 <a class="skip" href="#main">Ir al contenido</a>
@@ -155,6 +155,29 @@
   </div>
 </section>
 
+<section class="sheet wrap" id="hoja">
+  <div class="sheet__t">
+    <h2>Su trabajo,<br><em>leído</em></h2>
+    <p class="lead">Edutecnik lee la hoja escrita a mano, marca dónde está la evidencia de cada criterio y te explica por qué propone cada nivel. Tú revisas, cambias lo que quieras y decides.</p>
+  </div>
+  <div class="sheet__in">
+    <figure class="paper" aria-label="Trabajo escrito a mano por Sofía L., con marcas">
+      <div class="paper__head"><span>Sofía L.</span><span>Historia · 7.º B</span></div>
+      <p class="paper__q">¿Por qué cayó Roma? Usa al menos una fuente.</p>
+      <p class="paper__a">Roma cayó por varias razones. La principal fue <mark class="m" data-c="1"><b>1</b>la crisis económica: el ejército costaba demasiado y subieron los impuestos</mark>. La gente estaba <s>cansada</s> molesta y <mark class="m" data-c="2"><b>2</b>muchos ya no querían pagar</mark>. También <mark class="m" data-c="1">llegaron los pueblos bárbaros por la frontera</mark>. <mark class="m m--miss" data-c="3"><b>3</b>Como dice el libro</mark>, era un imperio muy grande y difícil de cuidar.</p>
+    </figure>
+    <div class="read">
+      <p class="read__who"><span class="dot" aria-hidden="true"></span>Lo que leí</p>
+      <ol class="crit">
+        <li class="lvc-s" data-c="1" tabindex="0"><span class="n">1</span><div><p><b>Identifica causas</b><i>Satisfactorio</i></p><p>Nombra dos causas distintas: la crisis económica y las invasiones.</p></div></li>
+        <li class="lvc-p" data-c="2" tabindex="0"><span class="n">2</span><div><p><b>Explica cómo influyen</b><i>Parcialmente</i></p><p>Dice que la gente no quería pagar, pero no explica por qué eso debilitó al imperio.</p></div></li>
+        <li class="lvc-nc" data-c="3" tabindex="0"><span class="n">3</span><div><p><b>Usa fuentes como evidencia</b><i>No cumple</i></p><p>Menciona «el libro», pero no dice cuál ni qué dato usa. La consigna pide una fuente.</p></div></li>
+      </ol>
+      <div class="fb2"><span class="k">Comentario propuesto para Sofía · lo puedes editar</span><p>Explicaste bien una causa. Ahora sostenla: busca en la lectura 2 un dato sobre los impuestos y úsalo como prueba.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="idea wrap">
   <p class="idea__t" id="idea">En una clase grande, un profesor llega a conocer bien a unos cuantos estudiantes. De los demás conoce la nota. Pero cada trabajo entregado cuenta mucho más: cómo razonó esa persona, dónde se perdió y qué está lista para intentar. Edutecnik lee todo eso, para que puedas enseñarle a cada uno.</p>
 </section>
@@ -232,9 +255,11 @@
     <p>Cuando duda, te lo dice y te muestra por qué. Ninguna nota cuenta hasta que tú la guardas.</p>
   </div>
   <div class="gt" aria-hidden="true">
-    <div class="gt__h"><span></span><span>Aplica</span><span>Justifica</span><span>Comunica</span></div>
-    <div id="rows" data-l="Sobresal.|Satisf.|Parcial." data-d="¿Satisf. o Parcial.?"></div>
-    <p class="gt__k"><span class="ink">Lo que decidiste tú</span><span class="gr">Lo que propone Edutecnik</span></p>
+    <p class="gt__c">Criterio: <b>Argumenta con evidencia</b></p>
+    <p class="gt__g ink">1 · Calificas tú</p>
+    <ul class="mine"><li style="--d:0"><span>Ana M.</span><i>Satisfactorio</i></li><li style="--d:1"><span>Daniel R.</span><i>Satisfactorio</i></li><li style="--d:2"><span>Juliana P.</span><i>Sobresaliente</i></li><li style="--d:3"><span>Philip O.</span><i>Parcialmente</i></li><li style="--d:4"><span>Wei L.</span><i>Sobresaliente</i></li></ul>
+    <p class="gt__g">2 · Edutecnik propone el resto. Donde duda, te pregunta</p>
+    <ul><li style="--d:6"><span>Nicol S.</span><i>Satisfactorio</i></li><li style="--d:7"><span>Omar H.</span><i class="doubt">¿Satisfactorio o Parcialmente?<small>Usa una fuente, pero no la explica</small></i></li><li style="--d:8"><span>Clara T.</span><i>Sobresaliente</i></li><li style="--d:9"><span>Sara S.</span><i>Parcialmente</i></li></ul>
   </div>
 </section>
 
@@ -263,6 +288,6 @@
 </div></section>
 </main>
 <footer class="wrap footer"><a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a><span>© 2026 Edutecnik. Los datos de esta página son ejemplos.</span></footer>
-<script src="/main.js?v=13" defer></script>
+<script src="/main.js?v=14" defer></script>
 </body>
 </html>

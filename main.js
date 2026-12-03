@@ -94,19 +94,21 @@
     });
   });
 
-  /* Five papers in the teacher's ink, the rest proposed in grey, one doubt. */
-  var rows = document.getElementById('rows'), L = rows.dataset.l.split('|');
-  var data = [['Ana M.', 2, 2, 1], ['Daniel R.', 1, 2, 1], ['Juliana P.', 0, 0, 0], ['Philip O.', 2, 1, 2], ['Wei L.', 0, 1, 0],
-    ['Nicol S.', 1, 1, 1], ['Omar H.', 1, 'd', 1], ['Clara T.', 0, 0, 1], ['Sara S.', 2, 2, 2]];
-  var n = 0;
-  rows.innerHTML = data.map(function (r, i) {
-    return '<div class="gt__r' + (i < 5 ? ' mine' : '') + '"><span>' + r[0] + '</span>' + r.slice(1).map(function (v) {
-      return '<i style="--d:' + (n++) + '"' + (v === 'd' ? ' class="doubt">' + rows.dataset.d : '>' + L[v]) + '</i>';
-    }).join('') + '</div>';
-  }).join('');
+  /* The page, read: a criterion and its marks light up together. */
+  var sheetIn = document.querySelector('.sheet__in');
+  function hot(c) {
+    sheetIn.classList.toggle('focus', !!c);
+    $('[data-c]', sheetIn).forEach(function (el) { el.classList.toggle('hot', el.dataset.c === c); });
+  }
+  $('[data-c]', sheetIn).forEach(function (el) {
+    el.addEventListener('mouseenter', function () { hot(el.dataset.c); });
+    el.addEventListener('mouseleave', function () { hot(null); });
+    el.addEventListener('focus', function () { hot(el.dataset.c); });
+    el.addEventListener('blur', function () { hot(null); });
+  });
 
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold: 0.25 });
-  $('.viz, .gt, .trust h2').forEach(function (el) { io.observe(el); });
+  $('.viz, .gt, .paper, .trust h2').forEach(function (el) { io.observe(el); });
 })();

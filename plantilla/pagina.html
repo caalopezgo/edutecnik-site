@@ -24,8 +24,8 @@
 <script>document.documentElement.className += ' js';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
-<link rel="stylesheet" href="/styles.css?v=13">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+<link rel="stylesheet" href="/styles.css?v=14">
 </head>
 <body>
 <a class="skip" href="#main">[[Ir al contenido||Skip to content]]</a>
@@ -155,6 +155,29 @@
   </div>
 </section>
 
+<section class="sheet wrap" id="hoja">
+  <div class="sheet__t">
+    <h2>[[Su trabajo,<br><em>leído</em>||Their work,<br><em>read</em>]]</h2>
+    <p class="lead">[[Edutecnik lee la hoja escrita a mano, marca dónde está la evidencia de cada criterio y te explica por qué propone cada nivel. Tú revisas, cambias lo que quieras y decides.||Edutecnik reads the handwritten page, marks where the evidence for each criterion is, and explains why it proposes each level. You review it, change whatever you want, and decide.]]</p>
+  </div>
+  <div class="sheet__in">
+    <figure class="paper" aria-label="[[Trabajo escrito a mano por Sofía L., con marcas||Handwritten work by Sofía L., with marks]]">
+      <div class="paper__head"><span>Sofía L.</span><span>[[Historia · 7.º B||History · Grade 7B]]</span></div>
+      <p class="paper__q">[[¿Por qué cayó Roma? Usa al menos una fuente.||Why did Rome fall? Use at least one source.]]</p>
+      <p class="paper__a">[[Roma cayó por varias razones. La principal fue <mark class="m" data-c="1"><b>1</b>la crisis económica: el ejército costaba demasiado y subieron los impuestos</mark>. La gente estaba <s>cansada</s> molesta y <mark class="m" data-c="2"><b>2</b>muchos ya no querían pagar</mark>. También <mark class="m" data-c="1">llegaron los pueblos bárbaros por la frontera</mark>. <mark class="m m--miss" data-c="3"><b>3</b>Como dice el libro</mark>, era un imperio muy grande y difícil de cuidar.||Rome fell for several reasons. The main one was <mark class="m" data-c="1"><b>1</b>the economic crisis: the army cost too much and taxes went up</mark>. People were <s>tired</s> angry and <mark class="m" data-c="2"><b>2</b>many did not want to pay anymore</mark>. Also <mark class="m" data-c="1">the barbarian peoples came across the border</mark>. <mark class="m m--miss" data-c="3"><b>3</b>As the book says</mark>, it was a very big empire and hard to look after.]]</p>
+    </figure>
+    <div class="read">
+      <p class="read__who"><span class="dot" aria-hidden="true"></span>[[Lo que leí||What I read]]</p>
+      <ol class="crit">
+        <li class="lvc-s" data-c="1" tabindex="0"><span class="n">1</span><div><p><b>[[Identifica causas||Identifies causes]]</b><i>[[Satisfactorio||Satisfactory]]</i></p><p>[[Nombra dos causas distintas: la crisis económica y las invasiones.||Names two different causes: the economic crisis and the invasions.]]</p></div></li>
+        <li class="lvc-p" data-c="2" tabindex="0"><span class="n">2</span><div><p><b>[[Explica cómo influyen||Explains how they mattered]]</b><i>[[Parcialmente||Partially]]</i></p><p>[[Dice que la gente no quería pagar, pero no explica por qué eso debilitó al imperio.||Says people did not want to pay, but not why that weakened the empire.]]</p></div></li>
+        <li class="lvc-nc" data-c="3" tabindex="0"><span class="n">3</span><div><p><b>[[Usa fuentes como evidencia||Uses sources as evidence]]</b><i>[[No cumple||Not met]]</i></p><p>[[Menciona «el libro», pero no dice cuál ni qué dato usa. La consigna pide una fuente.||Mentions “the book”, but not which one or what fact it uses. The task asks for a source.]]</p></div></li>
+      </ol>
+      <div class="fb2"><span class="k">[[Comentario propuesto para Sofía · lo puedes editar||Proposed comment for Sofía · you can edit it]]</span><p>[[Explicaste bien una causa. Ahora sostenla: busca en la lectura 2 un dato sobre los impuestos y úsalo como prueba.||You explained one cause well. Now back it up: find a fact about taxes in reading 2 and use it as evidence.]]</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="idea wrap">
   <p class="idea__t" id="idea">[[En una clase grande, un profesor llega a conocer bien a unos cuantos estudiantes. De los demás conoce la nota. Pero cada trabajo entregado cuenta mucho más: cómo razonó esa persona, dónde se perdió y qué está lista para intentar. Edutecnik lee todo eso, para que puedas enseñarle a cada uno.||In a large class, an instructor gets to know a few students well. The rest are known by their grade. But every paper handed in says much more: how that person reasoned, where they got lost, and what they are ready to try. Edutecnik reads all of it, so you can teach each one.]]</p>
 </section>
@@ -232,9 +255,11 @@
     <p>[[Cuando duda, te lo dice y te muestra por qué. Ninguna nota cuenta hasta que tú la guardas.||When it is unsure, it says so and shows you why. No grade counts until you save it.]]</p>
   </div>
   <div class="gt" aria-hidden="true">
-    <div class="gt__h"><span></span><span>[[Aplica||Applies]]</span><span>[[Justifica||Justifies]]</span><span>[[Comunica||Communicates]]</span></div>
-    <div id="rows" data-l="[[Sobresal.|Satisf.|Parcial.||Outst.|Satisf.|Partial]]" data-d="[[¿Satisf. o Parcial.?||Satisf. or Partial?]]"></div>
-    <p class="gt__k"><span class="ink">[[Lo que decidiste tú||What you decided]]</span><span class="gr">[[Lo que propone Edutecnik||What Edutecnik proposes]]</span></p>
+    <p class="gt__c">[[Criterio: <b>Argumenta con evidencia</b>||Criterion: <b>Argues with evidence</b>]]</p>
+    <p class="gt__g ink">[[1 · Calificas tú||1 · You grade]]</p>
+    <ul class="mine"><li style="--d:0"><span>Ana M.</span><i>[[Satisfactorio||Satisfactory]]</i></li><li style="--d:1"><span>Daniel R.</span><i>[[Satisfactorio||Satisfactory]]</i></li><li style="--d:2"><span>Juliana P.</span><i>[[Sobresaliente||Outstanding]]</i></li><li style="--d:3"><span>Philip O.</span><i>[[Parcialmente||Partially]]</i></li><li style="--d:4"><span>Wei L.</span><i>[[Sobresaliente||Outstanding]]</i></li></ul>
+    <p class="gt__g">[[2 · Edutecnik propone el resto. Donde duda, te pregunta||2 · Edutecnik proposes the rest. Where unsure, it asks you]]</p>
+    <ul><li style="--d:6"><span>Nicol S.</span><i>[[Satisfactorio||Satisfactory]]</i></li><li style="--d:7"><span>Omar H.</span><i class="doubt">[[¿Satisfactorio o Parcialmente?||Satisfactory or Partially?]]<small>[[Usa una fuente, pero no la explica||Uses a source but does not explain it]]</small></i></li><li style="--d:8"><span>Clara T.</span><i>[[Sobresaliente||Outstanding]]</i></li><li style="--d:9"><span>Sara S.</span><i>[[Parcialmente||Partially]]</i></li></ul>
   </div>
 </section>
 
@@ -263,6 +288,6 @@
 </div></section>
 </main>
 <footer class="wrap footer"><a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a><span>© 2026 Edutecnik. [[Los datos de esta página son ejemplos.||The data on this page is illustrative.]]</span></footer>
-<script src="/main.js?v=13" defer></script>
+<script src="/main.js?v=14" defer></script>
 </body>
 </html>
