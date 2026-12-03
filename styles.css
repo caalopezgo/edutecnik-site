@@ -175,8 +175,8 @@ i.ss{background:var(--ss)}i.s{background:var(--s)}i.p{background:var(--p)}
 .priv__how span{display:block;font:400 34px/1 var(--serif);color:var(--ai);margin-bottom:12px}
 .priv__how h3{font-size:18px;margin-bottom:6px}.priv__how p{font-size:15px;color:var(--ink7)}
 /* trust */
-.trust{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,6vw,88px);padding-block:20px clamp(90px,12vw,150px);align-items:start}
-.trust h2{position:sticky;top:110px}
+.trust{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,6vw,88px);padding-block:clamp(80px,10vw,130px);align-items:start}
+.trust h2{position:static}
 .u{position:relative;white-space:nowrap}.u svg{position:absolute;left:0;bottom:-.14em;width:100%;height:.18em;overflow:visible}.u path{fill:none;stroke:var(--tinta);stroke-width:4;stroke-linecap:round;vector-effect:non-scaling-stroke}
 dl>div{padding:22px 0;border-top:1px solid var(--line)}dt{font-weight:600}dd{color:var(--ink7);margin-top:4px}
 /* start */
