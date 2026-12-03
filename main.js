@@ -145,8 +145,34 @@
     el.addEventListener('blur', function () { hot(null); });
   });
 
+  /* Hand marks on title words: under, double, circle or box, each a little uneven. */
+  var shapes = {
+    under: ['M2 104 C 30 99, 70 98, 98 101'],
+    double: ['M2 100 C 30 96, 70 95, 98 98', 'M6 110 C 35 106, 68 106, 95 108'],
+    circle: ['M65 -2 C 100 -4, 114 30, 110 58 C 106 96, 50 108, 14 100 C -14 90, -12 36, 4 16 C 16 0, 44 -4, 76 0'],
+    box: ['M-5 10 L 104 6 L 106 100 L -3 103 L -6 6']
+  };
+  function scaled(d, w, h) {
+    var i = 0;
+    return d.replace(/-?\d+(\.\d+)?/g, function (n) { return (i++ % 2 ? n * h / 100 : n * w / 100).toFixed(1); });
+  }
+  function markTitles() {
+    $('em[data-m]').forEach(function (em) {
+      var kind = em.dataset.m.split(' ')[0], d = shapes[kind], old = em.querySelector('svg');
+      if (!d) return;
+      if (old) old.remove();
+      var w = em.offsetWidth, h = em.offsetHeight;
+      em.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 ' + w + ' ' + h + '" width="' + w + '" height="' + h + '" style="left:0;top:0" aria-hidden="true">' +
+        d.map(function (p) { return '<path pathLength="1" d="' + scaled(p, w, h) + '"/>'; }).join('') + '</svg>');
+    });
+  }
+  markTitles();
+  if (document.fonts) document.fonts.ready.then(markTitles);
+  addEventListener('resize', markTitles);
+  setTimeout(function () { $('h1 em[data-m]').forEach(function (e) { e.classList.add('go'); }); }, 600);
+
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold: 0.25 });
-  $('.viz, .gt, .paper, .priv, .trust h2').forEach(function (el) { io.observe(el); });
+  $('.viz, .gt, .paper, .priv, .note, h2').forEach(function (el) { io.observe(el); });
 })();

@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
-<link rel="stylesheet" href="/styles.css?v=18">
+<link rel="stylesheet" href="/styles.css?v=21">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -48,7 +48,7 @@
 
 <main id="main">
 <section class="hero wrap" id="top">
-  <h1>One class.<br>Many ways<br>of <em>learning</em>.</h1>
+  <h1>One class.<br>Many ways<br>of <em data-m="under">learning</em>.</h1>
   <div class="hero__side">
     <p class="voice"><span class="voice__who"><span class="dot" aria-hidden="true"></span>Edutecnik</span><span class="voice__t">I read each student's work and show you what they understood, what they find hard, and what you could teach them next. So you can personalize your teaching, even in a large class.</span></p>
     <div class="ctas"><a class="btn" href="#contacto">Request access</a><a class="btn btn--quiet" href="#ciclo">See how it works</a></div>
@@ -158,7 +158,7 @@
 
 <section class="sheet wrap" id="hoja">
   <div class="sheet__t">
-    <h2>Their work,<br><em>read</em></h2>
+    <h2>Their work,<br><em data-m="hl">read</em></h2>
     <p class="lead">Edutecnik reads the handwritten page, marks where the evidence for each criterion is, and explains why it proposes each level. You review it, change whatever you want, and decide.</p>
   </div>
   <div class="sheet__in">
@@ -166,7 +166,7 @@
     <figure class="paper" aria-label="Handwritten work by Sofía L., with marks">
       <div class="paper__head"><span>Sofía L.</span><span>History · Grade 7B</span></div>
       <p class="paper__q">Why did Rome fall? Use at least one source.</p>
-      <p class="paper__a">Rome fell for several reasons. The main one was <mark class="m" data-k="ok" data-s="hl" data-c="1"><b>1</b>the economic crisis: the army cost too much and taxes went up</mark>. <mark class="m" data-k="fix" data-s="box" data-c="2"><b>2</b>People were <s>tired</s> angry and many did not want to pay anymore.</mark> Also <mark class="m" data-k="ok" data-s="hl" data-c="1">the barbarian peoples came across the border</mark>. As <mark class="m" data-k="fix" data-s="circle" data-c="3">the book</mark><b class="tag" data-k="fix">3</b> says, <mark class="m" data-k="ask" data-s="bracket" data-c="1"><b>1</b>it was a very big empire and hard to look after.</mark></p>
+      <p class="paper__a">Rome fell for several reasons. The main one was <mark class="m" data-k="ok" data-s="hl" data-c="1"><b>1</b>the economic crisis: the army cost too much and taxes went up</mark>. <mark class="m" data-k="fix" data-s="box" data-c="2"><b>2</b>People were <s>tired</s> angry and many did not want to pay anymore.</mark> Also <mark class="m" data-k="ok" data-s="hl" data-c="1">the barbarian peoples came across the border</mark>. As <mark class="m" data-k="fix" data-s="circle" data-c="3">the book</mark><b class="mtag" data-k="fix">3</b> says, <mark class="m" data-k="ask" data-s="bracket" data-c="1"><b>1</b>it was a very big empire and hard to look after.</mark></p>
       <svg class="ink" aria-hidden="true"></svg>
     </figure>
     <p class="legend"><span data-k="ok">Good</span><span data-k="fix">To fix</span><span data-k="ask">Check this</span><em>Highlight, circle, box or bracket, depending on what is marked.</em></p>
@@ -178,14 +178,14 @@
         <li class="lvc-p" data-c="2" tabindex="0"><span class="n">2</span><div><p><b>Explains how they mattered</b><i>Partially</i></p><p>Says people did not want to pay, but not why that weakened the empire.</p></div></li>
         <li class="lvc-nc" data-c="3" tabindex="0"><span class="n">3</span><div><p><b>Uses sources as evidence</b><i>Not met</i></p><p>Mentions “the book”, but not which one or what fact it uses. The task asks for a source.</p></div></li>
       </ol>
-      <div class="fb2"><span class="k">Proposed comment for Sofía · you can edit it</span><p>You explained one cause well. Now back it up: find a fact about taxes in reading 2 and use it as evidence.</p></div>
+      <div class="fb2"><span class="k">Proposed comment for Sofía · you can edit it</span><p>You explained one cause well. Now back it up: find a fact about taxes in reading 2 and use it as evidence.</p><p class="note note--fb">adding: good start, Sofía!</p></div>
     </div>
   </div>
 </section>
 
 <section class="priv" id="privacidad"><div class="wrap">
   <div class="priv__t">
-    <h2>The name stays<br><em>with you</em></h2>
+    <h2>The name stays<br><em data-m="circle">with you</em></h2>
     <p class="lead">Before any paper leaves Edutecnik to be read, we remove everything that says whose it is. The AI system reads the work of “E001”; you still see Sofía.</p>
   </div>
   <div class="priv__viz">
@@ -207,7 +207,7 @@
 </section>
 
 <section class="cycle wrap" id="ciclo">
-  <h2>A cycle that repeats<br>with every <em>assignment</em></h2>
+  <h2>A cycle that repeats<br>with every <em data-m="under">assignment</em></h2>
   <div class="thread" aria-hidden="true"><i id="thread"></i></div>
 
   <article class="step">
@@ -246,6 +246,7 @@
         <div><span class="k">Find them first</span><p><span class="tag p">Sofía L.</span> <span class="tag p">Philip O.</span> <span class="tag p">Sara S.</span></p></div>
         <div><span class="k">Lean on</span><p><span class="tag ss">Juliana P.</span> <span class="tag ss">Laura S.</span></p></div>
       </div>
+      <p class="note note--next">+ 10 min on reading 2</p>
     </div>
   </article>
 
@@ -258,7 +259,7 @@
 </section>
 
 <section class="each" id="cada-uno"><div class="wrap">
-  <h2>The same question,<br>three <em>different</em> conversations</h2>
+  <h2>The same question,<br>three <em data-m="box">different</em> conversations</h2>
   <p class="lead">To personalize is to lift each person from where they are: support for those behind, a bigger challenge for those ahead. Here, three answers to «Why did Rome fall?».</p>
   <div class="talk">
     <div class="talk__tabs" role="tablist" aria-label="Students">
@@ -274,7 +275,7 @@
 
 <section class="grade wrap" id="calificar">
   <div class="grade__t">
-    <h2>You set the <em>bar</em></h2>
+    <h2>You set the <em data-m="double ink">bar</em></h2>
     <p class="lead">You grade five papers the way you always do. Edutecnik learns from those decisions and proposes a grade for the rest.</p>
     <p>When it is unsure, it says so and shows you why. No grade counts until you save it.</p>
   </div>
@@ -283,7 +284,7 @@
     <p class="gt__g ink">1 · You grade</p>
     <ul class="mine"><li style="--d:0"><span>Ana M.</span><i>Satisfactory</i></li><li style="--d:1"><span>Daniel R.</span><i>Satisfactory</i></li><li style="--d:2"><span>Juliana P.</span><i>Outstanding</i></li><li style="--d:3"><span>Philip O.</span><i>Partially</i></li><li style="--d:4"><span>Wei L.</span><i>Outstanding</i></li></ul>
     <p class="gt__g">2 · Edutecnik proposes the rest. Where unsure, it asks you</p>
-    <ul><li style="--d:6"><span>Nicol S.</span><i>Satisfactory</i></li><li style="--d:7"><span>Omar H.</span><i class="doubt">Satisfactory or Partially?<small>Uses a source but does not explain it</small></i></li><li style="--d:8"><span>Clara T.</span><i>Outstanding</i></li><li style="--d:9"><span>Sara S.</span><i>Partially</i></li></ul>
+    <ul><li style="--d:6"><span>Nicol S.</span><i>Satisfactory</i></li><li style="--d:7"><span>Omar H.</span><i class="doubt">Satisfactory or Partially?<small>Uses a source but does not explain it</small></i><span class="note note--grade">Partially: needs to explain it</span></li><li style="--d:8"><span>Clara T.</span><i>Outstanding</i></li><li style="--d:9"><span>Sara S.</span><i>Partially</i></li></ul>
   </div>
 </section>
 
@@ -299,7 +300,7 @@
 
 <section class="start" id="contacto"><div class="wrap start__in">
   <div>
-    <h2>Start with<br>a <em>real</em> course</h2>
+    <h2>Start with<br>a <em data-m="circle">real</em> course</h2>
     <p class="lead">All you need is your syllabus and an institutional email. There is no platform to connect.</p>
     <div class="ctas"><a class="btn" href="mailto:acceso@edutecnik.com?subject=Edutecnik%20-%20access">Request access</a><a class="mail" href="mailto:acceso@edutecnik.com">acceso@edutecnik.com</a></div>
   </div>
@@ -311,6 +312,6 @@
 </div></section>
 </main>
 <footer class="wrap footer"><a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a><span>© 2026 Edutecnik. The data on this page is illustrative.</span></footer>
-<script src="/main.js?v=16" defer></script>
+<script src="/main.js?v=20" defer></script>
 </body>
 </html>
