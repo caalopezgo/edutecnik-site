@@ -31,8 +31,15 @@
     $('[data-name]', stage).forEach(function (el) { el.textContent = current.dataset.who; });
     reset(current);
     void current.offsetWidth;
-    requestAnimationFrame(function () { current.classList.add('on'); });
+    if (seen) requestAnimationFrame(function () { current.classList.add('on'); });
   }
+  /* The first marks wait until the reader actually reaches the example. */
+  var seen = false;
+  new IntersectionObserver(function (es, ob) {
+    if (!es[0].isIntersecting) return;
+    seen = true; ob.disconnect();
+    setTimeout(function () { current.classList.add('on'); }, 250);
+  }, { threshold: 0.5 }).observe(stage);
   cases.forEach(function (c) {
     var btns = $('.lv-btns button', c);
     btns.forEach(function (btn) {
