@@ -9,77 +9,53 @@
     return '<span class="w" style="animation-delay:' + (300 + i * 45) + 'ms">' + w + '</span>';
   }).join(' ');
 
-  /* The teacher grades Ana; Edutecnik proposes the same level for those who wrote the same, then the class. */
+  /* Edutecnik reads first and proposes; the teacher decides. If the teacher goes higher than the
+     evidence allows, Edutecnik raises one doubt and the teacher keeps the last word. */
   var stage = document.getElementById('stage');
-  var box = document.getElementById('people');
-  var same = ['Philip O.', 'Sara S.', 'Tomás V.', 'Kenji A.', 'Esteban G.'];
-  var names = ['Daniel R.', 'Philip O.', 'Juliana P.', 'Cristian M.', 'Nicol S.', 'Ana M.', 'Laura S.', 'Amina D.', 'Sara S.', 'Miguel P.',
-    'José D.', 'Wei L.', 'Tomás V.', 'Lucía B.', 'Eduardo R.', 'Noah W.', 'Kenji A.', 'Valeria C.', 'Priya N.', 'Omar H.', 'Esteban G.', 'Juan Z.', 'Irene F.', 'Clara T.'];
-  var people = names.map(function (name) {
-    var el = document.createElement('span');
-    el.className = 'person';
-    el.textContent = name;
-    box.appendChild(el);
-    return { el: el, name: name };
-  });
-  var level = null, timers = [];
-
-  function flow(list, y) {
-    var cx = 0, cy = 0, W = box.clientWidth;
-    list.forEach(function (p) {
-      var pw = p.el.offsetWidth;
-      if (cx && cx + pw > W) { cx = 0; cy += p.el.offsetHeight + 7; }
-      p.el.style.transform = 'translate(' + cx + 'px,' + (y + cy) + 'px)';
-      cx += pw + 7;
+  var rank = { nc: 0, p: 1, s: 2, ss: 3 };
+  var cases = $('.case'), again = document.getElementById('again'), current = null;
+  function say(state, label) {
+    $('[data-level]', stage).forEach(function (el) { el.textContent = label ? '«' + label + '»' : ''; });
+    stage.dataset.state = state;
+  }
+  function reset(c) {
+    $('.lv-btns button', c).forEach(function (b) { b.setAttribute('aria-pressed', 'false'); b.disabled = false; });
+    c.querySelector('.doubt').hidden = true;
+    again.hidden = true;
+    say('read');
+  }
+  function show(i) {
+    $('.subj button').forEach(function (b, j) { b.setAttribute('aria-pressed', String(i === j)); });
+    cases.forEach(function (c, j) { c.hidden = i !== j; c.classList.remove('on'); });
+    current = cases[i];
+    $('[data-name]', stage).forEach(function (el) { el.textContent = current.dataset.who; });
+    reset(current);
+    void current.offsetWidth;
+    requestAnimationFrame(function () { current.classList.add('on'); });
+  }
+  cases.forEach(function (c) {
+    var btns = $('.lv-btns button', c);
+    btns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+        var d = rank[btn.dataset.lv] - rank[c.dataset.proposal];
+        c.querySelector('.doubt').hidden = d <= 0;
+        btns.forEach(function (b) { b.disabled = d > 0 && b !== btn; });
+        again.hidden = false;
+        say(d === 0 ? 'same' : d < 0 ? 'lower' : 'higher', btn.textContent);
+      });
     });
-    return y + cy + (list.length ? list[0].el.offsetHeight + 7 : 0);
-  }
-  function layout() {
-    var st = stage.dataset.state;
-    people.forEach(function (p) {
-      var ana = p.name === 'Ana M.', sm = same.indexOf(p.name) >= 0;
-      var cls = 'person';
-      if (st !== 'start' && ana) cls += ' mine lvc-' + level;
-      else if ((st === 'same' || st === 'plan') && sm) cls += ' prop lvc-' + level;
-      else if (st === 'plan' && (level === 'p' || level === 'nc') && (p.name === 'Juliana P.' || p.name === 'Laura S.')) cls += ' lean';
-      else if (st !== 'start') cls += ' dim';
-      p.el.className = cls;
+    c.querySelector('.keep').addEventListener('click', function () {
+      var chosen = c.querySelector('.lv-btns [aria-pressed=true]');
+      c.querySelector('.doubt').hidden = true;
+      btns.forEach(function (b) { b.disabled = false; });
+      say('kept', chosen.textContent);
     });
-    if (st === 'same' || st === 'plan') {
-      var front = people.filter(function (p) { return p.name === 'Ana M.'; }).concat(people.filter(function (p) { return same.indexOf(p.name) >= 0; }));
-      var y = flow(front, 0);
-      box.style.height = flow(people.filter(function (p) { return front.indexOf(p) < 0; }), y + 14) + 'px';
-    } else box.style.height = flow(people, 0) + 'px';
-  }
-  function set(st) { stage.dataset.state = st; layout(); }
-  function grade(btn) {
-    timers.forEach(clearTimeout);
-    level = btn.dataset.lv;
-    $('.lv-btns button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
-    $('[data-level]').forEach(function (el) { el.textContent = '«' + btn.textContent + '»'; });
-    document.getElementById('next').hidden = true;
-    var low = level === 'p' || level === 'nc';
-    $('[data-plan]').forEach(function (el) { el.hidden = (el.dataset.plan === 'low') !== low; });
-    document.getElementById('again').hidden = false;
-    set('picked');
-    var wait = reduced ? 0 : 1;
-    timers = [
-      setTimeout(function () { set('same'); }, 900 * wait),
-      setTimeout(function () { set('plan'); document.getElementById('next').hidden = false; }, 2600 * wait)
-    ];
-  }
-  $('.lv-btns button').forEach(function (b) { b.addEventListener('click', function () { grade(b); }); });
-  document.getElementById('again').addEventListener('click', function () {
-    timers.forEach(clearTimeout);
-    $('.lv-btns button').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
-    document.getElementById('next').hidden = true;
-    this.hidden = true;
-    set('start');
-    $('.lv-btns button')[0].focus();
+    c.querySelector('.look').addEventListener('click', function () { reset(c); btns[0].focus(); });
   });
-  addEventListener('resize', layout);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
-  set('start');
+  $('.subj button').forEach(function (b, i) { b.addEventListener('click', function () { show(i); }); });
+  again.addEventListener('click', function () { reset(current); });
+  show(0);
 
   /* Words of the idea light up as they are read; the thread draws itself along the cycle. */
   var idea = document.getElementById('idea');

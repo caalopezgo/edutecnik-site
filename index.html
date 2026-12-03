@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
-<link rel="stylesheet" href="/styles.css?v=10">
+<link rel="stylesheet" href="/styles.css?v=13">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -53,40 +53,104 @@
     <div class="ctas"><a class="btn" href="#contacto">Request access</a><a class="btn btn--quiet" href="#ciclo">See how it works</a></div>
   </div>
 
-  <div class="stage" id="stage" data-state="start">
+  <div class="stage" id="stage" data-state="read">
     <div class="stage__top">
-      <p class="stage__course"><b>Calculus I</b> <span>Assignment 4 · 24 papers</span></p>
+      <div class="subj" role="group" aria-label="Subject"><button type="button" data-case="0" aria-pressed="true">History</button><button type="button" data-case="1" aria-pressed="false">Biology</button><button type="button" data-case="2" aria-pressed="false">Literature</button><button type="button" data-case="3" aria-pressed="false">Calculus</button></div>
       <button type="button" class="again" id="again" hidden>Try another grade</button>
     </div>
-    <div class="stage__body">
-      <div class="work">
-        <p class="work__who">Ana M.</p>
-        <p class="work__q">Differentiate&nbsp; <i>f(x) = sin(x²)</i></p>
-        <p class="hand">The outer one is sine,<br>its derivative is cosine:<br><span class="ans">f′(x) = cos(x²)</span></p>
-        <fieldset class="grade-it">
-          <legend>You grade it · <b>Applies the chain rule</b></legend>
-          <div class="lv-btns">
-            <button type="button" data-lv="ss" aria-pressed="false">Outstanding</button>
-            <button type="button" data-lv="s" aria-pressed="false">Satisfactory</button>
-            <button type="button" data-lv="p" aria-pressed="false">Partially</button>
-            <button type="button" data-lv="nc" aria-pressed="false">Not met</button>
-          </div>
-        </fieldset>
-      </div>
-      <div class="room">
-        <p class="room__h"><span>Your class</span><span class="room__key"><i class="k-ink"></i>you decided <i class="k-prop"></i>I propose</span></p>
-        <div class="people" id="people" aria-hidden="true"></div>
-        <div class="next" id="next" hidden>
-          <p class="next__t">Your next class</p>
-          <p data-plan="low">Open with the chain rule, starting from the inner function. <span class="tag ss">Juliana P.</span> and <span class="tag ss">Laura S.</span> have it and can help.</p>
-          <p data-plan="high">Move on. For the six of them, a short comment on the 2x factor they left out.</p>
+    <div class="cases">
+      <article class="case" data-proposal="p" data-who="Sofía L.">
+        <div class="work">
+          <p class="work__meta">History · Assignment 3 · 24 papers</p>
+          <p class="work__who">Sofía L.</p>
+          <p class="work__q">Why did the Western Roman Empire fall? Use at least one source.</p>
+          <p class="work__a">Rome fell for several reasons. The most important was the economic crisis: <mark class="ev">the empire spent too much on the army and raised taxes</mark>. Invasions also weakened the borders.</p>
         </div>
-      </div>
+        <div class="reading">
+          <p class="crit"><span class="k">Your rubric criterion</span>Argues with evidence</p>
+          <ul class="notes"><li class="ok">Gives a cause and explains how it worked.</li><li class="miss">Cites no source, and the prompt asks for one.</li></ul>
+          <p class="propose"><span class="k">I propose</span><b class="lvc-p">Partially</b></p>
+          <div class="decide">
+            <p class="k">And you? The grade is yours to give.</p>
+            <div class="lv-btns"><button type="button" data-lv="ss" aria-pressed="false">Outstanding</button><button type="button" data-lv="s" aria-pressed="false">Satisfactory</button><button type="button" data-lv="p" aria-pressed="false">Partially</button><button type="button" data-lv="nc" aria-pressed="false">Not met</button></div>
+          </div>
+          <div class="doubt" hidden>
+            <p>The prompt asks for at least one source and I find none in the paper. Did you see it somewhere else?</p>
+            <div class="doubt__btns"><button type="button" class="keep">Keep my grade</button><button type="button" class="look">Look again</button></div>
+          </div>
+        </div>
+      </article>
+      <article class="case" data-proposal="s" data-who="Mateo G." hidden>
+        <div class="work">
+          <p class="work__meta">Biology · Lab 2 · 31 papers</p>
+          <p class="work__who">Mateo G.</p>
+          <p class="work__q">What happens to a plant cell in very salty water? Explain why.</p>
+          <p class="work__a"><mark class="ev">The cell loses water through osmosis</mark>, because water moves from where there is less salt to where there is more. <mark class="ev">That is why the cell shrinks.</mark></p>
+        </div>
+        <div class="reading">
+          <p class="crit"><span class="k">Your rubric criterion</span>Explains the process</p>
+          <ul class="notes"><li class="ok">Names the process, the direction of water, and the result.</li><li class="miss">Does not say what the membrane does, which your rubric asks for «Outstanding».</li></ul>
+          <p class="propose"><span class="k">I propose</span><b class="lvc-s">Satisfactory</b></p>
+          <div class="decide">
+            <p class="k">And you? The grade is yours to give.</p>
+            <div class="lv-btns"><button type="button" data-lv="ss" aria-pressed="false">Outstanding</button><button type="button" data-lv="s" aria-pressed="false">Satisfactory</button><button type="button" data-lv="p" aria-pressed="false">Partially</button><button type="button" data-lv="nc" aria-pressed="false">Not met</button></div>
+          </div>
+          <div class="doubt" hidden>
+            <p>For «Outstanding» your rubric asks for the role of the membrane, and it is not here. Do you see it differently?</p>
+            <div class="doubt__btns"><button type="button" class="keep">Keep my grade</button><button type="button" class="look">Look again</button></div>
+          </div>
+        </div>
+      </article>
+      <article class="case" data-proposal="s" data-who="Valentina R." hidden>
+        <div class="work">
+          <p class="work__meta">Literature · Essay 1 · 18 papers</p>
+          <p class="work__who">Valentina R.</p>
+          <p class="work__q">What does Macondo stand for in <i>One Hundred Years of Solitude</i>?</p>
+          <p class="work__a"><mark class="ev">Macondo stands for Latin America.</mark> It begins isolated and pure, and <mark class="ev">ends destroyed by the banana company</mark>, like many countries with foreign firms.</p>
+        </div>
+        <div class="reading">
+          <p class="crit"><span class="k">Your rubric criterion</span>Interprets with support from the text</p>
+          <ul class="notes"><li class="ok">Offers its own reading and supports it with an episode of the novel.</li><li class="miss">«Isolated and pure» is left unexplained.</li></ul>
+          <p class="propose"><span class="k">I propose</span><b class="lvc-s">Satisfactory</b></p>
+          <div class="decide">
+            <p class="k">And you? The grade is yours to give.</p>
+            <div class="lv-btns"><button type="button" data-lv="ss" aria-pressed="false">Outstanding</button><button type="button" data-lv="s" aria-pressed="false">Satisfactory</button><button type="button" data-lv="p" aria-pressed="false">Partially</button><button type="button" data-lv="nc" aria-pressed="false">Not met</button></div>
+          </div>
+          <div class="doubt" hidden>
+            <p>For «Outstanding» you ask for every idea to be developed, and «isolated and pure» is left unexplained. Do you see it differently?</p>
+            <div class="doubt__btns"><button type="button" class="keep">Keep my grade</button><button type="button" class="look">Look again</button></div>
+          </div>
+        </div>
+      </article>
+      <article class="case" data-proposal="p" data-who="Ana M." hidden>
+        <div class="work">
+          <p class="work__meta">Calculus I · Assignment 4 · 24 papers</p>
+          <p class="work__who">Ana M.</p>
+          <p class="work__q">Differentiate <i>f(x) = sin(x²)</i> and explain each step.</p>
+          <p class="work__a"><mark class="ev">The outer one is sine, its derivative is cosine</mark>: f′(x) = cos(x²).</p>
+        </div>
+        <div class="reading">
+          <p class="crit"><span class="k">Your rubric criterion</span>Applies the chain rule</p>
+          <ul class="notes"><li class="ok">Spots the outer function and differentiates it correctly.</li><li class="miss">The inner derivative (2x) is missing.</li></ul>
+          <p class="propose"><span class="k">I propose</span><b class="lvc-p">Partially</b></p>
+          <div class="decide">
+            <p class="k">And you? The grade is yours to give.</p>
+            <div class="lv-btns"><button type="button" data-lv="ss" aria-pressed="false">Outstanding</button><button type="button" data-lv="s" aria-pressed="false">Satisfactory</button><button type="button" data-lv="p" aria-pressed="false">Partially</button><button type="button" data-lv="nc" aria-pressed="false">Not met</button></div>
+          </div>
+          <div class="doubt" hidden>
+            <p>The result is missing the 2x factor, which is exactly what this criterion measures. Did you see it elsewhere in the paper?</p>
+            <div class="doubt__btns"><button type="button" class="keep">Keep my grade</button><button type="button" class="look">Look again</button></div>
+          </div>
+        </div>
+      </article>
     </div>
     <div class="says" aria-live="polite">
       <span class="dot" aria-hidden="true"></span>
-      <p data-say="start">I read all 24 papers. You start: what level would you give Ana's?</p>
-      <p data-say="picked">You gave it <b data-level></b>. Five others wrote the same thing as Ana: <b>I propose the same level for them</b>, and you confirm it.</p>
+      <p data-say="read">I read <span data-name></span>'s paper against your criterion. Here is what I found; <b>the grade is yours.</b></p>
+      <p data-say="same">We agree on <span data-level></span>. <b>I keep it as an example for reading the other papers.</b></p>
+      <p data-say="lower">You were stricter than me. <b>I take it as your bar and look again at the papers like this one.</b></p>
+      <p data-say="higher">You gave it <span data-level></span>. <b>I have one doubt before saving it</b>; the decision is still yours.</p>
+      <p data-say="kept">It stays <span data-level></span>, as you decided. <b>I use it as an example for the other papers.</b></p>
     </div>
   </div>
 </section>
@@ -102,26 +166,26 @@
   <article class="step">
     <div class="step__t"><h3>It reads your course</h3><p>You upload the syllabus, the assignment, the rubric, and your material. Edutecnik understands what you teach, in what order, and what you expect from good work.</p></div>
     <div class="viz viz--units" aria-hidden="true">
-      <div><span>1</span>Limits</div><div><span>2</span>The derivative</div><div class="now"><span>3</span>Chain rule<em>now</em></div><div><span>4</span>Optimization</div><div><span>5</span>The integral</div>
+      <div><span>1</span>Ancient Greece</div><div class="now"><span>2</span>Rome<em>now</em></div><div><span>3</span>Middle Ages</div><div><span>4</span>Renaissance</div><div><span>5</span>The revolutions</div>
     </div>
   </article>
 
   <article class="step">
     <div class="step__t"><h3>It listens to each student</h3><p>Each paper is read against your rubric, and every judgment points to the part of the work behind it. Grading is how Edutecnik listens.</p></div>
     <div class="viz viz--paper" aria-hidden="true">
-      <p class="k">Differentiate&nbsp; <i>f(x) = sin(x²)</i></p>
-      <p class="hand">The outer one is sine,<br>its derivative is cosine:<br><mark>f′(x) = cos(x²)</mark></p>
-      <div class="prop"><span>Applies the rule</span><b>Partially</b></div>
-      <p class="prop__w">Differentiated the outer function; the 2x factor is missing.</p>
+      <p class="k">Sofía L. · Why did Rome fall?</p>
+      <p class="hand">The most important was the economic crisis: <mark>the empire spent too much on the army and raised taxes</mark>.</p>
+      <div class="prop"><span>Argues with evidence</span><b>Partially</b></div>
+      <p class="prop__w">Explains one cause well; cites no source.</p>
     </div>
   </article>
 
   <article class="step">
     <div class="step__t"><h3>It understands what was learned</h3><p>Teaching something does not guarantee it was learned. The course map shows what is mastered, what is hard, and who is going up or down.</p></div>
     <div class="viz viz--map" aria-hidden="true">
-      <div><span>Limits</span><div class="bar"><i class="ss" style="--w:14"></i><i class="s" style="--w:8"></i><i class="p" style="--w:2"></i></div></div>
-      <div><span>The derivative</span><div class="bar"><i class="ss" style="--w:9"></i><i class="s" style="--w:10"></i><i class="p" style="--w:5"></i></div></div>
-      <div><span>Chain rule</span><div class="bar"><i class="ss" style="--w:6"></i><i class="s" style="--w:9"></i><i class="p" style="--w:9"></i></div></div>
+      <div><span>Identifies causes</span><div class="bar"><i class="ss" style="--w:14"></i><i class="s" style="--w:8"></i><i class="p" style="--w:2"></i></div></div>
+      <div><span>Explains how they matter</span><div class="bar"><i class="ss" style="--w:9"></i><i class="s" style="--w:10"></i><i class="p" style="--w:5"></i></div></div>
+      <div><span>Uses sources as evidence</span><div class="bar"><i class="ss" style="--w:5"></i><i class="s" style="--w:8"></i><i class="p" style="--w:11"></i></div></div>
       <p class="legend"><span><i class="ss"></i>Mastered</span><span><i class="s"></i>Progressing</span><span><i class="p"></i>Struggling</span></p>
     </div>
   </article>
@@ -131,8 +195,8 @@
     <div class="viz viz--next" aria-hidden="true">
       <p class="next__h"><b>Your next class</b><span>Thursday, 10:00</span></p>
       <div class="next__b">
-        <div><span class="k">Open with</span><p>Going back over the chain rule</p></div>
-        <div><span class="k">Find them first</span><p><span class="tag p">Ana M.</span> <span class="tag p">Philip O.</span> <span class="tag p">Sara S.</span></p></div>
+        <div><span class="k">Open with</span><p>How to use a source to back an idea</p></div>
+        <div><span class="k">Find them first</span><p><span class="tag p">Sofía L.</span> <span class="tag p">Philip O.</span> <span class="tag p">Sara S.</span></p></div>
         <div><span class="k">Lean on</span><p><span class="tag ss">Juliana P.</span> <span class="tag ss">Laura S.</span></p></div>
       </div>
     </div>
@@ -148,16 +212,16 @@
 
 <section class="each" id="cada-uno"><div class="wrap">
   <h2>The same question,<br>three <em>different</em> conversations</h2>
-  <p class="lead">To personalize is to lift each person from where they are: support for those behind, a bigger challenge for those ahead.</p>
+  <p class="lead">To personalize is to lift each person from where they are: support for those behind, a bigger challenge for those ahead. Here, three answers to «Why did Rome fall?».</p>
   <div class="talk">
     <div class="talk__tabs" role="tablist" aria-label="Students">
-      <button role="tab" id="t0" aria-controls="p0" aria-selected="true"><b>Ana M.</b><span class="p">Partially</span></button>
+      <button role="tab" id="t0" aria-controls="p0" aria-selected="true"><b>Sofía L.</b><span class="p">Partially</span></button>
       <button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1"><b>Daniel R.</b><span class="s">Satisfactory</span></button>
       <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><b>Juliana P.</b><span class="ss">Outstanding</span></button>
     </div>
-    <div class="talk__p" role="tabpanel" id="p0" aria-labelledby="t0"><div class="ans"><span class="k">Wrote</span><p class="hand">f′(x) = cos(x²)</p></div><div class="fb"><span class="k">Proposed comment</span><p>You recognized the outer function and its derivative. Now look at the inner one: if x changes a little, what happens to x²? Try (3x&nbsp;+&nbsp;1)² first.</p></div></div>
-    <div class="talk__p" role="tabpanel" id="p1" aria-labelledby="t1" hidden><div class="ans"><span class="k">Wrote</span><p class="hand">f′(x) = 2x cos(x²)</p></div><div class="fb"><span class="k">Proposed comment</span><p>Your result is correct. What is missing is your reasoning: write which function is inside, which is outside, and why you multiply.</p></div></div>
-    <div class="talk__p" role="tabpanel" id="p2" aria-labelledby="t2" hidden><div class="ans"><span class="k">Wrote</span><p class="hand">Outside sin(u), inside u = x².<br>f′(x) = cos(u) · u′ = 2x cos(x²)</p></div><div class="fb"><span class="k">Proposed comment</span><p>Your explanation is complete and clear. Now try sin²(x²): it has three layers. In what order do you differentiate them?</p></div></div>
+    <div class="talk__p" role="tabpanel" id="p0" aria-labelledby="t0"><div class="ans"><span class="k">Wrote</span><p class="hand">The economic crisis: the army cost too much and taxes went up.</p></div><div class="fb"><span class="k">Proposed comment</span><p>You explained one cause well. Now back it up: find a fact about taxes in reading 2 and use it as evidence.</p></div></div>
+    <div class="talk__p" role="tabpanel" id="p1" aria-labelledby="t1" hidden><div class="ans"><span class="k">Wrote</span><p class="hand">According to reading 2, taxes tripled. There were also invasions.</p></div><div class="fb"><span class="k">Proposed comment</span><p>You already use a source. Now connect it: why did higher taxes weaken the empire? Explain that step.</p></div></div>
+    <div class="talk__p" role="tabpanel" id="p2" aria-labelledby="t2" hidden><div class="ans"><span class="k">Wrote</span><p class="hand">According to reading 2, taxes tripled and many farmers left their land; with smaller harvests, there was nothing to pay the army with.</p></div><div class="fb"><span class="k">Proposed comment</span><p>Your argument is complete: cause, source, and consequence. A challenge: reading 4 says the fall was slower than it looks. How would you answer it?</p></div></div>
   </div>
 </div></section>
 
@@ -199,6 +263,6 @@
 </div></section>
 </main>
 <footer class="wrap footer"><a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a><span>© 2026 Edutecnik. The data on this page is illustrative.</span></footer>
-<script src="/main.js?v=10" defer></script>
+<script src="/main.js?v=13" defer></script>
 </body>
 </html>
