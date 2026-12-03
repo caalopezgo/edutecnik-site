@@ -148,5 +148,5 @@
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold: 0.25 });
-  $('.viz, .gt, .paper, .trust h2').forEach(function (el) { io.observe(el); });
+  $('.viz, .gt, .paper, .priv, .trust h2').forEach(function (el) { io.observe(el); });
 })();

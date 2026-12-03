@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
-<link rel="stylesheet" href="/styles.css?v=15">
+<link rel="stylesheet" href="/styles.css?v=17">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,6 +36,7 @@
       <a href="#ciclo">How it works</a>
       <a href="#cada-uno">Each student</a>
       <a href="#calificar">Grading</a>
+      <a href="#privacidad">Privacy</a>
       <a href="#confianza">Trust</a>
     </nav>
     <div class="header__end">
@@ -182,6 +183,24 @@
   </div>
 </section>
 
+<section class="priv" id="privacidad"><div class="wrap">
+  <div class="priv__t">
+    <h2>The name stays<br><em>with you</em></h2>
+    <p class="lead">Before any paper leaves Edutecnik to be read, we remove everything that says whose it is. The AI system reads the work of “E001”; you still see Sofía.</p>
+  </div>
+  <div class="priv__viz">
+    <figure class="pc"><figcaption>What you see</figcaption><div class="pc__page"><p class="pc__id"><span>Sofía López</span><span>ID 2024-1187</span><span>sofia.lopez@colegio.edu</span></p><p class="pc__q">Why did Rome fall?</p><p class="pc__a">Rome fell for several reasons. The main one was the economic crisis: the army cost too much and taxes went up…</p></div></figure>
+    <div class="priv__go" aria-hidden="true"><svg viewBox="0 0 80 20"><path pathLength="1" d="M2 10 H74 M66 3 L75 10 L66 17"/></svg><span>Before it leaves</span></div>
+    <figure class="pc pc--out"><figcaption>What the AI system reads</figcaption><div class="pc__page"><i class="band" aria-hidden="true"><b>E001</b></i><p class="pc__id"><span>Sofía López</span><span>ID 2024-1187</span><span>sofia.lopez@colegio.edu</span></p><p class="pc__q">Why did Rome fall?</p><p class="pc__a">Rome fell for several reasons. The main one was the economic crisis: the army cost too much and taxes went up…</p></div><p class="pc__txt">Text: <s>Sofía López</s> <b>[removed]</b> · <s>2024-1187</s> <b>[removed]</b></p></figure>
+  </div>
+  <ol class="priv__how">
+    <li><span>1</span><h3>We cover the header</h3><p>The top of the first page, where the name goes, leaves covered in black. If your format puts it lower, you can cover more.</p></li>
+    <li><span>2</span><h3>We clean the text</h3><p>We remove the names, emails and IDs on your class list. Only a code travels, like E001.</p></li>
+    <li><span>3</span><h3>You put the name back</h3><p>You tell Edutecnik whose paper each one is, without AI. Your class list stays in your browser.</p></li>
+    <li><span>4</span><h3>We train no models</h3><p>Edutecnik trains no models on your students' work. What it learns from the way you grade stays in your course.</p></li>
+  </ol>
+</div></section>
+
 <section class="idea wrap">
   <p class="idea__t" id="idea">In a large class, an instructor gets to know a few students well. The rest are known by their grade. But every paper handed in says much more: how that person reasoned, where they got lost, and what they are ready to try. Edutecnik reads all of it, so you can teach each one.</p>
 </section>
@@ -273,7 +292,6 @@
     <div><dt>Nothing goes out by itself</dt><dd>No comment or grade reaches a student without your approval.</dd></div>
     <div><dt>Your criteria</dt><dd>The work follows your rubric, your material, and your way of grading.</dd></div>
     <div><dt>Always with evidence</dt><dd>Each proposal shows which part of the work it rests on, so you can check it.</dd></div>
-    <div><dt>Names protected</dt><dd>The name written on the paper is covered before analysis. For you, the grade stays with its student.</dd></div>
     <div><dt>Plain dealing</dt><dd>Edutecnik uses artificial intelligence to read and propose. It can be wrong, which is why the last word is yours.</dd></div>
   </dl>
 </section>
@@ -292,6 +310,6 @@
 </div></section>
 </main>
 <footer class="wrap footer"><a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a><span>© 2026 Edutecnik. The data on this page is illustrative.</span></footer>
-<script src="/main.js?v=15" defer></script>
+<script src="/main.js?v=16" defer></script>
 </body>
 </html>

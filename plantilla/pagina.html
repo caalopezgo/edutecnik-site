@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
-<link rel="stylesheet" href="/styles.css?v=15">
+<link rel="stylesheet" href="/styles.css?v=17">
 </head>
 <body>
 <a class="skip" href="#main">[[Ir al contenido||Skip to content]]</a>
@@ -36,6 +36,7 @@
       <a href="#ciclo">[[Cómo funciona||How it works]]</a>
       <a href="#cada-uno">[[Cada estudiante||Each student]]</a>
       <a href="#calificar">[[Calificar||Grading]]</a>
+      <a href="#privacidad">[[Privacidad||Privacy]]</a>
       <a href="#confianza">[[Confianza||Trust]]</a>
     </nav>
     <div class="header__end">
@@ -182,6 +183,24 @@
   </div>
 </section>
 
+<section class="priv" id="privacidad"><div class="wrap">
+  <div class="priv__t">
+    <h2>[[El nombre se queda<br><em>contigo</em>||The name stays<br><em>with you</em>]]</h2>
+    <p class="lead">[[Antes de que un trabajo salga de Edutecnik para ser leído, le quitamos todo lo que dice de quién es. El sistema de IA lee el trabajo de «E001»; tú sigues viendo a Sofía.||Before any paper leaves Edutecnik to be read, we remove everything that says whose it is. The AI system reads the work of “E001”; you still see Sofía.]]</p>
+  </div>
+  <div class="priv__viz">
+    <figure class="pc"><figcaption>[[Lo que ves tú||What you see]]</figcaption><div class="pc__page"><p class="pc__id"><span>Sofía López</span><span>[[Cód.||ID]] 2024-1187</span><span>sofia.lopez@colegio.edu</span></p><p class="pc__q">[[¿Por qué cayó Roma?||Why did Rome fall?]]</p><p class="pc__a">[[Roma cayó por varias razones. La principal fue la crisis económica: el ejército costaba demasiado y subieron los impuestos…||Rome fell for several reasons. The main one was the economic crisis: the army cost too much and taxes went up…]]</p></div></figure>
+    <div class="priv__go" aria-hidden="true"><svg viewBox="0 0 80 20"><path pathLength="1" d="M2 10 H74 M66 3 L75 10 L66 17"/></svg><span>[[Antes de salir||Before it leaves]]</span></div>
+    <figure class="pc pc--out"><figcaption>[[Lo que lee el sistema de IA||What the AI system reads]]</figcaption><div class="pc__page"><i class="band" aria-hidden="true"><b>E001</b></i><p class="pc__id"><span>Sofía López</span><span>[[Cód.||ID]] 2024-1187</span><span>sofia.lopez@colegio.edu</span></p><p class="pc__q">[[¿Por qué cayó Roma?||Why did Rome fall?]]</p><p class="pc__a">[[Roma cayó por varias razones. La principal fue la crisis económica: el ejército costaba demasiado y subieron los impuestos…||Rome fell for several reasons. The main one was the economic crisis: the army cost too much and taxes went up…]]</p></div><p class="pc__txt">[[Texto: <s>Sofía López</s> <b>[quitado]</b> · <s>2024-1187</s> <b>[quitado]</b>||Text: <s>Sofía López</s> <b>[removed]</b> · <s>2024-1187</s> <b>[removed]</b>]]</p></figure>
+  </div>
+  <ol class="priv__how">
+    <li><span>1</span><h3>[[Tapamos la cabecera||We cover the header]]</h3><p>[[La parte de arriba de la primera página, donde va el nombre, sale tapada en negro. Si tu formato lo pone más abajo, puedes tapar más.||The top of the first page, where the name goes, leaves covered in black. If your format puts it lower, you can cover more.]]</p></li>
+    <li><span>2</span><h3>[[Limpiamos el texto||We clean the text]]</h3><p>[[Quitamos los nombres, correos e identificaciones de tu lista de clase. Solo viaja un código, como E001.||We remove the names, emails and IDs on your class list. Only a code travels, like E001.]]</p></li>
+    <li><span>3</span><h3>[[El nombre lo pones tú||You put the name back]]</h3><p>[[Tú le dices a Edutecnik de quién es cada trabajo, sin IA. La lista de tu clase queda guardada en tu navegador.||You tell Edutecnik whose paper each one is, without AI. Your class list stays in your browser.]]</p></li>
+    <li><span>4</span><h3>[[No entrenamos modelos||We train no models]]</h3><p>[[Edutecnik no entrena modelos con los trabajos de tus estudiantes. Lo que aprende de tu manera de calificar se queda en tu curso.||Edutecnik trains no models on your students' work. What it learns from the way you grade stays in your course.]]</p></li>
+  </ol>
+</div></section>
+
 <section class="idea wrap">
   <p class="idea__t" id="idea">[[En una clase grande, un profesor llega a conocer bien a unos cuantos estudiantes. De los demás conoce la nota. Pero cada trabajo entregado cuenta mucho más: cómo razonó esa persona, dónde se perdió y qué está lista para intentar. Edutecnik lee todo eso, para que puedas enseñarle a cada uno.||In a large class, an instructor gets to know a few students well. The rest are known by their grade. But every paper handed in says much more: how that person reasoned, where they got lost, and what they are ready to try. Edutecnik reads all of it, so you can teach each one.]]</p>
 </section>
@@ -273,7 +292,6 @@
     <div><dt>[[Nada sale solo||Nothing goes out by itself]]</dt><dd>[[Ningún comentario ni nota llega a un estudiante sin que tú lo apruebes.||No comment or grade reaches a student without your approval.]]</dd></div>
     <div><dt>[[Tu criterio||Your criteria]]</dt><dd>[[Se trabaja con tu rúbrica, tu material y tu manera de calificar.||The work follows your rubric, your material, and your way of grading.]]</dd></div>
     <div><dt>[[Siempre con evidencia||Always with evidence]]</dt><dd>[[Cada propuesta muestra en qué parte del trabajo se apoya, para que puedas comprobarla.||Each proposal shows which part of the work it rests on, so you can check it.]]</dd></div>
-    <div><dt>[[Nombres protegidos||Names protected]]</dt><dd>[[El nombre escrito en el trabajo se tapa antes de analizarlo. Para ti, la nota sigue unida a su estudiante.||The name written on the paper is covered before analysis. For you, the grade stays with its student.]]</dd></div>
     <div><dt>[[Claridad||Plain dealing]]</dt><dd>[[Edutecnik usa inteligencia artificial para leer y proponer. Puede equivocarse; por eso la última palabra es tuya.||Edutecnik uses artificial intelligence to read and propose. It can be wrong, which is why the last word is yours.]]</dd></div>
   </dl>
 </section>
@@ -292,6 +310,6 @@
 </div></section>
 </main>
 <footer class="wrap footer"><a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a><span>© 2026 Edutecnik. [[Los datos de esta página son ejemplos.||The data on this page is illustrative.]]</span></footer>
-<script src="/main.js?v=15" defer></script>
+<script src="/main.js?v=16" defer></script>
 </body>
 </html>
