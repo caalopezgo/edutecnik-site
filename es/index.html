@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
-<link rel="stylesheet" href="/styles.css?v=5">
+<link rel="stylesheet" href="/styles.css?v=9">
 </head>
 <body>
 <a class="skip" href="#main">Ir al contenido</a>
@@ -55,33 +55,38 @@
 
   <div class="stage" id="stage" data-state="start">
     <div class="stage__top">
-      <p class="stage__course"><b>Cálculo I</b> <span>Semana 6 de 16</span></p>
-      <div class="seg" role="group" aria-label="Mirar">
-        <button type="button" data-go="class" aria-pressed="false">La clase</button>
-        <button type="button" data-go="group" aria-pressed="false">Un grupo</button>
-        <button type="button" data-go="one" aria-pressed="false">Una persona</button>
-      </div>
+      <p class="stage__course"><b>Cálculo I</b> <span>Tarea 4 · 24 trabajos</span></p>
+      <button type="button" class="again" id="again" hidden>Probar otra nota</button>
     </div>
-    <div class="people" id="people" aria-hidden="true">
-      <div class="col-h" data-col="p"><span>Necesitan apoyo</span><b>6</b></div>
-      <div class="col-h" data-col="s"><span>Van bien</span><b>10</b></div>
-      <div class="col-h" data-col="ss"><span>Van firmes</span><b>8</b></div>
-      <span class="gl" data-gl="a">Míralos primero</span><span class="gl" data-gl="b">Apóyate en</span>
-      <div class="card-one">
-        <div><span class="k">Su recorrido</span>
-          <div class="path"><i class="p"></i><i class="p"></i><i class="s"></i><i class="p"></i></div>
-          <div class="path path--t"><span>T1</span><span>T2</span><span>T3</span><span>T4</span></div></div>
-        <div><span class="k">Le costó</span>La función de adentro en la regla de la cadena</div>
-        <div><span class="k">Le funciona</span>Reconoce bien la función de afuera</div>
-        <div class="note"><span class="k">Tu nota</span>Entiende mejor cuando dibuja.</div>
+    <div class="stage__body">
+      <div class="work">
+        <p class="work__who">Ana M.</p>
+        <p class="work__q">Deriva&nbsp; <i>f(x) = sin(x²)</i></p>
+        <p class="hand">La de afuera es el seno,<br>su derivada es coseno:<br><span class="ans">f′(x) = cos(x²)</span></p>
+        <fieldset class="grade-it">
+          <legend>Califícalo tú · <b>Aplica la regla de la cadena</b></legend>
+          <div class="lv-btns">
+            <button type="button" data-lv="ss" aria-pressed="false">Sobresaliente</button>
+            <button type="button" data-lv="s" aria-pressed="false">Satisfactorio</button>
+            <button type="button" data-lv="p" aria-pressed="false">Parcialmente</button>
+            <button type="button" data-lv="nc" aria-pressed="false">No cumple</button>
+          </div>
+        </fieldset>
+      </div>
+      <div class="room">
+        <p class="room__h"><span>Tu clase</span><span class="room__key"><i class="k-ink"></i>lo decidiste tú <i class="k-prop"></i>te lo propongo</span></p>
+        <div class="people" id="people" aria-hidden="true"></div>
+        <div class="next" id="next" hidden>
+          <p class="next__t">Tu próxima clase</p>
+          <p data-plan="low">Abrir con la regla de la cadena, empezando por la función de adentro. <span class="tag ss">Juliana P.</span> y <span class="tag ss">Laura S.</span> ya la dominan y pueden apoyar.</p>
+          <p data-plan="high">Avanzar con el tema. Para los seis, un comentario corto sobre el factor 2x que se les quedó afuera.</p>
+        </div>
       </div>
     </div>
     <div class="says" aria-live="polite">
       <span class="dot" aria-hidden="true"></span>
-      <p data-say="start">Leí los 24 trabajos.</p>
-      <p data-say="class">La regla de la cadena todavía les cuesta a 9 de 24. <b>Te propongo abrir la próxima clase con ella.</b></p>
-      <p data-say="group">Estas seis personas se perdieron en el mismo paso. <b>Míralas primero; Juliana y Laura ya lo dominan y pueden apoyarlas.</b></p>
-      <p data-say="one">Ana ve la función de afuera y olvida la de adentro. <b>Le preparé un comentario que empieza por lo que sí sabe.</b></p>
+      <p data-say="start">Leí los 24 trabajos. Empieza tú: ¿qué nivel le pones al de Ana?</p>
+      <p data-say="picked">Le pusiste <b data-level></b>. Otros cinco escribieron lo mismo que Ana: <b>te propongo el mismo nivel para ellos</b>, y tú lo confirmas.</p>
     </div>
   </div>
 </section>
@@ -194,6 +199,6 @@
 </div></section>
 </main>
 <footer class="wrap footer"><a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a><span>© 2026 Edutecnik. Los datos de esta página son ejemplos.</span></footer>
-<script src="/main.js?v=4" defer></script>
+<script src="/main.js?v=9" defer></script>
 </body>
 </html>

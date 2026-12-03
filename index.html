@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
-<link rel="stylesheet" href="/styles.css?v=5">
+<link rel="stylesheet" href="/styles.css?v=9">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -55,33 +55,38 @@
 
   <div class="stage" id="stage" data-state="start">
     <div class="stage__top">
-      <p class="stage__course"><b>Calculus I</b> <span>Week 6 of 16</span></p>
-      <div class="seg" role="group" aria-label="Look at">
-        <button type="button" data-go="class" aria-pressed="false">The class</button>
-        <button type="button" data-go="group" aria-pressed="false">A group</button>
-        <button type="button" data-go="one" aria-pressed="false">One person</button>
-      </div>
+      <p class="stage__course"><b>Calculus I</b> <span>Assignment 4 · 24 papers</span></p>
+      <button type="button" class="again" id="again" hidden>Try another grade</button>
     </div>
-    <div class="people" id="people" aria-hidden="true">
-      <div class="col-h" data-col="p"><span>Need support</span><b>6</b></div>
-      <div class="col-h" data-col="s"><span>Doing fine</span><b>10</b></div>
-      <div class="col-h" data-col="ss"><span>Going strong</span><b>8</b></div>
-      <span class="gl" data-gl="a">Find them first</span><span class="gl" data-gl="b">Lean on</span>
-      <div class="card-one">
-        <div><span class="k">Their path</span>
-          <div class="path"><i class="p"></i><i class="p"></i><i class="s"></i><i class="p"></i></div>
-          <div class="path path--t"><span>T1</span><span>T2</span><span>T3</span><span>T4</span></div></div>
-        <div><span class="k">Found hard</span>The inner function in the chain rule</div>
-        <div><span class="k">Works for Ana</span>Spots the outer function every time</div>
-        <div class="note"><span class="k">Your note</span>She understands better when she draws it.</div>
+    <div class="stage__body">
+      <div class="work">
+        <p class="work__who">Ana M.</p>
+        <p class="work__q">Differentiate&nbsp; <i>f(x) = sin(x²)</i></p>
+        <p class="hand">The outer one is sine,<br>its derivative is cosine:<br><span class="ans">f′(x) = cos(x²)</span></p>
+        <fieldset class="grade-it">
+          <legend>You grade it · <b>Applies the chain rule</b></legend>
+          <div class="lv-btns">
+            <button type="button" data-lv="ss" aria-pressed="false">Outstanding</button>
+            <button type="button" data-lv="s" aria-pressed="false">Satisfactory</button>
+            <button type="button" data-lv="p" aria-pressed="false">Partially</button>
+            <button type="button" data-lv="nc" aria-pressed="false">Not met</button>
+          </div>
+        </fieldset>
+      </div>
+      <div class="room">
+        <p class="room__h"><span>Your class</span><span class="room__key"><i class="k-ink"></i>you decided <i class="k-prop"></i>I propose</span></p>
+        <div class="people" id="people" aria-hidden="true"></div>
+        <div class="next" id="next" hidden>
+          <p class="next__t">Your next class</p>
+          <p data-plan="low">Open with the chain rule, starting from the inner function. <span class="tag ss">Juliana P.</span> and <span class="tag ss">Laura S.</span> have it and can help.</p>
+          <p data-plan="high">Move on. For the six of them, a short comment on the 2x factor they left out.</p>
+        </div>
       </div>
     </div>
     <div class="says" aria-live="polite">
       <span class="dot" aria-hidden="true"></span>
-      <p data-say="start">I read all 24 papers.</p>
-      <p data-say="class">The chain rule is still hard for 9 of 24. <b>I suggest opening your next class with it.</b></p>
-      <p data-say="group">These six people got lost at the same step. <b>Find them first; Juliana and Laura have it and can help.</b></p>
-      <p data-say="one">Ana sees the outer function and forgets the inner one. <b>I drafted a comment that starts from what she knows.</b></p>
+      <p data-say="start">I read all 24 papers. You start: what level would you give Ana's?</p>
+      <p data-say="picked">You gave it <b data-level></b>. Five others wrote the same thing as Ana: <b>I propose the same level for them</b>, and you confirm it.</p>
     </div>
   </div>
 </section>
@@ -194,6 +199,6 @@
 </div></section>
 </main>
 <footer class="wrap footer"><a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a><span>© 2026 Edutecnik. The data on this page is illustrative.</span></footer>
-<script src="/main.js?v=4" defer></script>
+<script src="/main.js?v=9" defer></script>
 </body>
 </html>

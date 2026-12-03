@@ -3,74 +3,77 @@
   var $ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* The class: the same 24 people, seen as a class, a group, or one person. */
+  /* The teacher grades Ana; Edutecnik proposes the same level for those who wrote the same, then the class. */
   var stage = document.getElementById('stage');
   var box = document.getElementById('people');
-  var groups = {
-    p: ['Ana M.', 'Philip O.', 'Sara S.', 'Tomás V.', 'Kenji A.', 'Esteban G.'],
-    s: ['Daniel R.', 'Cristian M.', 'Nicol S.', 'Amina D.', 'José D.', 'Lucía B.', 'Noah W.', 'Valeria C.', 'Omar H.', 'Irene F.'],
-    ss: ['Juliana P.', 'Laura S.', 'Miguel P.', 'Wei L.', 'Eduardo R.', 'Priya N.', 'Juan Z.', 'Clara T.']
-  };
-  var people = [];
-  ['p', 's', 'ss'].forEach(function (g) {
-    groups[g].forEach(function (name) {
-      var el = document.createElement('span');
-      el.className = 'person';
-      el.textContent = name;
-      box.appendChild(el);
-      people.push({ el: el, g: g, name: name });
-    });
+  var same = ['Philip O.', 'Sara S.', 'Tomás V.', 'Kenji A.', 'Esteban G.'];
+  var names = ['Daniel R.', 'Philip O.', 'Juliana P.', 'Cristian M.', 'Nicol S.', 'Ana M.', 'Laura S.', 'Amina D.', 'Sara S.', 'Miguel P.',
+    'José D.', 'Wei L.', 'Tomás V.', 'Lucía B.', 'Eduardo R.', 'Noah W.', 'Kenji A.', 'Valeria C.', 'Priya N.', 'Omar H.', 'Esteban G.', 'Juan Z.', 'Irene F.', 'Clara T.'];
+  var people = names.map(function (name) {
+    var el = document.createElement('span');
+    el.className = 'person';
+    el.textContent = name;
+    box.appendChild(el);
+    return { el: el, name: name };
   });
-  // A fixed shuffle: before reading, the class is just a list of names.
-  var mixed = people.map(function (p, i) { return { p: p, k: (i * 7 + 3) % 24 }; })
-    .sort(function (a, b) { return a.k - b.k; }).map(function (x) { return x.p; });
+  var level = null, timers = [];
 
-  function flow(list, x, y, w) {
-    var cx = 0, cy = 0;
+  function flow(list, y) {
+    var cx = 0, cy = 0, W = box.clientWidth;
     list.forEach(function (p) {
       var pw = p.el.offsetWidth;
-      if (cx && cx + pw > w) { cx = 0; cy += p.el.offsetHeight + 7; }
-      p.el.style.transform = 'translate(' + (x + cx) + 'px,' + (y + cy) + 'px)';
+      if (cx && cx + pw > W) { cx = 0; cy += p.el.offsetHeight + 7; }
+      p.el.style.transform = 'translate(' + cx + 'px,' + (y + cy) + 'px)';
       cx += pw + 7;
     });
+    return y + cy + (list.length ? list[0].el.offsetHeight + 7 : 0);
   }
   function layout() {
-    var state = stage.dataset.state, W = box.clientWidth, small = W < 520, pad = small ? 16 : 24, gap = small ? 12 : 24;
-    var of = function (g) { return people.filter(function (p) { return p.g === g; }); };
+    var st = stage.dataset.state;
     people.forEach(function (p) {
-      var lean = p.name === 'Juliana P.' || p.name === 'Laura S.';
-      p.el.className = 'person' + (state === 'start' ? '' : ' ' + p.g) +
-        (state === 'group' && p.g !== 'p' && !lean ? ' off' : '') +
-        (state === 'one' && p.name !== 'Ana M.' ? ' gone' : '');
+      var ana = p.name === 'Ana M.', sm = same.indexOf(p.name) >= 0;
+      var cls = 'person';
+      if (st !== 'start' && ana) cls += ' mine lvc-' + level;
+      else if ((st === 'same' || st === 'plan') && sm) cls += ' prop lvc-' + level;
+      else if (st === 'plan' && (level === 'p' || level === 'nc') && (p.name === 'Juliana P.' || p.name === 'Laura S.')) cls += ' lean';
+      else if (st !== 'start') cls += ' dim';
+      p.el.className = cls;
     });
-    if (state === 'start') flow(mixed, pad, 28, W - 2 * pad);
-    if (state === 'class' || state === 'one') {
-      var cw = (W - 2 * pad - 2 * gap) / 3;
-      ['p', 's', 'ss'].forEach(function (g, i) { flow(of(g), pad + i * (cw + gap), small ? 104 : 76, cw); });
-    }
-    if (state === 'group') {
-      var lean = people.filter(function (p) { return p.name === 'Juliana P.' || p.name === 'Laura S.'; });
-      flow(of('p'), pad, 48, W - 2 * pad);
-      flow(lean, pad, small ? 178 : 132, W - 2 * pad);
-      flow(people.filter(function (p) { return p.g !== 'p' && lean.indexOf(p) < 0; }), pad, small ? 250 : 182, W - 2 * pad);
-    }
-    if (state === 'one') people[0].el.style.transform = 'translate(' + pad + 'px,24px)';
+    if (st === 'same' || st === 'plan') {
+      var front = people.filter(function (p) { return p.name === 'Ana M.'; }).concat(people.filter(function (p) { return same.indexOf(p.name) >= 0; }));
+      var y = flow(front, 0);
+      box.style.height = flow(people.filter(function (p) { return front.indexOf(p) < 0; }), y + 14) + 'px';
+    } else box.style.height = flow(people, 0) + 'px';
   }
-  function go(state) {
-    stage.dataset.state = state;
-    $('.seg button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.go === state)); });
-    layout();
+  function set(st) { stage.dataset.state = st; layout(); }
+  function grade(btn) {
+    timers.forEach(clearTimeout);
+    level = btn.dataset.lv;
+    $('.lv-btns button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+    $('[data-level]').forEach(function (el) { el.textContent = '«' + btn.textContent + '»'; });
+    document.getElementById('next').hidden = true;
+    var low = level === 'p' || level === 'nc';
+    $('[data-plan]').forEach(function (el) { el.hidden = (el.dataset.plan === 'low') !== low; });
+    document.getElementById('again').hidden = false;
+    set('picked');
+    var wait = reduced ? 0 : 1;
+    timers = [
+      setTimeout(function () { set('same'); }, 900 * wait),
+      setTimeout(function () { set('plan'); document.getElementById('next').hidden = false; }, 2600 * wait)
+    ];
   }
-  // Plays once (class, group, person, class) and then rests. Any click takes over.
-  var timer = null, plan = ['class', 'group', 'one', 'class'];
-  function play() { if (!plan.length) return; go(plan.shift()); timer = setTimeout(play, 5200); }
-  $('.seg button').forEach(function (b) {
-    b.addEventListener('click', function () { clearTimeout(timer); plan = []; go(b.dataset.go); });
+  $('.lv-btns button').forEach(function (b) { b.addEventListener('click', function () { grade(b); }); });
+  document.getElementById('again').addEventListener('click', function () {
+    timers.forEach(clearTimeout);
+    $('.lv-btns button').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    document.getElementById('next').hidden = true;
+    this.hidden = true;
+    set('start');
+    $('.lv-btns button')[0].focus();
   });
   addEventListener('resize', layout);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
-  go(reduced ? 'class' : 'start');
-  if (!reduced) timer = setTimeout(play, 1800);
+  set('start');
 
   /* Words of the idea light up as they are read; the thread draws itself along the cycle. */
   var idea = document.getElementById('idea');
