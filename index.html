@@ -22,10 +22,11 @@
 <meta property="og:image" content="https://www.edutecnik.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <script>document.documentElement.className += ' js';</script>
+<script>try{var n=navigator,l=n.language;if(n.languages&&n.languages.length)l=n.languages[0];var s=localStorage.getItem('lang');if(s==='es'||(!s&&/^es/i.test(l)))location.replace('/es/'+location.hash)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
-<link rel="stylesheet" href="/styles.css?v=33">
+<link rel="stylesheet" href="/styles.css?v=34">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -40,7 +41,7 @@
       <a href="#confianza">Trust</a>
     </nav>
     <div class="header__end">
-      <nav class="lang" aria-label="Language"><a href="/es/" lang="es" >ES</a><a href="/" lang="en" aria-current="true">EN</a></nav>
+      <a class="lang" href="/es/" lang="es" hreflang="es" data-lang="es" onclick="try{localStorage.setItem('lang',this.dataset.lang)}catch(e){}"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2c2.6 2.3 3.8 5 3.8 8s-1.2 5.7-3.8 8c-2.6-2.3-3.8-5-3.8-8s1.2-5.7 3.8-8z"/></svg>Español</a>
       <a class="btn btn--sm" href="#contacto">Request access</a>
     </div>
   </div>
