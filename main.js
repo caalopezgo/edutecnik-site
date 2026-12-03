@@ -94,6 +94,44 @@
     });
   });
 
+  /* Pen marks drawn like a hand would: a loop around a word, a box around a passage, a bracket in
+     the margin. Measured with the page straightened, so the tilt carries them along. */
+  var paper = document.querySelector('.paper'), ink = document.querySelector('.ink');
+  function wob(i) { return Math.sin(i * 12.9898) * 1.6; }
+  function drawInk() {
+    var tf = paper.style.transform; paper.style.transform = 'none';
+    var P = paper.getBoundingClientRect(), padL = parseFloat(getComputedStyle(paper).paddingLeft), out = '';
+    $('.m', paper).forEach(function (m, n) {
+      var s = m.dataset.s; if (s === 'hl') return;
+      var R = Array.prototype.map.call(m.getClientRects(), function (r) {
+        return { l: r.left - P.left, t: r.top - P.top, r: r.right - P.left, b: r.bottom - P.top };
+      });
+      var L = Math.min.apply(0, R.map(function (r) { return r.l; })), Rt = Math.max.apply(0, R.map(function (r) { return r.r; }));
+      var f = R[0], z = R[R.length - 1], d;
+      if (s === 'circle') {
+        var cx = (L + Rt) / 2, cy = (f.t + z.b) / 2 + 2, rx = (Rt - L) / 2 + 8, ry = (z.b - f.t) / 2 + 3, pts = [];
+        for (var i = 0; i <= 44; i++) {
+          var a = -2.6 + i / 40 * Math.PI * 2, k = 1 + wob(i + n) * 0.02;
+          pts.push((cx + Math.cos(a) * rx * k).toFixed(1) + ',' + (cy + Math.sin(a) * ry * k).toFixed(1));
+        }
+        d = 'M' + pts.join('L');
+      } else if (s === 'box') {
+        var p = 5, q = [[f.l - p, f.t], [Rt + p, f.t], [Rt + p, z.t], [z.r + p, z.t], [z.r + p, z.b + 2], [L - p, z.b + 2], [L - p, f.b], [f.l - p, f.b], [f.l - p, f.t - 3]];
+        if (R.length === 1) q = [[f.l - p, f.t], [f.r + p, f.t], [f.r + p, f.b + 2], [f.l - p, f.b + 2], [f.l - p, f.t - 3]];
+        d = 'M' + q.map(function (v, i) { return (v[0] + wob(i + n)).toFixed(1) + ',' + (v[1] + wob(i * 3 + n)).toFixed(1); }).join('L');
+      } else {
+        var x = padL - 12, y0 = f.t + 4, y1 = z.b - 2;
+        d = 'M' + (x + 7) + ',' + y0 + 'Q' + x + ',' + y0 + ' ' + x + ',' + (y0 + 8) + 'L' + (x + 1) + ',' + (y1 - 8) + 'Q' + x + ',' + y1 + ' ' + (x + 7) + ',' + y1;
+      }
+      out += '<path pathLength="1" data-k="' + m.dataset.k + '" data-c="' + m.dataset.c + '" style="transition-delay:' + (0.3 + n * 0.3) + 's" d="' + d + '"/>';
+    });
+    paper.style.transform = tf;
+    ink.innerHTML = out;
+  }
+  drawInk();
+  if (document.fonts) document.fonts.ready.then(drawInk);
+  addEventListener('resize', drawInk);
+
   /* The page, read: a criterion and its marks light up together. */
   var sheetIn = document.querySelector('.sheet__in');
   function hot(c) {

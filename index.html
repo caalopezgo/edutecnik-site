@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
-<link rel="stylesheet" href="/styles.css?v=14">
+<link rel="stylesheet" href="/styles.css?v=15">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -161,15 +161,19 @@
     <p class="lead">Edutecnik reads the handwritten page, marks where the evidence for each criterion is, and explains why it proposes each level. You review it, change whatever you want, and decide.</p>
   </div>
   <div class="sheet__in">
+    <div>
     <figure class="paper" aria-label="Handwritten work by Sofía L., with marks">
       <div class="paper__head"><span>Sofía L.</span><span>History · Grade 7B</span></div>
       <p class="paper__q">Why did Rome fall? Use at least one source.</p>
-      <p class="paper__a">Rome fell for several reasons. The main one was <mark class="m" data-c="1"><b>1</b>the economic crisis: the army cost too much and taxes went up</mark>. People were <s>tired</s> angry and <mark class="m" data-c="2"><b>2</b>many did not want to pay anymore</mark>. Also <mark class="m" data-c="1">the barbarian peoples came across the border</mark>. <mark class="m m--miss" data-c="3"><b>3</b>As the book says</mark>, it was a very big empire and hard to look after.</p>
+      <p class="paper__a">Rome fell for several reasons. The main one was <mark class="m" data-k="ok" data-s="hl" data-c="1"><b>1</b>the economic crisis: the army cost too much and taxes went up</mark>. <mark class="m" data-k="fix" data-s="box" data-c="2"><b>2</b>People were <s>tired</s> angry and many did not want to pay anymore.</mark> Also <mark class="m" data-k="ok" data-s="hl" data-c="1">the barbarian peoples came across the border</mark>. As <mark class="m" data-k="fix" data-s="circle" data-c="3">the book</mark><b class="tag" data-k="fix">3</b> says, <mark class="m" data-k="ask" data-s="bracket" data-c="1"><b>1</b>it was a very big empire and hard to look after.</mark></p>
+      <svg class="ink" aria-hidden="true"></svg>
     </figure>
+    <p class="legend"><span data-k="ok">Good</span><span data-k="fix">To fix</span><span data-k="ask">Check this</span><em>Highlight, circle, box or bracket, depending on what is marked.</em></p>
+    </div>
     <div class="read">
       <p class="read__who"><span class="dot" aria-hidden="true"></span>What I read</p>
       <ol class="crit">
-        <li class="lvc-s" data-c="1" tabindex="0"><span class="n">1</span><div><p><b>Identifies causes</b><i>Satisfactory</i></p><p>Names two different causes: the economic crisis and the invasions.</p></div></li>
+        <li class="lvc-s" data-c="1" tabindex="0"><span class="n">1</span><div><p><b>Identifies causes</b><i>Satisfactory</i></p><p>Names two causes: the economic crisis and the invasions. Is the last sentence a third one? I marked it for you to check.</p></div></li>
         <li class="lvc-p" data-c="2" tabindex="0"><span class="n">2</span><div><p><b>Explains how they mattered</b><i>Partially</i></p><p>Says people did not want to pay, but not why that weakened the empire.</p></div></li>
         <li class="lvc-nc" data-c="3" tabindex="0"><span class="n">3</span><div><p><b>Uses sources as evidence</b><i>Not met</i></p><p>Mentions “the book”, but not which one or what fact it uses. The task asks for a source.</p></div></li>
       </ol>
@@ -288,6 +292,6 @@
 </div></section>
 </main>
 <footer class="wrap footer"><a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a><span>© 2026 Edutecnik. The data on this page is illustrative.</span></footer>
-<script src="/main.js?v=14" defer></script>
+<script src="/main.js?v=15" defer></script>
 </body>
 </html>
