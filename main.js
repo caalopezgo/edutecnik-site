@@ -171,8 +171,19 @@
   addEventListener('resize', markTitles);
   setTimeout(function () { $('h1 em[data-m]').forEach(function (e) { e.classList.add('go'); }); }, 600);
 
+  /* Class map: one cell per student and criterion (24 students), in the app's level colors. */
+  var hm = document.getElementById('hm');
+  var counts = [[14, 8, 2], [9, 10, 5], [5, 8, 11]], lv = ['ss', 's', 'p'];
+  hm.innerHTML = hm.dataset.rows.split('|').map(function (name, r) {
+    var cells = [];
+    counts[r].forEach(function (n, k) { for (var j = 0; j < n; j++) cells.push(lv[k]); });
+    return '<div class="hm__r"><span>' + name + '</span><div class="hm__c">' + cells.map(function (c, i) {
+      return '<i class="' + c + '" style="--i:' + (r * 24 + i) + '"></i>';
+    }).join('') + '</div></div>';
+  }).join('');
+
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold: 0.25 });
-  $('.viz, .gt, .paper, .priv, .note, h2').forEach(function (el) { io.observe(el); });
+  $('.viz, .gt, .paper, .priv, .note, .tile, h2').forEach(function (el) { io.observe(el); });
 })();
