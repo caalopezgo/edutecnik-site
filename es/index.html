@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
-<link rel="stylesheet" href="/styles.css?v=26">
+<link rel="stylesheet" href="/styles.css?v=27">
 </head>
 <body>
 <a class="skip" href="#main">Ir al contenido</a>
@@ -48,12 +48,17 @@
 
 <main id="main">
 <section class="hero wrap" id="top">
+  <div class="hero__txt">
   <h1>Una clase.<br>Muchas maneras<br>de <em data-m="under">aprender</em>.</h1>
   <div class="hero__side">
     <p class="voice"><span class="voice__who"><span class="dot" aria-hidden="true"></span>Edutecnik</span><span class="voice__t">Leo el trabajo de cada estudiante y te muestro qué entendió, qué le cuesta y qué podrías enseñarle después. Así personalizas tu enseñanza, aunque la clase sea grande.</span></p>
     <div class="ctas"><a class="btn" href="#contacto">Pedir acceso</a><a class="btn btn--quiet" href="#ciclo">Ver cómo funciona</a></div>
   </div>
+  </div>
+  <svg class="fan" id="fan" viewBox="0 0 600 640" aria-hidden="true"></svg>
+</section>
 
+<section class="demo wrap">
   <div class="stage" id="stage" data-state="read">
     <div class="stage__top">
       <div class="subj" role="group" aria-label="Materia"><button type="button" data-case="0" aria-pressed="true">Historia</button><button type="button" data-case="1" aria-pressed="false">Biología</button><button type="button" data-case="2" aria-pressed="false">Literatura</button><button type="button" data-case="3" aria-pressed="false">Cálculo</button></div>
@@ -351,6 +356,6 @@
 </div></section>
 </main>
 <footer class="wrap footer"><a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a><span>© 2026 Edutecnik. Los datos de esta página son ejemplos.</span></footer>
-<script src="/main.js?v=24" defer></script>
+<script src="/main.js?v=25" defer></script>
 </body>
 </html>

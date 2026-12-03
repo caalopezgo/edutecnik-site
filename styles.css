@@ -263,3 +263,13 @@ em[data-m~=hl]{background:linear-gradient(rgba(184,234,224,.8),rgba(184,234,224,
 .start{background:var(--ai);color:#fff;border-top:0}.start h2,.start li b{color:#fff}.start .lead,.start li{color:#e3dcff}.start li{border-color:rgba(255,255,255,.18)}
 .start .btn{background:#fff;color:var(--ai)}.start .btn:hover{background:#f4f0ff}.start .mail{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .start small{color:#e3dcff;border-color:rgba(255,255,255,.4)}.start em[data-m] path{stroke:#fff}
+/* Opening screen: the title fits one screen; on the right, one class (24 students) leaves the same
+   point and each one takes its own path. */
+.hero{min-height:calc(100svh - 68px);display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:24px;align-items:center;padding-block:24px 40px}
+.hero h1{font-size:clamp(46px,min(6.4vw,11vh),100px)}
+.fan{width:100%;height:auto;max-height:calc(100svh - 140px);overflow:visible}
+.fan path{fill:none;stroke-width:1.6;stroke-linecap:round;opacity:.55}
+.fan circle{stroke:#fff;stroke-width:2}
+.demo{padding-top:clamp(40px,6vw,80px)}
+.demo .stage{margin-top:0}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.fan{max-height:300px;order:-1;margin-bottom:-10px}}

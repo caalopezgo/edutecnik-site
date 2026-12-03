@@ -9,6 +9,43 @@
     return '<span class="w" style="animation-delay:' + (300 + i * 45) + 'ms">' + w + '</span>';
   }).join(' ');
 
+  /* One class, many ways of learning: 24 students leave the same point, each on a path of their own. */
+  var fan = document.getElementById('fan');
+  if (fan) {
+    var NS = 'http://www.w3.org/2000/svg', cols = ['#0090ff', '#12a594', '#c98500', '#6550b9'];
+    var rnd = (function (x) { return function () { x = (x * 9301 + 49297) % 233280; return x / 233280; }; })(7);
+    var order = [], k;
+    for (k = 0; k < 24; k++) order.push(k);
+    order.sort(function () { return rnd() - 0.5; });
+    var runs = order.map(function (slot, i) {
+      var ey = 30 + slot * (580 / 23), ex = 400 + rnd() * 180;
+      var d = 'M40 320 C ' + (150 + rnd() * 90).toFixed(0) + ' ' + (320 + (rnd() - 0.5) * 60).toFixed(0) + ', ' +
+        (ex - 170 - rnd() * 60).toFixed(0) + ' ' + (ey + (rnd() - 0.5) * 160).toFixed(0) + ', ' + ex.toFixed(0) + ' ' + ey.toFixed(0);
+      var path = document.createElementNS(NS, 'path'), dot = document.createElementNS(NS, 'circle'), c = cols[i % 4];
+      path.setAttribute('d', d); path.setAttribute('stroke', c);
+      dot.setAttribute('r', 6.5); dot.setAttribute('fill', c);
+      fan.appendChild(path); fan.appendChild(dot);
+      var L = path.getTotalLength();
+      path.style.strokeDasharray = L; path.style.strokeDashoffset = L;
+      return { path: path, dot: dot, L: L, delay: 500 + i * 70, dur: 1700 + rnd() * 900 };
+    });
+    var start = document.createElementNS(NS, 'circle');
+    start.setAttribute('cx', 40); start.setAttribute('cy', 320); start.setAttribute('r', 9); start.setAttribute('fill', '#1c2024');
+    fan.appendChild(start);
+    var t0 = performance.now();
+    (function step(now) {
+      var busy = false;
+      runs.forEach(function (r) {
+        var f = reduced ? 1 : Math.max(0, Math.min(1, (now - t0 - r.delay) / r.dur));
+        if (f < 1) busy = true;
+        var e = 1 - Math.pow(1 - f, 3), p = r.path.getPointAtLength(e * r.L);
+        r.path.style.strokeDashoffset = (r.L * (1 - e)).toFixed(1);
+        r.dot.setAttribute('cx', p.x.toFixed(1)); r.dot.setAttribute('cy', p.y.toFixed(1));
+      });
+      if (busy) requestAnimationFrame(step);
+    })(t0);
+  }
+
   /* Edutecnik reads first and proposes; the teacher decides. If the teacher goes higher than the
      evidence allows, Edutecnik raises one doubt and the teacher keeps the last word. */
   var stage = document.getElementById('stage');
