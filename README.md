@@ -1,6 +1,6 @@
 # Edutecnik — Sitio público
 
-Sitio bilingüe (ES/EN) de Edutecnik que presenta Atlas, el producto académico.
+Sitio bilingüe (ES/EN) de Edutecnik .
 
 ## Estado
 
@@ -44,20 +44,10 @@ Luego abre http://localhost:4321
 
 ## Estructura
 
-- `index.html` — página completa (español por defecto)
-- `styles.css` — estilos (tokens de Atlas)
-- `main.js` — toggle de idioma, comportamientos
-- `og-image.png` — previsualización para redes
-- `favicon.svg`, `apple-touch-icon.png` — íconos
-- `vercel.json` — configuración de deploy
-- `robots.txt`, `sitemap.xml` — SEO
-
-## Idioma
-
-- Español es el HTML default (SEO)
-- Inglés vive en atributos `data-en` / `data-en-html`
-- Toggle en header: cambia todo incluido `<title>` y meta tags
-- URL: `?lang=es` o `?lang=en` fuerza un idioma
+- `plantilla/pagina.html`: la página, con cada texto como `[[español||english]]`
+- `plantilla/construir.py`: genera `index.html` (EN) y `es/index.html` (ES). No edites esos dos a mano.
+- `styles.css`, `main.js`: estilos (paleta de la app) y movimiento
+- `og-image.png`: vista previa para redes
 
 ## Deploy automático
 
@@ -73,6 +63,5 @@ En ~1 min aparece en producción.
 
 ## Notas
 
-- `hola@edutecnik.com` es un placeholder en el HTML. Cambiar si es necesario.
 - Contraste de texto está en WCAG AA (público web).
 - Sin build step — HTML/CSS/JS directos, listos para Vercel.

@@ -1,369 +1,405 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Edutecnik | AI-Assisted Grading for Professors</title>
-    <meta
-      name="description"
-      content="AI-assisted grading tool for professors and instructors. Evaluate assignments and exams against instructor-defined rubrics, draft personalized feedback, and prepare classes with faculty review at every step."
-    />
-    <meta name="theme-color" content="#ffffff" />
-    <meta name="color-scheme" content="light" />
-    <link rel="canonical" href="https://www.edutecnik.com/" />
-    <link rel="alternate" hreflang="en" href="https://www.edutecnik.com/" />
-    <link rel="alternate" hreflang="es" href="https://www.edutecnik.com/es/" />
-    <link rel="alternate" hreflang="x-default" href="https://www.edutecnik.com/" />
-    <link rel="icon" type="image/png" href="/assets/edutecnik-mark.png?v=2" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Edutecnik | Teach every student</title>
+<meta name="description" content="Edutecnik helps instructors personalize teaching: it understands what each student knows and finds hard, and proposes the next step for the class, a group, or one person.">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://www.edutecnik.com/">
+<link rel="alternate" hreflang="en" href="https://www.edutecnik.com/">
+<link rel="alternate" hreflang="es" href="https://www.edutecnik.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://www.edutecnik.com/">
+<link rel="icon" type="image/png" href="/assets/edutecnik-mark.png?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Edutecnik">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.edutecnik.com/">
+<meta property="og:title" content="Edutecnik | Teach every student">
+<meta property="og:description" content="See how each student is learning and decide what to teach next.">
+<meta property="og:image" content="https://www.edutecnik.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.className += ' js';</script>
+<script>try{var n=navigator,l=n.language;if(n.languages&&n.languages.length)l=n.languages[0];var s=localStorage.getItem('lang');if(s==='es'||(!s&&/^es/i.test(l)))location.replace('/es/'+location.hash)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+<link rel="stylesheet" href="/styles.css?v=44">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#privacidad">Privacy</a>
+      <a href="#ciclo">How it works</a>
+      <a href="#cada-uno">Each student</a>
+      <a href="#clase">Your class</a>
+      <a href="#calificar">Grading</a>
+      <a href="#confianza">Trust</a>
+    </nav>
+    <div class="header__end">
+      <div class="lang"><button type="button" class="lang__b" aria-haspopup="true" aria-expanded="false" aria-label="Language" title="Language"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2c2.6 2.3 3.8 5 3.8 8s-1.2 5.7-3.8 8c-2.6-2.3-3.8-5-3.8-8s1.2-5.7 3.8-8z"/></svg></button><div class="lang__m" hidden><a href="/" lang="en" hreflang="en" data-lang="en" aria-current="true">English</a><a href="/es/" lang="es" hreflang="es" data-lang="es" >Español</a></div></div>
+      <a class="signin" href="https://app.edutecnik.com/auth?mode=signin&amp;lang=en">Sign in</a><a class="btn btn--sm" href="https://app.edutecnik.com/auth?lang=en">Try it free</a>
+    </div>
+  </div>
+</header>
 
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Edutecnik" />
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:url" content="https://www.edutecnik.com/" />
-    <meta property="og:title" content="Edutecnik | AI-Assisted Grading for Professors" />
-    <meta
-      property="og:description"
-      content="Rubric-aligned AI assistance for grading, feedback, and course preparation. AI assists; instructors review, revise, and decide."
-    />
-    <meta property="og:image" content="https://www.edutecnik.com/og-image.png" />
-    <meta name="twitter:card" content="summary_large_image" />
+<main id="main">
+<section class="hero wrap" id="top">
+  <div class="hero__txt">
+  <h1>One class.<br>Many ways<br>of <em data-m="under">learning</em>.</h1>
+  <div class="hero__side">
+    <p class="voice"><span class="voice__who"><span class="dot" aria-hidden="true"></span>Edutecnik</span><span class="voice__t">I read each student's work and show you what they understood, what they find hard, and what you could teach them next. So you can personalize your teaching, even in a large class.</span></p>
+    <div class="ctas"><a class="btn" href="https://app.edutecnik.com/auth?lang=en">Try it free</a><a class="btn btn--quiet" href="#ciclo">See how it works</a></div>
+  </div>
+  </div>
+  <svg class="fan" id="fan" viewBox="0 0 600 640" aria-hidden="true"></svg>
+</section>
 
-    <script>
-      document.documentElement.className += ' js';
-    </script>
-    <link rel="stylesheet" href="/styles.css" />
-  </head>
-
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="header" id="header">
-      <div class="wrap header__inner">
-        <a class="brand" href="#top" aria-label="Edutecnik">
-          <img src="/assets/edutecnik-mark.png" alt="Edutecnik logo" class="brand__mark" />
-          <span class="brand__name">Edutecnik</span>
-        </a>
-
-        <nav class="nav" aria-label="Main navigation">
-          <a href="#product">Product</a>
-          <a href="#how-it-works">How it works</a>
-          <a href="#getting-started">Getting started</a>
-          <a href="#for-whom">Who it's for</a>
-          <a href="#trust">Trust</a>
-        </nav>
-
-        <div class="header__actions">
-          <div class="lang" role="group" aria-label="Language">
-            <button type="button" data-lang="es" aria-pressed="false">ES</button>
-            <button type="button" data-lang="en" aria-pressed="true">EN</button>
-          </div>
-          <a class="btn btn--primary btn--sm" href="#contact">Request access</a>
+<section class="demo wrap">
+  <div class="stage" id="stage" data-state="read">
+    <div class="stage__top">
+      <div class="subj" role="group" aria-label="Subject"><button type="button" data-case="0" aria-pressed="true">History</button><button type="button" data-case="1" aria-pressed="false">Biology</button><button type="button" data-case="2" aria-pressed="false">Literature</button><button type="button" data-case="3" aria-pressed="false">Calculus</button></div>
+      <button type="button" class="again" id="again" hidden>Try another grade</button>
+    </div>
+    <div class="cases">
+      <article class="case" data-proposal="p" data-who="Sofía L.">
+        <div class="work">
+          <p class="work__meta">History · Assignment 3 · 24 papers</p>
+          <p class="work__who">Sofía L.</p>
+          <p class="work__q">Why did the Western Roman Empire fall? Use at least one source.</p>
+          <p class="work__a">Rome fell for several reasons. The most important was the economic crisis: <mark class="ev">the empire spent too much on the army and raised taxes</mark>. Invasions also weakened the borders.</p>
         </div>
+        <div class="reading">
+          <p class="crit"><span class="k">Your rubric criterion</span>Argues with evidence</p>
+          <ul class="notes"><li class="ok">Gives a cause and explains how it worked.</li><li class="miss">Cites no source, and the prompt asks for one.</li></ul>
+          <p class="propose"><span class="k">I propose</span><b class="lvc-p">Partially</b></p>
+          <div class="decide">
+            <p class="k">And you? The grade is yours to give.</p>
+            <div class="lv-btns"><button type="button" data-lv="ss" aria-pressed="false">Outstanding</button><button type="button" data-lv="s" aria-pressed="false">Satisfactory</button><button type="button" data-lv="p" aria-pressed="false">Partially</button><button type="button" data-lv="nc" aria-pressed="false">Not met</button></div>
+          </div>
+          <div class="doubt" hidden>
+            <p>The prompt asks for at least one source and I find none in the paper. Did you see it somewhere else?</p>
+            <div class="doubt__btns"><button type="button" class="keep">Keep my grade</button><button type="button" class="look">Look again</button></div>
+          </div>
+        </div>
+      </article>
+      <article class="case" data-proposal="s" data-who="Mateo G." hidden>
+        <div class="work">
+          <p class="work__meta">Biology · Lab 2 · 31 papers</p>
+          <p class="work__who">Mateo G.</p>
+          <p class="work__q">What happens to a plant cell in very salty water? Explain why.</p>
+          <p class="work__a"><mark class="ev">The cell loses water through osmosis</mark>, because water moves from where there is less salt to where there is more. <mark class="ev">That is why the cell shrinks.</mark></p>
+        </div>
+        <div class="reading">
+          <p class="crit"><span class="k">Your rubric criterion</span>Explains the process</p>
+          <ul class="notes"><li class="ok">Names the process, the direction of water, and the result.</li><li class="miss">Does not say what the membrane does, which your rubric asks for «Outstanding».</li></ul>
+          <p class="propose"><span class="k">I propose</span><b class="lvc-s">Satisfactory</b></p>
+          <div class="decide">
+            <p class="k">And you? The grade is yours to give.</p>
+            <div class="lv-btns"><button type="button" data-lv="ss" aria-pressed="false">Outstanding</button><button type="button" data-lv="s" aria-pressed="false">Satisfactory</button><button type="button" data-lv="p" aria-pressed="false">Partially</button><button type="button" data-lv="nc" aria-pressed="false">Not met</button></div>
+          </div>
+          <div class="doubt" hidden>
+            <p>For «Outstanding» your rubric asks for the role of the membrane, and it is not here. Do you see it differently?</p>
+            <div class="doubt__btns"><button type="button" class="keep">Keep my grade</button><button type="button" class="look">Look again</button></div>
+          </div>
+        </div>
+      </article>
+      <article class="case" data-proposal="s" data-who="Valentina R." hidden>
+        <div class="work">
+          <p class="work__meta">Literature · Essay 1 · 18 papers</p>
+          <p class="work__who">Valentina R.</p>
+          <p class="work__q">What does Macondo stand for in <i>One Hundred Years of Solitude</i>?</p>
+          <p class="work__a"><mark class="ev">Macondo stands for Latin America.</mark> It begins isolated and pure, and <mark class="ev">ends destroyed by the banana company</mark>, like many countries with foreign firms.</p>
+        </div>
+        <div class="reading">
+          <p class="crit"><span class="k">Your rubric criterion</span>Interprets with support from the text</p>
+          <ul class="notes"><li class="ok">Offers its own reading and supports it with an episode of the novel.</li><li class="miss">«Isolated and pure» is left unexplained.</li></ul>
+          <p class="propose"><span class="k">I propose</span><b class="lvc-s">Satisfactory</b></p>
+          <div class="decide">
+            <p class="k">And you? The grade is yours to give.</p>
+            <div class="lv-btns"><button type="button" data-lv="ss" aria-pressed="false">Outstanding</button><button type="button" data-lv="s" aria-pressed="false">Satisfactory</button><button type="button" data-lv="p" aria-pressed="false">Partially</button><button type="button" data-lv="nc" aria-pressed="false">Not met</button></div>
+          </div>
+          <div class="doubt" hidden>
+            <p>For «Outstanding» you ask for every idea to be developed, and «isolated and pure» is left unexplained. Do you see it differently?</p>
+            <div class="doubt__btns"><button type="button" class="keep">Keep my grade</button><button type="button" class="look">Look again</button></div>
+          </div>
+        </div>
+      </article>
+      <article class="case" data-proposal="p" data-who="Ana M." hidden>
+        <div class="work">
+          <p class="work__meta">Calculus I · Assignment 4 · 24 papers</p>
+          <p class="work__who">Ana M.</p>
+          <p class="work__q">Differentiate <i>f(x) = sin(x²)</i> and explain each step.</p>
+          <p class="work__a"><mark class="ev">The outer one is sine, its derivative is cosine</mark>: f′(x) = cos(x²).</p>
+        </div>
+        <div class="reading">
+          <p class="crit"><span class="k">Your rubric criterion</span>Applies the chain rule</p>
+          <ul class="notes"><li class="ok">Spots the outer function and differentiates it correctly.</li><li class="miss">The inner derivative (2x) is missing.</li></ul>
+          <p class="propose"><span class="k">I propose</span><b class="lvc-p">Partially</b></p>
+          <div class="decide">
+            <p class="k">And you? The grade is yours to give.</p>
+            <div class="lv-btns"><button type="button" data-lv="ss" aria-pressed="false">Outstanding</button><button type="button" data-lv="s" aria-pressed="false">Satisfactory</button><button type="button" data-lv="p" aria-pressed="false">Partially</button><button type="button" data-lv="nc" aria-pressed="false">Not met</button></div>
+          </div>
+          <div class="doubt" hidden>
+            <p>The result is missing the 2x factor, which is exactly what this criterion measures. Did you see it elsewhere in the paper?</p>
+            <div class="doubt__btns"><button type="button" class="keep">Keep my grade</button><button type="button" class="look">Look again</button></div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="says" aria-live="polite">
+      <span class="dot" aria-hidden="true"></span>
+      <p data-say="read">I read <span data-name></span>'s paper against your criterion. Here is what I found; <b>the grade is yours.</b></p>
+      <p data-say="same">We agree on <span data-level></span>. <b>I keep it as an example for reading the other papers.</b></p>
+      <p data-say="lower">You were stricter than me. <b>I take it as your bar and look again at the papers like this one.</b></p>
+      <p data-say="higher">You gave it <span data-level></span>. <b>I have one doubt before saving it</b>; the decision is still yours.</p>
+      <p data-say="kept">It stays <span data-level></span>, as you decided. <b>I use it as an example for the other papers.</b></p>
+    </div>
+  </div>
+</section>
+
+<section class="sheet wrap" id="hoja">
+  <div class="sheet__t">
+    <h2>Their work,<br><em>read</em></h2>
+    <p class="lead">Edutecnik reads the handwritten page, marks where the evidence for each criterion is, and explains why it proposes each level. You review it, change whatever you want, and decide.</p>
+  </div>
+  <div class="sheet__in">
+    <div>
+    <figure class="paper" aria-label="Handwritten work by Sofía L., with marks">
+      <div class="paper__head"><span>Sofía L.</span><span>History · Grade 7B</span></div>
+      <p class="paper__q">Why did Rome fall? Use at least one source.</p>
+      <p class="paper__a">Rome fell for several reasons. The main one was <mark class="m" data-k="ok" data-s="hl" data-c="1"><b>1</b>the economic crisis: the army cost too much and taxes went up</mark>. <mark class="m" data-k="fix" data-s="box" data-c="2"><b>2</b>People were <s>tired</s> angry and many did not want to pay anymore.</mark> Also <mark class="m" data-k="ok" data-s="hl" data-c="1">the barbarian peoples came across the border</mark>. As <mark class="m" data-k="fix" data-s="circle" data-c="3">the book</mark><b class="mtag" data-k="fix">3</b> says, <mark class="m" data-k="ask" data-s="bracket" data-c="1"><b>1</b>it was a very big empire and hard to look after.</mark></p>
+      <svg class="ink" aria-hidden="true"></svg>
+    </figure>
+    <p class="legend"><span data-k="ok">Good</span><span data-k="fix">To fix</span><span data-k="ask">Check this</span><em>Highlight, circle, box or bracket, depending on what is marked.</em></p>
+    </div>
+    <div class="read">
+      <p class="read__who"><span class="dot" aria-hidden="true"></span>What I read</p>
+      <ol class="crit">
+        <li class="lvc-s" data-c="1" tabindex="0"><span class="n">1</span><div><p><b>Identifies causes</b><i>Satisfactory</i></p><p>Names two causes: the economic crisis and the invasions. Is the last sentence a third one? I marked it for you to check.</p></div></li>
+        <li class="lvc-p" data-c="2" tabindex="0"><span class="n">2</span><div><p><b>Explains how they mattered</b><i>Partially</i></p><p>Says people did not want to pay, but not why that weakened the empire.</p></div></li>
+        <li class="lvc-nc" data-c="3" tabindex="0"><span class="n">3</span><div><p><b>Uses sources as evidence</b><i>Not met</i></p><p>Mentions “the book”, but not which one or what fact it uses. The task asks for a source.</p></div></li>
+      </ol>
+      <div class="fb2"><span class="k">Proposed comment for Sofía · you can edit it</span><p>You explained one cause well. Now back it up: find a fact about taxes in reading 2 and use it as evidence.</p><p class="note note--fb">adding: good start, Sofía!</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="priv" id="privacidad"><div class="wrap">
+  <div class="priv__t">
+    <h2>The name stays<br><em>with you</em></h2>
+    <p class="lead">Before any paper leaves Edutecnik to be read, we remove everything that says whose it is. The AI system reads the work of “E001”; you still see Sofía.</p>
+  </div>
+  <div class="priv__viz">
+    <figure class="pc"><figcaption>What you see</figcaption><div class="pc__page"><p class="pc__id"><span>Sofía López</span><span>ID 2024-1187</span><span>sofia.lopez@colegio.edu</span></p><p class="pc__q">Why did Rome fall?</p><p class="pc__a">Rome fell for several reasons. The main one was the economic crisis: the army cost too much and taxes went up…</p></div></figure>
+    <div class="priv__go" aria-hidden="true"><svg viewBox="0 0 80 20"><path pathLength="1" d="M2 10 H74 M66 3 L75 10 L66 17"/></svg><span>Before it leaves</span></div>
+    <figure class="pc pc--out"><figcaption>What the AI system reads</figcaption><div class="pc__page"><p class="pc__id"><span class="gone">Sofía López</span><span class="gone">ID 2024-1187</span><span class="gone">sofia.lopez@colegio.edu</span><b class="code">E001</b></p><p class="pc__q">Why did Rome fall?</p><p class="pc__a">Rome fell for several reasons. The main one was the economic crisis: the army cost too much and taxes went up…</p></div></figure>
+  </div>
+  <ol class="priv__how">
+    <li><span>1</span><h3>No name leaves</h3><p>Each student's name, email and ID stay inside Edutecnik.</p></li>
+    <li><span>2</span><h3>The AI does not know whose it is</h3><p>It reads an anonymous paper. You do know whose it is, and the grade stays with its student.</p></li>
+    <li><span>3</span><h3>We train no models</h3><p>Edutecnik trains no models on your students' work.</p></li>
+    <li><span>4</span><h3>You can check it</h3><p>Before a paper is read, we show you what stays hidden.</p></li>
+  </ol>
+  <p class="priv__more">Does your institution need the technical detail for its privacy committee? <a href="mailto:acceso@edutecnik.com?subject=Edutecnik%20-%20privacy">Write to us</a>.</p>
+</div></section>
+
+<section class="idea wrap">
+  <p class="idea__t" id="idea">In a large class, an instructor gets to know a few students well. The rest are known by their grade. But every paper handed in says much more: how that person reasoned, where they got lost, and what they are ready to try. Edutecnik reads all of it, so you can teach each one.</p>
+</section>
+
+<section class="cycle wrap" id="ciclo">
+  <h2>A cycle that repeats<br>with every <em data-m="under">assignment</em></h2>
+  <div class="thread" aria-hidden="true"><i id="thread"></i></div>
+
+  <article class="step">
+    <div class="step__t"><h3>It reads your course</h3><p>You upload the syllabus, the assignment, the rubric, and your material. Edutecnik understands what you teach, in what order, and what you expect from good work.</p></div>
+    <div class="viz viz--units" aria-hidden="true">
+      <div><span>1</span>Ancient Greece</div><div class="now"><span>2</span>Rome<em>now</em></div><div><span>3</span>Middle Ages</div><div><span>4</span>Renaissance</div><div><span>5</span>The revolutions</div>
+    </div>
+  </article>
+
+  <article class="step">
+    <div class="step__t"><h3>It listens to each student</h3><p>Each paper is read against your rubric, and every judgment points to the part of the work behind it. Grading is how Edutecnik listens.</p></div>
+    <div class="viz viz--paper" aria-hidden="true">
+      <p class="k">Sofía L. · Why did Rome fall?</p>
+      <p class="hand">The most important was the economic crisis: <mark>the empire spent too much on the army and raised taxes</mark>.</p>
+      <div class="prop"><span>Argues with evidence</span><b>Partially</b></div>
+      <p class="prop__w">Explains one cause well; cites no source.</p>
+    </div>
+  </article>
+
+  <article class="step">
+    <div class="step__t"><h3>It understands what was learned</h3><p>Teaching something does not guarantee it was learned. The course map shows what is mastered, what is hard, and who is going up or down.</p></div>
+    <div class="viz viz--map" aria-hidden="true">
+      <div><span>Identifies causes</span><div class="bar"><i class="ss" style="--w:14"></i><i class="s" style="--w:8"></i><i class="p" style="--w:2"></i></div></div>
+      <div><span>Explains how they matter</span><div class="bar"><i class="ss" style="--w:9"></i><i class="s" style="--w:10"></i><i class="p" style="--w:5"></i></div></div>
+      <div><span>Uses sources as evidence</span><div class="bar"><i class="ss" style="--w:5"></i><i class="s" style="--w:8"></i><i class="p" style="--w:11"></i></div></div>
+      <p class="legend"><span><i class="ss"></i>Mastered</span><span><i class="s"></i>Progressing</span><span><i class="p"></i>Struggling</span></p>
+    </div>
+  </article>
+
+  <article class="step">
+    <div class="step__t"><h3>It proposes the next step</h3><p>What to open class with, whom to find first, whom to lean on. And the lesson plan, built from your own material.</p></div>
+    <div class="viz viz--next" aria-hidden="true">
+      <p class="next__h"><b>Your next class</b><span>Thursday, 10:00</span></p>
+      <div class="next__b">
+        <div><span class="k">Open with</span><p>How to use a source to back an idea</p></div>
+        <div><span class="k">Find them first</span><p><span class="tag p">Sofía L.</span> <span class="tag p">Philip O.</span> <span class="tag p">Sara S.</span></p></div>
+        <div><span class="k">Lean on</span><p><span class="tag ss">Juliana P.</span> <span class="tag ss">Laura S.</span></p></div>
       </div>
-    </header>
+      <p class="note note--next">+ 10 min on reading 2</p>
+    </div>
+  </article>
 
-    <main id="main">
-      <section class="hero" id="top">
-        <div class="wrap hero__grid">
-          <div>
-            <p class="eyebrow eyebrow--brand">AI-assisted grading for higher education</p>
-            <h1 class="display hero__title">
-              AI-assisted grading,<br /><span class="muted">with faculty judgment at the center.</span>
-            </h1>
-            <p class="lead hero__lead">
-              Edutecnik helps instructors evaluate assignments and exams against their own rubrics,
-              draft personalized student feedback, and prepare classes more efficiently. AI generates
-              suggestions; instructors review, revise, and approve.
-            </p>
+  <article class="step">
+    <div class="step__t"><h3>It listens again <small>On its way</small></h3><p>With the next assignment you will know whether it worked: who among those behind moved forward.</p></div>
+    <div class="viz viz--again" aria-hidden="true">
+      <svg viewBox="0 0 400 190"><g class="lv"><path d="M60 40H340M60 95H340M60 150H340"/></g><g class="ln"><path pathLength="1" d="M60 150C180 150 220 95 340 95"/><path pathLength="1" d="M60 150C180 150 220 40 340 40"/><path pathLength="1" d="M60 150H340"/></g><g class="pt"><circle cx="60" cy="150" r="6"/><circle cx="340" cy="95" r="6"/><circle cx="340" cy="40" r="6"/><circle cx="340" cy="150" r="6"/></g><text x="60" y="182">Assignment 4</text><text x="340" y="182">Assignment 5</text></svg>
+    </div>
+  </article>
+</section>
 
-            <div class="cta-row hero__ctas">
-              <a class="btn btn--primary" href="#contact">
-                Request access
-                <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 12h14M13 6l6 6-6 6" />
-                </svg>
-              </a>
-              <a class="btn btn--secondary" href="#how-it-works">See how it works</a>
-            </div>
-
-            <p class="fine hero__fine">
-              Instructor pilot · Institutional email · No LMS required to get started
-            </p>
-          </div>
-
-          <div class="glimpse" aria-hidden="true">
-            <div class="glimpse__bar">
-              <span class="glimpse__dot"></span>
-              <span class="glimpse__dot"></span>
-              <span class="glimpse__dot"></span>
-              <span class="glimpse__url">edutecnik · Calculus I</span>
-            </div>
-            <div class="glimpse__body">
-              <div class="glimpse__head">
-                <p class="glimpse__course">Calculus I, Fall</p>
-                <span class="pill pill--accent"><span class="pill__dot"></span>Syllabus analyzed</span>
-              </div>
-              <div class="glimpse__rows">
-                <div class="grow">
-                  <p class="grow__label">Grading</p>
-                  <p class="grow__value">Midterms 40%<span class="sep">·</span>Homework 25%<span class="sep">·</span>Final 35%</p>
-                </div>
-                <div class="grow">
-                  <p class="grow__label">Meets</p>
-                  <p class="grow__value">Tue & Thu<span class="sep">·</span>10:00–11:20<span class="sep">·</span>Room 214</p>
-                </div>
-                <div class="grow">
-                  <p class="grow__label">Next due</p>
-                  <p class="grow__value">Problem set 3, Sep 12</p>
-                </div>
-                <div class="grow">
-                  <p class="grow__label">Instructor review</p>
-                  <p class="grow__value">4/7</p>
-                  <div class="meter"><span class="meter__fill"></span></div>
-                </div>
-              </div>
-              <div class="glimpse__foot">
-                <span class="pill">Course facts extracted</span>
-                <span class="pill">Drafts require approval</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--muted" id="product">
-        <div class="wrap">
-          <div class="section__head reveal">
-            <p class="eyebrow">The product</p>
-            <h2 class="h2">Rubric-aligned AI assistance<br /><span class="muted">for grading, feedback, and course preparation.</span></h2>
-            <p class="lead">
-              Edutecnik supports the academic work around the LMS: evaluating student work against
-              instructor-defined criteria, drafting useful feedback, preparing class, and identifying
-              recurring patterns that may deserve faculty attention.
-            </p>
-          </div>
-
-          <div class="grid grid--3">
-            <article class="card reveal">
-              <span class="card__icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15l2 2 4-4"/></svg>
-              </span>
-              <h3 class="h3">Evaluate with instructor-defined rubrics</h3>
-              <p class="body">
-                A PDF, image, or pasted assignment can be evaluated against the course rubric. Edutecnik
-                drafts a score and criterion-based comments; the instructor reviews and revises before anything is finalized.
-              </p>
-              <ul class="card__list">
-                <li>Instructor-defined criteria, not a generic grading scheme</li>
-                <li>Draft feedback tied to specific rubric criteria</li>
-                <li>No grade is finalized without instructor review</li>
-              </ul>
-            </article>
-
-            <article class="card reveal">
-              <span class="card__icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9z"/></svg>
-              </span>
-              <h3 class="h3">Prepare teaching materials</h3>
-              <p class="body">
-                Lesson plans, activities, and assessments can be drafted from the syllabus, PDFs,
-                learning objectives, and other course materials supplied by the instructor.
-              </p>
-              <ul class="card__list">
-                <li>Aligned with course learning outcomes</li>
-                <li>Grounded in instructor-provided materials</li>
-                <li>Ready for faculty review, revision, and use</li>
-              </ul>
-            </article>
-
-            <article class="card reveal">
-              <span class="card__icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9 21v-6h6v6"/></svg>
-              </span>
-              <h3 class="h3">Identify course-level patterns</h3>
-              <p class="body">
-                Grading activity can surface recurring misconceptions, weak rubric criteria, and other
-                patterns that may warrant closer instructor attention.
-              </p>
-              <ul class="card__list">
-                <li>Patterns derived from actual assessed work</li>
-                <li>Human review before consequential action</li>
-                <li>Useful with or without an LMS connection</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="how-it-works">
-        <div class="wrap">
-          <div class="section__head reveal">
-            <p class="eyebrow">How it works</p>
-            <h2 class="h2">Four steps, with faculty review built in.</h2>
-          </div>
-          <ol class="steps">
-            <li class="step reveal">
-              <p class="step__n">01</p>
-              <h3 class="h3">Provide course materials</h3>
-              <p class="body">Syllabi, PDFs, rubrics, assignments, and student work provide the academic context.</p>
-            </li>
-            <li class="step reveal">
-              <p class="step__n">02</p>
-              <h3 class="h3">Generate drafts</h3>
-              <p class="body">Edutecnik produces draft scores, rubric-based feedback, teaching materials, and course-level observations.</p>
-            </li>
-            <li class="step reveal">
-              <p class="step__n">03</p>
-              <h3 class="h3">Review and revise</h3>
-              <p class="body">The instructor reviews, edits, approves, or discards each suggestion before it becomes consequential.</p>
-            </li>
-            <li class="step reveal">
-              <p class="step__n">04</p>
-              <h3 class="h3">Use approved work</h3>
-              <p class="body">Approved material can be copied or exported. Future LMS integrations can return approved work to existing academic systems.</p>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <section class="section section--muted" id="getting-started">
-        <div class="wrap">
-          <div class="section__head reveal">
-            <p class="eyebrow">Two ways to start</p>
-            <h2 class="h2">An LMS can extend the workflow,<br /><span class="muted">but it is not required to begin.</span></h2>
-            <p class="lead">Edutecnik can begin with course files alone. An LMS connection can later add rosters, live submissions, gradebook context, and approved write-back.</p>
-          </div>
-
-          <div class="grid grid--2">
-            <article class="card card--door reveal">
-              <span class="pill card__badge"><span class="pill__dot"></span>Available in the pilot</span>
-              <p class="card__doorlabel">A</p>
-              <h3 class="h3">Start with course materials</h3>
-              <p class="body">Syllabi, PDFs, rubrics, assignments, and student work can be added directly, allowing grading and course preparation without an LMS integration.</p>
-              <ul class="card__list">
-                <li>Institutional email and private instructor account</li>
-                <li>AI-generated drafts for grading and preparation</li>
-                <li>Course insights derived from assessed work</li>
-              </ul>
-            </article>
-
-            <article class="card card--door reveal">
-              <span class="pill card__badge"><span class="pill__dot"></span>Integration path</span>
-              <p class="card__doorlabel">B</p>
-              <h3 class="h3">Connect an LMS</h3>
-              <p class="body">Systems such as Canvas can be connected through institutionally approved integration paths when the academic unit is ready.</p>
-              <ul class="card__list">
-                <li>Rosters, submissions, and gradebook context</li>
-                <li>Earlier visibility into students who may need support</li>
-                <li>Approved write-back to the LMS</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="for-whom">
-        <div class="wrap">
-          <div class="section__head reveal">
-            <p class="eyebrow">Who it's for</p>
-            <h2 class="h2">Designed first for faculty,<br /><span class="muted">useful across academic teams.</span></h2>
-          </div>
-          <ul class="roles">
-            <li class="role reveal">
-              <p class="role__name">Professors and instructors</p>
-              <p class="body">Reduce grading and preparation workload while keeping academic judgment in faculty hands.</p>
-            </li>
-            <li class="role reveal">
-              <p class="role__name">Chairs and program directors</p>
-              <p class="body">Review curriculum coverage, course-level signals, and outcomes without displacing instructor judgment.</p>
-            </li>
-            <li class="role reveal">
-              <p class="role__name">Curriculum and assessment teams</p>
-              <p class="body">Connect learning outcomes, assignments, rubrics, and the evidence produced through assessment.</p>
-            </li>
-            <li class="role reveal">
-              <p class="role__name">Academic administration</p>
-              <p class="body">Use governed, aggregated evidence to support reporting and academic decision-making.</p>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="section section--muted" id="trust">
-        <div class="wrap">
-          <div class="section__head reveal">
-            <p class="eyebrow">Trust</p>
-            <h2 class="h2">AI assistance with academic judgment preserved.</h2>
-          </div>
-          <div class="trust reveal">
-            <div class="trust__item">
-              <h3 class="h3">Faculty review</h3>
-              <p class="body">Consequential academic actions require human approval. Edutecnik does not independently finalize grades or contact students.</p>
-            </div>
-            <div class="trust__item">
-              <h3 class="h3">Rubric alignment</h3>
-              <p class="body">Grading suggestions are organized around instructor-defined criteria rather than a generic grading standard.</p>
-            </div>
-            <div class="trust__item">
-              <h3 class="h3">Transparency</h3>
-              <p class="body">AI-generated material is presented as draft output for instructor review and revision.</p>
-            </div>
-            <div class="trust__item">
-              <h3 class="h3">Traceability</h3>
-              <p class="body">Suggestions, edits, and decisions can be recorded to support academic review and accountability.</p>
-            </div>
-            <div class="trust__item">
-              <h3 class="h3">Student privacy</h3>
-              <p class="body">The product is designed to minimize exposure of identifying student information when academic work is processed.</p>
-            </div>
-            <div class="trust__item">
-              <h3 class="h3">Role-based access</h3>
-              <p class="body">Instructor, chair, curriculum, and administration access can be governed according to institutional responsibilities.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="contact">
-        <div class="wrap closer reveal">
-          <p class="eyebrow">Instructor pilot</p>
-          <h2 class="h2" style="margin-top: 16px">Edutecnik can be evaluated with a real course.</h2>
-          <p class="lead">Pilot access is available to instructors using an institutional email. Academic units may also contact Edutecnik regarding rubric-aligned AI assistance, course preparation, and future LMS integration.</p>
-          <div class="cta-row">
-            <a class="btn btn--primary" href="mailto:acceso@edutecnik.com?subject=Edutecnik%20%E2%80%94%20access%20request">
-              Request access
-              <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a class="btn btn--secondary" href="mailto:acceso@edutecnik.com?subject=Edutecnik%20%E2%80%94%20pilot">Contact Edutecnik</a>
-          </div>
-          <p class="fine">Email: acceso@edutecnik.com</p>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <div class="wrap">
-        <div class="footer__inner">
-          <a class="brand" href="#top" aria-label="Edutecnik">
-            <img src="/assets/edutecnik-mark.png" alt="Edutecnik logo" class="brand__mark" />
-            <span>Edutecnik</span>
-            <span class="brand__sub">· academic intelligence</span>
-          </a>
-          <nav class="footer__links" aria-label="Footer navigation">
-            <a href="#product">Product</a>
-            <a href="#how-it-works">How it works</a>
-            <a href="#trust">Trust</a>
-            <a href="#contact">Request access</a>
-            <a href="mailto:acceso@edutecnik.com">Contact</a>
-          </nav>
-        </div>
-        <div class="footer__legal">
-          <p class="fine">© 2026 Edutecnik. AI assists; instructors decide.</p>
-        </div>
+<section class="alt wrap" id="alturas">
+  <div class="alt__t">
+    <h2>The class, a group,<br>each <em data-m="under">student</em></h2>
+    <p class="lead">Personalizing is not preparing thirty different classes. Edutecnik proposes what to do at three heights: with everyone, with a group, and with each person. To lift each one from where they are, not to level them out.</p>
+  </div>
+  <div class="alt__cols">
+    <article class="alt__c">
+      <p class="alt__n">1</p>
+      <h3>The class</h3>
+      <p class="alt__q">What do I revisit with everyone?</p>
+      <div class="alt__viz" aria-hidden="true">
+        <div class="dots24"><i class="ss"></i><i class="ss"></i><i class="s"></i><i class="p"></i><i class="s"></i><i class="p"></i><i class="ss"></i><i class="p"></i><i class="s"></i><i class="p"></i><i class="s"></i><i class="p"></i><i class="ss"></i><i class="p"></i><i class="s"></i><i class="p"></i><i class="s"></i><i class="p"></i><i class="ss"></i><i class="p"></i><i class="s"></i><i class="p"></i><i class="p"></i><i class="ss"></i></div>
+        <p class="alt__say"><span class="k">Open the next class with</span>How to use a source to back an idea. 11 of 24 still need it.</p>
       </div>
-    </footer>
+    </article>
+    <article class="alt__c">
+      <p class="alt__n">2</p>
+      <h3>A group</h3>
+      <p class="alt__q">Whom do I work with apart?</p>
+      <div class="alt__viz" aria-hidden="true">
+        <p class="alt__grp"><span class="k">Find them first · same difficulty</span><span class="tag p">Sofía L.</span> <span class="tag p">Philip O.</span> <span class="tag p">Sara S.</span></p>
+        <p class="alt__grp"><span class="k">Lean on</span><span class="tag ss">Juliana P.</span> <span class="tag ss">Laura S.</span></p>
+        <p class="soon">Work tables that mix those who are solid with those who need support, ready to project. <small>On its way</small></p>
+      </div>
+    </article>
+    <article class="alt__c">
+      <p class="alt__n">3</p>
+      <h3>Each student</h3>
+      <p class="alt__q">What do I give each one?</p>
+      <div class="alt__viz" aria-hidden="true">
+        <p class="alt__who"><b>Sofía L.</b><span class="path"><i class="p">T1</i><i class="p">T2</i><i class="s">T3 ↑</i></span></p>
+        <p class="alt__row"><span class="k">Found hard</span>Using a source as evidence</p>
+        <p class="alt__row"><span class="k">Works for her</span>Starting from a concrete example</p>
+        <p class="note note--alt">speaks better than she writes</p>
+        <p class="soon">A challenge at her level and a visual explanation of what she missed. <small>On its way</small></p>
+      </div>
+    </article>
+  </div>
+</section>
 
-    <script src="/main.js" defer></script>
-  </body>
+<section class="each" id="cada-uno"><div class="wrap">
+  <h2>The same question,<br>three <em>different</em> conversations</h2>
+  <p class="lead">To personalize is to lift each person from where they are: support for those behind, a bigger challenge for those ahead. Here, three answers to «Why did Rome fall?».</p>
+  <div class="talk">
+    <div class="talk__tabs" role="tablist" aria-label="Students">
+      <button role="tab" id="t0" aria-controls="p0" aria-selected="true"><b>Sofía L.</b><span class="p">Partially</span></button>
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1"><b>Daniel R.</b><span class="s">Satisfactory</span></button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><b>Juliana P.</b><span class="ss">Outstanding</span></button>
+    </div>
+    <div class="talk__p" role="tabpanel" id="p0" aria-labelledby="t0"><div class="ans"><span class="k">Wrote</span><p class="hand">The economic crisis: the army cost too much and taxes went up.</p></div><div class="fb"><span class="k">Proposed comment</span><p>You explained one cause well. Now back it up: find a fact about taxes in reading 2 and use it as evidence.</p></div></div>
+    <div class="talk__p" role="tabpanel" id="p1" aria-labelledby="t1" hidden><div class="ans"><span class="k">Wrote</span><p class="hand">According to reading 2, taxes tripled. There were also invasions.</p></div><div class="fb"><span class="k">Proposed comment</span><p>You already use a source. Now connect it: why did higher taxes weaken the empire? Explain that step.</p></div></div>
+    <div class="talk__p" role="tabpanel" id="p2" aria-labelledby="t2" hidden><div class="ans"><span class="k">Wrote</span><p class="hand">According to reading 2, taxes tripled and many farmers left their land; with smaller harvests, there was nothing to pay the army with.</p></div><div class="fb"><span class="k">Proposed comment</span><p>Your argument is complete: cause, source, and consequence. A challenge: reading 4 says the fall was slower than it looks. How would you answer it?</p></div></div>
+  </div>
+</div></section>
+
+<section class="dash" id="clase"><div class="wrap">
+  <div class="dash__t">
+    <h2>Your class,<br>at a <em>glance</em></h2>
+    <p class="lead">Every graded assignment feeds a picture of the whole class: what is mastered, what is hard, who is ahead and whom to look at first. No spreadsheets to build.</p>
+  </div>
+  <div class="dash__grid">
+    <article class="tile tile--map">
+      <p class="k">Class map · Assignment 3 · 24 students</p>
+      <h3>Where the class gets stuck</h3>
+      <div class="hm" id="hm" data-rows="Identifies causes|Explains how they mattered|Uses sources as evidence"></div>
+      <p class="legend2"><span><i class="ss"></i>Outstanding</span><span><i class="s"></i>Satisfactory</span><span><i class="p"></i>Partially</span></p>
+    </article>
+    <article class="tile tile--rhythm">
+      <p class="k">Pace</p>
+      <h3>Who is ahead and who is falling behind</h3>
+      <div class="lane"><span>Ahead <b>8</b></span><div><i class="ss" style="--i:0" title="Juliana P.">JP</i><i class="ss" style="--i:1" title="Laura S.">LS</i><i class="ss" style="--i:2" title="Wei L.">WL</i><i class="ss" style="--i:3" title="Daniel R.">DR</i><i class="ss" style="--i:4" title="Clara T.">CT</i><i class="ss" style="--i:5" title="Ana M.">AM</i><i class="ss" style="--i:6" title="Mateo G.">MG</i><i class="ss" style="--i:7" title="Valentina R.">VR</i></div></div>
+      <div class="lane"><span>On pace <b>11</b></span><div><i class="s" style="--i:0" title="Nicol S.">NS</i><i class="s" style="--i:1" title="Lucas F.">LF</i><i class="s" style="--i:2" title="Isabel C.">IC</i><i class="s" style="--i:3" title="Diego A.">DA</i><i class="s" style="--i:4" title="Martina Q.">MQ</i><i class="s" style="--i:5" title="Samuel B.">SB</i><i class="s" style="--i:6" title="Elena V.">EV</i><i class="s" style="--i:7" title="Tomás R.">TR</i><i class="s" style="--i:8" title="Andrés K.">AK</i><i class="s" style="--i:9" title="Paula N.">PN</i><i class="s" style="--i:10" title="Iván D.">ID</i></div></div>
+      <div class="lane lane--slow"><span>Falling behind <b>5</b></span><div><i class="p" style="--i:0" title="Sofía L.">SL</i><i class="p" style="--i:1" title="Philip O.">PO</i><i class="p" style="--i:2" title="Sara S.">SS</i><i class="p" style="--i:3" title="Omar H.">OH</i><i class="p" style="--i:4" title="Camila J.">CJ</i></div></div>
+      <p class="lift">To lift this band: <b>Uses sources as evidence</b></p>
+    </article>
+    <article class="tile tile--trend">
+      <p class="k">From one assignment to the next</p>
+      <h3>Uses sources as evidence</h3>
+      <p class="big"><span class="up">+25</span> points since assignment 2</p>
+      <div class="trend"><svg viewBox="0 0 320 130" preserveAspectRatio="none" aria-hidden="true"><path class="grid" d="M0 20H320M0 65H320M0 110H320"/><path class="l2" d="M6 32 L160 26 L314 24"/><path class="l1" d="M6 98 L160 86 L314 56"/></svg><i class="dotp" style="left:1.88%;top:75.38%"></i><i class="dotp" style="left:50.00%;top:66.15%"></i><i class="dotp end" style="left:98.12%;top:43.08%"></i><b class="tv" style="left:98.12%;top:43.08%">54 %</b><b class="tv tv--m" style="left:50%;top:66.15%">29 %</b></div>
+      <p class="axis"><span>Assignment 1</span><span>Assignment 2</span><span>Assignment 3</span></p>
+      <p class="legend2"><span><i class="l1c"></i>Uses sources</span><span><i class="l2c"></i>Identifies causes</span></p>
+    </article>
+    <article class="tile tile--find">
+      <p class="k">Finding</p>
+      <p class="big"><b>11</b> of 24</p>
+      <h3>still do not use a source to back their idea</h3>
+      <div class="row24" aria-hidden="true"><i class="p" style="--i:0"></i><i class="p" style="--i:1"></i><i class="p" style="--i:2"></i><i class="p" style="--i:3"></i><i class="p" style="--i:4"></i><i class="p" style="--i:5"></i><i class="p" style="--i:6"></i><i class="p" style="--i:7"></i><i class="p" style="--i:8"></i><i class="p" style="--i:9"></i><i class="p" style="--i:10"></i><i class="s" style="--i:11"></i><i class="s" style="--i:12"></i><i class="s" style="--i:13"></i><i class="s" style="--i:14"></i><i class="s" style="--i:15"></i><i class="s" style="--i:16"></i><i class="s" style="--i:17"></i><i class="s" style="--i:18"></i><i class="s" style="--i:19"></i><i class="s" style="--i:20"></i><i class="s" style="--i:21"></i><i class="s" style="--i:22"></i><i class="s" style="--i:23"></i></div>
+      <div class="action"><span class="k">Edutecnik proposes</span><p>Open Thursday with 15 minutes on “how to use a source”, and seat each of them next to someone who already does it.</p><p class="btns"><span>Approve</span><span>Change</span></p></div>
+    </article>
+  </div>
+  <p class="dash__soon">Reports for program directors: how each course is progressing, with evidence. <small>On its way</small></p>
+</div></section>
+
+<section class="grade wrap" id="calificar">
+  <div class="grade__t">
+    <h2>You set the <em data-m="double ink">bar</em></h2>
+    <p class="lead">You grade five papers the way you always do. Edutecnik learns from those decisions and proposes a grade for the rest.</p>
+    <p>When it is unsure, it says so and shows you why. No grade counts until you save it.</p>
+  </div>
+  <div class="gt" aria-hidden="true">
+    <p class="gt__c">Criterion: <b>Argues with evidence</b></p>
+    <p class="gt__g ink">1 · You grade</p>
+    <ul class="mine"><li style="--d:0"><span>Ana M.</span><i>Satisfactory</i></li><li style="--d:1"><span>Daniel R.</span><i>Satisfactory</i></li><li style="--d:2"><span>Juliana P.</span><i>Outstanding</i></li><li style="--d:3"><span>Philip O.</span><i>Partially</i></li><li style="--d:4"><span>Wei L.</span><i>Outstanding</i></li></ul>
+    <p class="gt__g">2 · Edutecnik proposes the rest. Where unsure, it asks you</p>
+    <ul><li style="--d:6"><span>Nicol S.</span><i>Satisfactory</i></li><li style="--d:7"><span>Omar H.</span><i class="doubt">Satisfactory or Partially?<small>Uses a source but does not explain it</small></i><span class="note note--grade">Partially: needs to explain it</span></li><li style="--d:8"><span>Clara T.</span><i>Outstanding</i></li><li style="--d:9"><span>Sara S.</span><i>Partially</i></li></ul>
+  </div>
+</section>
+
+<section class="trust wrap" id="confianza">
+  <h2>Edutecnik proposes.<br>The teacher <em class="u">decides<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5 C 40 5.5, 110 4.2, 197 6.8"/></svg></em>.</h2>
+  <dl>
+    <div><dt>Nothing goes out by itself</dt><dd>No comment or grade reaches a student without your approval.</dd></div>
+    <div><dt>Your criteria</dt><dd>The work follows your rubric, your material, and your way of grading.</dd></div>
+    <div><dt>Always with evidence</dt><dd>Each proposal shows which part of the work it rests on, so you can check it.</dd></div>
+    <div><dt>The whole class at once</dt><dd>You upload the whole class's work, scanned or photographed, and you confirm whose each one is.</dd></div>
+    <div><dt>Plain dealing</dt><dd>Edutecnik uses artificial intelligence to read and propose. It can be wrong, which is why the last word is yours.</dd></div>
+  </dl>
+</section>
+
+<section class="start" id="contacto"><div class="wrap start__in">
+  <div>
+    <h2>Start with<br>a <em>real</em> course</h2>
+    <p class="lead">All you need is your syllabus and an institutional email. There is no platform to connect.</p>
+    <div class="ctas"><a class="btn" href="https://app.edutecnik.com/auth?lang=en">Try it free with your course</a><a class="mail" href="mailto:acceso@edutecnik.com?subject=Edutecnik%20-%20institution">Are you an institution? Let's talk</a></div>
+    <p class="fine">Sign in with your email or Google account. The free trial covers roughly one assignment for your class; if you want more, ask from inside the app.</p>
+  </div>
+  <ul>
+    <li><b>Instructors</b>Know each student and prepare the class they need.</li>
+    <li><b>Program directors</b>Talk about what is being learned, with evidence. Write to us to explore it.</li>
+    <li><b>Canvas <small>On its way</small></b>Use Edutecnik from your university's platform.</li>
+  </ul>
+</div></section>
+</main>
+<footer class="wrap footer"><a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a><span>© 2026 Edutecnik. The data on this page is illustrative.</span></footer>
+<script src="/main.js?v=31" defer></script>
+</body>
 </html>

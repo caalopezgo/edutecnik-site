@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="[[es||en]]">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>[[Edutecnik | Enseñarle a cada estudiante||Edutecnik | Teach every student]]</title>
+<meta name="description" content="[[Edutecnik ayuda a los profesores a personalizar la enseñanza: entiende qué sabe y qué le cuesta a cada estudiante, y propone el siguiente paso para la clase, un grupo o una persona.||Edutecnik helps instructors personalize teaching: it understands what each student knows and finds hard, and proposes the next step for the class, a group, or one person.]]">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://www.edutecnik.com/[[es/||]]">
+<link rel="alternate" hreflang="en" href="https://www.edutecnik.com/">
+<link rel="alternate" hreflang="es" href="https://www.edutecnik.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://www.edutecnik.com/">
+<link rel="icon" type="image/png" href="/assets/edutecnik-mark.png?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Edutecnik">
+<meta property="og:locale" content="[[es_CO||en_US]]">
+<meta property="og:url" content="https://www.edutecnik.com/[[es/||]]">
+<meta property="og:title" content="[[Edutecnik | Enseñarle a cada estudiante||Edutecnik | Teach every student]]">
+<meta property="og:description" content="[[Entiende cómo aprende cada estudiante y decide qué enseñar después.||See how each student is learning and decide what to teach next.]]">
+<meta property="og:image" content="https://www.edutecnik.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.className += ' js';</script>
+[[||<script>try{var n=navigator,l=n.language;if(n.languages&&n.languages.length)l=n.languages[0];var s=localStorage.getItem('lang');if(s==='es'||(!s&&/^es/i.test(l)))location.replace('/es/'+location.hash)}catch(e){}</script>]]
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+<link rel="stylesheet" href="/styles.css?v=44">
+</head>
+<body>
+<a class="skip" href="#main">[[Ir al contenido||Skip to content]]</a>
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a>
+    <nav class="nav" aria-label="[[Principal||Main]]">
+      <a href="#privacidad">[[Privacidad||Privacy]]</a>
+      <a href="#ciclo">[[Cómo funciona||How it works]]</a>
+      <a href="#cada-uno">[[Cada estudiante||Each student]]</a>
+      <a href="#clase">[[Tu clase||Your class]]</a>
+      <a href="#calificar">[[Calificar||Grading]]</a>
+      <a href="#confianza">[[Confianza||Trust]]</a>
+    </nav>
+    <div class="header__end">
+      <div class="lang"><button type="button" class="lang__b" aria-haspopup="true" aria-expanded="false" aria-label="[[Idioma||Language]]" title="[[Idioma||Language]]"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M2 10h16M10 2c2.6 2.3 3.8 5 3.8 8s-1.2 5.7-3.8 8c-2.6-2.3-3.8-5-3.8-8s1.2-5.7 3.8-8z"/></svg></button><div class="lang__m" hidden><a href="/" lang="en" hreflang="en" data-lang="en" [[||aria-current="true"]]>English</a><a href="/es/" lang="es" hreflang="es" data-lang="es" [[aria-current="true"||]]>Español</a></div></div>
+      <a class="signin" href="https://app.edutecnik.com/auth?mode=signin&amp;lang=[[es||en]]">[[Entrar||Sign in]]</a><a class="btn btn--sm" href="https://app.edutecnik.com/auth?lang=[[es||en]]">[[Probar gratis||Try it free]]</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero wrap" id="top">
+  <div class="hero__txt">
+  <h1>[[Una clase.<br>Muchas maneras<br>de <em data-m="under">aprender</em>.||One class.<br>Many ways<br>of <em data-m="under">learning</em>.]]</h1>
+  <div class="hero__side">
+    <p class="voice"><span class="voice__who"><span class="dot" aria-hidden="true"></span>Edutecnik</span><span class="voice__t">[[Leo el trabajo de cada estudiante y te muestro qué entendió, qué le cuesta y qué podrías enseñarle después. Así personalizas tu enseñanza, aunque la clase sea grande.||I read each student's work and show you what they understood, what they find hard, and what you could teach them next. So you can personalize your teaching, even in a large class.]]</span></p>
+    <div class="ctas"><a class="btn" href="https://app.edutecnik.com/auth?lang=[[es||en]]">[[Probar gratis||Try it free]]</a><a class="btn btn--quiet" href="#ciclo">[[Ver cómo funciona||See how it works]]</a></div>
+  </div>
+  </div>
+  <svg class="fan" id="fan" viewBox="0 0 600 640" aria-hidden="true"></svg>
+</section>
+
+<section class="demo wrap">
+  <div class="stage" id="stage" data-state="read">
+    <div class="stage__top">
+      <div class="subj" role="group" aria-label="[[Materia||Subject]]"><button type="button" data-case="0" aria-pressed="true">[[Historia||History]]</button><button type="button" data-case="1" aria-pressed="false">[[Biología||Biology]]</button><button type="button" data-case="2" aria-pressed="false">[[Literatura||Literature]]</button><button type="button" data-case="3" aria-pressed="false">[[Cálculo||Calculus]]</button></div>
+      <button type="button" class="again" id="again" hidden>[[Probar otra nota||Try another grade]]</button>
+    </div>
+    <div class="cases">
+      <article class="case" data-proposal="p" data-who="Sofía L.">
+        <div class="work">
+          <p class="work__meta">[[Historia · Tarea 3 · 24 trabajos||History · Assignment 3 · 24 papers]]</p>
+          <p class="work__who">Sofía L.</p>
+          <p class="work__q">[[¿Por qué cayó el Imperio romano de Occidente? Usa al menos una fuente.||Why did the Western Roman Empire fall? Use at least one source.]]</p>
+          <p class="work__a">[[Roma cayó por varias razones. La más importante fue la crisis económica: <mark class="ev">el imperio gastaba demasiado en el ejército y subió los impuestos</mark>. Además, las invasiones debilitaron las fronteras.||Rome fell for several reasons. The most important was the economic crisis: <mark class="ev">the empire spent too much on the army and raised taxes</mark>. Invasions also weakened the borders.]]</p>
+        </div>
+        <div class="reading">
+          <p class="crit"><span class="k">[[Criterio de tu rúbrica||Your rubric criterion]]</span>[[Argumenta con evidencia||Argues with evidence]]</p>
+          <ul class="notes"><li class="ok">[[Da una causa y explica cómo funcionó.||Gives a cause and explains how it worked.]]</li><li class="miss">[[No cita ninguna fuente, y la consigna lo pide.||Cites no source, and the prompt asks for one.]]</li></ul>
+          <p class="propose"><span class="k">[[Propongo||I propose]]</span><b class="lvc-p">[[Parcialmente||Partially]]</b></p>
+          <div class="decide">
+            <p class="k">[[¿Y tú? La nota la pones tú.||And you? The grade is yours to give.]]</p>
+            <div class="lv-btns"><button type="button" data-lv="ss" aria-pressed="false">[[Sobresaliente||Outstanding]]</button><button type="button" data-lv="s" aria-pressed="false">[[Satisfactorio||Satisfactory]]</button><button type="button" data-lv="p" aria-pressed="false">[[Parcialmente||Partially]]</button><button type="button" data-lv="nc" aria-pressed="false">[[No cumple||Not met]]</button></div>
+          </div>
+          <div class="doubt" hidden>
+            <p>[[La consigna pide al menos una fuente y no encuentro ninguna en el trabajo. ¿La viste en otra parte?||The prompt asks for at least one source and I find none in the paper. Did you see it somewhere else?]]</p>
+            <div class="doubt__btns"><button type="button" class="keep">[[Mantener mi nota||Keep my grade]]</button><button type="button" class="look">[[Volver a mirar||Look again]]</button></div>
+          </div>
+        </div>
+      </article>
+      <article class="case" data-proposal="s" data-who="Mateo G." hidden>
+        <div class="work">
+          <p class="work__meta">[[Biología · Laboratorio 2 · 31 trabajos||Biology · Lab 2 · 31 papers]]</p>
+          <p class="work__who">Mateo G.</p>
+          <p class="work__q">[[¿Qué le pasa a una célula vegetal en agua con mucha sal? Explica por qué.||What happens to a plant cell in very salty water? Explain why.]]</p>
+          <p class="work__a">[[<mark class="ev">La célula pierde agua por ósmosis</mark>, porque el agua va de donde hay menos sal a donde hay más. <mark class="ev">Por eso la célula se encoge.</mark>||<mark class="ev">The cell loses water through osmosis</mark>, because water moves from where there is less salt to where there is more. <mark class="ev">That is why the cell shrinks.</mark>]]</p>
+        </div>
+        <div class="reading">
+          <p class="crit"><span class="k">[[Criterio de tu rúbrica||Your rubric criterion]]</span>[[Explica el proceso||Explains the process]]</p>
+          <ul class="notes"><li class="ok">[[Nombra el proceso, la dirección del agua y la consecuencia.||Names the process, the direction of water, and the result.]]</li><li class="miss">[[No dice qué papel cumple la membrana, que tu rúbrica pide para «Sobresaliente».||Does not say what the membrane does, which your rubric asks for «Outstanding».]]</li></ul>
+          <p class="propose"><span class="k">[[Propongo||I propose]]</span><b class="lvc-s">[[Satisfactorio||Satisfactory]]</b></p>
+          <div class="decide">
+            <p class="k">[[¿Y tú? La nota la pones tú.||And you? The grade is yours to give.]]</p>
+            <div class="lv-btns"><button type="button" data-lv="ss" aria-pressed="false">[[Sobresaliente||Outstanding]]</button><button type="button" data-lv="s" aria-pressed="false">[[Satisfactorio||Satisfactory]]</button><button type="button" data-lv="p" aria-pressed="false">[[Parcialmente||Partially]]</button><button type="button" data-lv="nc" aria-pressed="false">[[No cumple||Not met]]</button></div>
+          </div>
+          <div class="doubt" hidden>
+            <p>[[Para «Sobresaliente» tu rúbrica pide explicar el papel de la membrana, y aquí no aparece. ¿Lo ves distinto?||For «Outstanding» your rubric asks for the role of the membrane, and it is not here. Do you see it differently?]]</p>
+            <div class="doubt__btns"><button type="button" class="keep">[[Mantener mi nota||Keep my grade]]</button><button type="button" class="look">[[Volver a mirar||Look again]]</button></div>
+          </div>
+        </div>
+      </article>
+      <article class="case" data-proposal="s" data-who="Valentina R." hidden>
+        <div class="work">
+          <p class="work__meta">[[Literatura · Ensayo 1 · 18 trabajos||Literature · Essay 1 · 18 papers]]</p>
+          <p class="work__who">Valentina R.</p>
+          <p class="work__q">[[¿Qué representa Macondo en <i>Cien años de soledad</i>?||What does Macondo stand for in <i>One Hundred Years of Solitude</i>?]]</p>
+          <p class="work__a">[[<mark class="ev">Macondo representa a América Latina.</mark> Empieza aislado y puro, y <mark class="ev">termina destruido por la compañía bananera</mark>, como muchos países con las empresas extranjeras.||<mark class="ev">Macondo stands for Latin America.</mark> It begins isolated and pure, and <mark class="ev">ends destroyed by the banana company</mark>, like many countries with foreign firms.]]</p>
+        </div>
+        <div class="reading">
+          <p class="crit"><span class="k">[[Criterio de tu rúbrica||Your rubric criterion]]</span>[[Interpreta con apoyo en el texto||Interprets with support from the text]]</p>
+          <ul class="notes"><li class="ok">[[Propone una lectura propia y la apoya en un episodio de la novela.||Offers its own reading and supports it with an episode of the novel.]]</li><li class="miss">[[«Aislado y puro» queda sin desarrollar.||«Isolated and pure» is left unexplained.]]</li></ul>
+          <p class="propose"><span class="k">[[Propongo||I propose]]</span><b class="lvc-s">[[Satisfactorio||Satisfactory]]</b></p>
+          <div class="decide">
+            <p class="k">[[¿Y tú? La nota la pones tú.||And you? The grade is yours to give.]]</p>
+            <div class="lv-btns"><button type="button" data-lv="ss" aria-pressed="false">[[Sobresaliente||Outstanding]]</button><button type="button" data-lv="s" aria-pressed="false">[[Satisfactorio||Satisfactory]]</button><button type="button" data-lv="p" aria-pressed="false">[[Parcialmente||Partially]]</button><button type="button" data-lv="nc" aria-pressed="false">[[No cumple||Not met]]</button></div>
+          </div>
+          <div class="doubt" hidden>
+            <p>[[Para «Sobresaliente» pides que cada idea esté desarrollada, y «aislado y puro» queda sin explicar. ¿Lo ves distinto?||For «Outstanding» you ask for every idea to be developed, and «isolated and pure» is left unexplained. Do you see it differently?]]</p>
+            <div class="doubt__btns"><button type="button" class="keep">[[Mantener mi nota||Keep my grade]]</button><button type="button" class="look">[[Volver a mirar||Look again]]</button></div>
+          </div>
+        </div>
+      </article>
+      <article class="case" data-proposal="p" data-who="Ana M." hidden>
+        <div class="work">
+          <p class="work__meta">[[Cálculo I · Tarea 4 · 24 trabajos||Calculus I · Assignment 4 · 24 papers]]</p>
+          <p class="work__who">Ana M.</p>
+          <p class="work__q">[[Deriva <i>f(x) = sin(x²)</i> y explica cada paso.||Differentiate <i>f(x) = sin(x²)</i> and explain each step.]]</p>
+          <p class="work__a">[[<mark class="ev">La de afuera es el seno, su derivada es coseno</mark>: f′(x) = cos(x²).||<mark class="ev">The outer one is sine, its derivative is cosine</mark>: f′(x) = cos(x²).]]</p>
+        </div>
+        <div class="reading">
+          <p class="crit"><span class="k">[[Criterio de tu rúbrica||Your rubric criterion]]</span>[[Aplica la regla de la cadena||Applies the chain rule]]</p>
+          <ul class="notes"><li class="ok">[[Reconoce la función de afuera y la deriva bien.||Spots the outer function and differentiates it correctly.]]</li><li class="miss">[[Falta multiplicar por la derivada de adentro (2x).||The inner derivative (2x) is missing.]]</li></ul>
+          <p class="propose"><span class="k">[[Propongo||I propose]]</span><b class="lvc-p">[[Parcialmente||Partially]]</b></p>
+          <div class="decide">
+            <p class="k">[[¿Y tú? La nota la pones tú.||And you? The grade is yours to give.]]</p>
+            <div class="lv-btns"><button type="button" data-lv="ss" aria-pressed="false">[[Sobresaliente||Outstanding]]</button><button type="button" data-lv="s" aria-pressed="false">[[Satisfactorio||Satisfactory]]</button><button type="button" data-lv="p" aria-pressed="false">[[Parcialmente||Partially]]</button><button type="button" data-lv="nc" aria-pressed="false">[[No cumple||Not met]]</button></div>
+          </div>
+          <div class="doubt" hidden>
+            <p>[[Al resultado le falta el factor 2x, que es justo lo que mide este criterio. ¿Lo viste en otra parte del trabajo?||The result is missing the 2x factor, which is exactly what this criterion measures. Did you see it elsewhere in the paper?]]</p>
+            <div class="doubt__btns"><button type="button" class="keep">[[Mantener mi nota||Keep my grade]]</button><button type="button" class="look">[[Volver a mirar||Look again]]</button></div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="says" aria-live="polite">
+      <span class="dot" aria-hidden="true"></span>
+      <p data-say="read">[[Leí el trabajo de <span data-name></span> con tu criterio. Esto encontré; <b>la nota la pones tú.</b>||I read <span data-name></span>'s paper against your criterion. Here is what I found; <b>the grade is yours.</b>]]</p>
+      <p data-say="same">[[Coincidimos en <span data-level></span>. <b>Lo guardo como ejemplo para leer los demás trabajos.</b>||We agree on <span data-level></span>. <b>I keep it as an example for reading the other papers.</b>]]</p>
+      <p data-say="lower">[[Fuiste más exigente que yo. <b>Lo tomo como tu vara y vuelvo a mirar los trabajos que se parecen a este.</b>||You were stricter than me. <b>I take it as your bar and look again at the papers like this one.</b>]]</p>
+      <p data-say="higher">[[Le pusiste <span data-level></span>. <b>Tengo una duda antes de guardarla</b>; la decisión sigue siendo tuya.||You gave it <span data-level></span>. <b>I have one doubt before saving it</b>; the decision is still yours.]]</p>
+      <p data-say="kept">[[Queda <span data-level></span>, como decidiste. <b>Lo uso como ejemplo para los demás trabajos.</b>||It stays <span data-level></span>, as you decided. <b>I use it as an example for the other papers.</b>]]</p>
+    </div>
+  </div>
+</section>
+
+<section class="sheet wrap" id="hoja">
+  <div class="sheet__t">
+    <h2>[[Su trabajo,<br><em>leído</em>||Their work,<br><em>read</em>]]</h2>
+    <p class="lead">[[Edutecnik lee la hoja escrita a mano, marca dónde está la evidencia de cada criterio y te explica por qué propone cada nivel. Tú revisas, cambias lo que quieras y decides.||Edutecnik reads the handwritten page, marks where the evidence for each criterion is, and explains why it proposes each level. You review it, change whatever you want, and decide.]]</p>
+  </div>
+  <div class="sheet__in">
+    <div>
+    <figure class="paper" aria-label="[[Trabajo escrito a mano por Sofía L., con marcas||Handwritten work by Sofía L., with marks]]">
+      <div class="paper__head"><span>Sofía L.</span><span>[[Historia · 7.º B||History · Grade 7B]]</span></div>
+      <p class="paper__q">[[¿Por qué cayó Roma? Usa al menos una fuente.||Why did Rome fall? Use at least one source.]]</p>
+      <p class="paper__a">[[Roma cayó por varias razones. La principal fue <mark class="m" data-k="ok" data-s="hl" data-c="1"><b>1</b>la crisis económica: el ejército costaba demasiado y subieron los impuestos</mark>. <mark class="m" data-k="fix" data-s="box" data-c="2"><b>2</b>La gente estaba <s>cansada</s> molesta y muchos ya no querían pagar.</mark> También <mark class="m" data-k="ok" data-s="hl" data-c="1">llegaron los pueblos bárbaros por la frontera</mark>. Como dice <mark class="m" data-k="fix" data-s="circle" data-c="3">el libro</mark><b class="mtag" data-k="fix">3</b>, <mark class="m" data-k="ask" data-s="bracket" data-c="1"><b>1</b>era un imperio muy grande y difícil de cuidar.</mark>||Rome fell for several reasons. The main one was <mark class="m" data-k="ok" data-s="hl" data-c="1"><b>1</b>the economic crisis: the army cost too much and taxes went up</mark>. <mark class="m" data-k="fix" data-s="box" data-c="2"><b>2</b>People were <s>tired</s> angry and many did not want to pay anymore.</mark> Also <mark class="m" data-k="ok" data-s="hl" data-c="1">the barbarian peoples came across the border</mark>. As <mark class="m" data-k="fix" data-s="circle" data-c="3">the book</mark><b class="mtag" data-k="fix">3</b> says, <mark class="m" data-k="ask" data-s="bracket" data-c="1"><b>1</b>it was a very big empire and hard to look after.</mark>]]</p>
+      <svg class="ink" aria-hidden="true"></svg>
+    </figure>
+    <p class="legend"><span data-k="ok">[[Bien||Good]]</span><span data-k="fix">[[A corregir||To fix]]</span><span data-k="ask">[[Revisa||Check this]]</span><em>[[Resaltado, círculo, recuadro o corchete, según lo que se marca.||Highlight, circle, box or bracket, depending on what is marked.]]</em></p>
+    </div>
+    <div class="read">
+      <p class="read__who"><span class="dot" aria-hidden="true"></span>[[Lo que leí||What I read]]</p>
+      <ol class="crit">
+        <li class="lvc-s" data-c="1" tabindex="0"><span class="n">1</span><div><p><b>[[Identifica causas||Identifies causes]]</b><i>[[Satisfactorio||Satisfactory]]</i></p><p>[[Nombra dos causas: la crisis económica y las invasiones. ¿La última frase es una tercera? Te la marco para que la revises.||Names two causes: the economic crisis and the invasions. Is the last sentence a third one? I marked it for you to check.]]</p></div></li>
+        <li class="lvc-p" data-c="2" tabindex="0"><span class="n">2</span><div><p><b>[[Explica cómo influyen||Explains how they mattered]]</b><i>[[Parcialmente||Partially]]</i></p><p>[[Dice que la gente no quería pagar, pero no explica por qué eso debilitó al imperio.||Says people did not want to pay, but not why that weakened the empire.]]</p></div></li>
+        <li class="lvc-nc" data-c="3" tabindex="0"><span class="n">3</span><div><p><b>[[Usa fuentes como evidencia||Uses sources as evidence]]</b><i>[[No cumple||Not met]]</i></p><p>[[Menciona «el libro», pero no dice cuál ni qué dato usa. La consigna pide una fuente.||Mentions “the book”, but not which one or what fact it uses. The task asks for a source.]]</p></div></li>
+      </ol>
+      <div class="fb2"><span class="k">[[Comentario propuesto para Sofía · lo puedes editar||Proposed comment for Sofía · you can edit it]]</span><p>[[Explicaste bien una causa. Ahora sostenla: busca en la lectura 2 un dato sobre los impuestos y úsalo como prueba.||You explained one cause well. Now back it up: find a fact about taxes in reading 2 and use it as evidence.]]</p><p class="note note--fb">[[le agrego: ¡vas bien, Sofía!||adding: good start, Sofía!]]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="priv" id="privacidad"><div class="wrap">
+  <div class="priv__t">
+    <h2>[[El nombre se queda<br><em>contigo</em>||The name stays<br><em>with you</em>]]</h2>
+    <p class="lead">[[Antes de que un trabajo salga de Edutecnik para ser leído, le quitamos todo lo que dice de quién es. El sistema de IA lee el trabajo de «E001»; tú sigues viendo a Sofía.||Before any paper leaves Edutecnik to be read, we remove everything that says whose it is. The AI system reads the work of “E001”; you still see Sofía.]]</p>
+  </div>
+  <div class="priv__viz">
+    <figure class="pc"><figcaption>[[Lo que ves tú||What you see]]</figcaption><div class="pc__page"><p class="pc__id"><span>Sofía López</span><span>[[Cód.||ID]] 2024-1187</span><span>sofia.lopez@colegio.edu</span></p><p class="pc__q">[[¿Por qué cayó Roma?||Why did Rome fall?]]</p><p class="pc__a">[[Roma cayó por varias razones. La principal fue la crisis económica: el ejército costaba demasiado y subieron los impuestos…||Rome fell for several reasons. The main one was the economic crisis: the army cost too much and taxes went up…]]</p></div></figure>
+    <div class="priv__go" aria-hidden="true"><svg viewBox="0 0 80 20"><path pathLength="1" d="M2 10 H74 M66 3 L75 10 L66 17"/></svg><span>[[Antes de salir||Before it leaves]]</span></div>
+    <figure class="pc pc--out"><figcaption>[[Lo que lee el sistema de IA||What the AI system reads]]</figcaption><div class="pc__page"><p class="pc__id"><span class="gone">Sofía López</span><span class="gone">[[Cód.||ID]] 2024-1187</span><span class="gone">sofia.lopez@colegio.edu</span><b class="code">E001</b></p><p class="pc__q">[[¿Por qué cayó Roma?||Why did Rome fall?]]</p><p class="pc__a">[[Roma cayó por varias razones. La principal fue la crisis económica: el ejército costaba demasiado y subieron los impuestos…||Rome fell for several reasons. The main one was the economic crisis: the army cost too much and taxes went up…]]</p></div></figure>
+  </div>
+  <ol class="priv__how">
+    <li><span>1</span><h3>[[Ningún nombre sale||No name leaves]]</h3><p>[[El nombre, el correo y el código de cada estudiante se quedan en Edutecnik.||Each student's name, email and ID stay inside Edutecnik.]]</p></li>
+    <li><span>2</span><h3>[[La IA no sabe de quién es||The AI does not know whose it is]]</h3><p>[[Lee un trabajo anónimo. Tú sí sabes de quién es, y la nota sigue unida a su estudiante.||It reads an anonymous paper. You do know whose it is, and the grade stays with its student.]]</p></li>
+    <li><span>3</span><h3>[[No entrenamos modelos||We train no models]]</h3><p>[[Edutecnik no entrena modelos con los trabajos de tus estudiantes.||Edutecnik trains no models on your students' work.]]</p></li>
+    <li><span>4</span><h3>[[Lo puedes comprobar||You can check it]]</h3><p>[[Antes de que se lea un trabajo, te mostramos qué queda oculto.||Before a paper is read, we show you what stays hidden.]]</p></li>
+  </ol>
+  <p class="priv__more">[[¿Tu institución necesita el detalle técnico para su comité de privacidad? <a href="mailto:acceso@edutecnik.com?subject=Edutecnik%20-%20privacidad">Escríbenos</a>.||Does your institution need the technical detail for its privacy committee? <a href="mailto:acceso@edutecnik.com?subject=Edutecnik%20-%20privacy">Write to us</a>.]]</p>
+</div></section>
+
+<section class="idea wrap">
+  <p class="idea__t" id="idea">[[En una clase grande, un profesor llega a conocer bien a unos cuantos estudiantes. De los demás conoce la nota. Pero cada trabajo entregado cuenta mucho más: cómo razonó esa persona, dónde se perdió y qué está lista para intentar. Edutecnik lee todo eso, para que puedas enseñarle a cada uno.||In a large class, an instructor gets to know a few students well. The rest are known by their grade. But every paper handed in says much more: how that person reasoned, where they got lost, and what they are ready to try. Edutecnik reads all of it, so you can teach each one.]]</p>
+</section>
+
+<section class="cycle wrap" id="ciclo">
+  <h2>[[Un ciclo que se repite<br>con cada <em data-m="under">tarea</em>||A cycle that repeats<br>with every <em data-m="under">assignment</em>]]</h2>
+  <div class="thread" aria-hidden="true"><i id="thread"></i></div>
+
+  <article class="step">
+    <div class="step__t"><h3>[[Lee tu curso||It reads your course]]</h3><p>[[Subes el programa, la tarea, la rúbrica y el material. Edutecnik entiende qué enseñas, en qué orden y qué esperas de un buen trabajo.||You upload the syllabus, the assignment, the rubric, and your material. Edutecnik understands what you teach, in what order, and what you expect from good work.]]</p></div>
+    <div class="viz viz--units" aria-hidden="true">
+      <div><span>1</span>[[Grecia antigua||Ancient Greece]]</div><div class="now"><span>2</span>[[Roma||Rome]]<em>[[ahora||now]]</em></div><div><span>3</span>[[Edad Media||Middle Ages]]</div><div><span>4</span>[[Renacimiento||Renaissance]]</div><div><span>5</span>[[Las revoluciones||The revolutions]]</div>
+    </div>
+  </article>
+
+  <article class="step">
+    <div class="step__t"><h3>[[Escucha a cada estudiante||It listens to each student]]</h3><p>[[Cada trabajo se lee con tu rúbrica, y cada valoración señala la parte del trabajo en la que se apoya. Calificar es la forma en que Edutecnik escucha.||Each paper is read against your rubric, and every judgment points to the part of the work behind it. Grading is how Edutecnik listens.]]</p></div>
+    <div class="viz viz--paper" aria-hidden="true">
+      <p class="k">Sofía L. · [[¿Por qué cayó Roma?||Why did Rome fall?]]</p>
+      <p class="hand">[[La más importante fue la crisis económica: <mark>el imperio gastaba demasiado en el ejército y subió los impuestos</mark>.||The most important was the economic crisis: <mark>the empire spent too much on the army and raised taxes</mark>.]]</p>
+      <div class="prop"><span>[[Argumenta con evidencia||Argues with evidence]]</span><b>[[Parcialmente||Partially]]</b></div>
+      <p class="prop__w">[[Explica bien una causa; no cita ninguna fuente.||Explains one cause well; cites no source.]]</p>
+    </div>
+  </article>
+
+  <article class="step">
+    <div class="step__t"><h3>[[Entiende qué se aprendió||It understands what was learned]]</h3><p>[[Enseñar algo no garantiza que se haya aprendido. El mapa del curso muestra qué está dominado, qué está costando y quién viene subiendo o bajando.||Teaching something does not guarantee it was learned. The course map shows what is mastered, what is hard, and who is going up or down.]]</p></div>
+    <div class="viz viz--map" aria-hidden="true">
+      <div><span>[[Identifica causas||Identifies causes]]</span><div class="bar"><i class="ss" style="--w:14"></i><i class="s" style="--w:8"></i><i class="p" style="--w:2"></i></div></div>
+      <div><span>[[Explica cómo influyen||Explains how they matter]]</span><div class="bar"><i class="ss" style="--w:9"></i><i class="s" style="--w:10"></i><i class="p" style="--w:5"></i></div></div>
+      <div><span>[[Usa fuentes como evidencia||Uses sources as evidence]]</span><div class="bar"><i class="ss" style="--w:5"></i><i class="s" style="--w:8"></i><i class="p" style="--w:11"></i></div></div>
+      <p class="legend"><span><i class="ss"></i>[[Dominado||Mastered]]</span><span><i class="s"></i>[[Avanzando||Progressing]]</span><span><i class="p"></i>[[Costando||Struggling]]</span></p>
+    </div>
+  </article>
+
+  <article class="step">
+    <div class="step__t"><h3>[[Propone el siguiente paso||It proposes the next step]]</h3><p>[[Con qué abrir la clase, a quién mirar primero, en quién apoyarte. Y el plan de clase, armado con tu propio material.||What to open class with, whom to find first, whom to lean on. And the lesson plan, built from your own material.]]</p></div>
+    <div class="viz viz--next" aria-hidden="true">
+      <p class="next__h"><b>[[Tu próxima clase||Your next class]]</b><span>[[Jueves, 10:00||Thursday, 10:00]]</span></p>
+      <div class="next__b">
+        <div><span class="k">[[Abre con||Open with]]</span><p>[[Cómo usar una fuente para sostener una idea||How to use a source to back an idea]]</p></div>
+        <div><span class="k">[[Míralos primero||Find them first]]</span><p><span class="tag p">Sofía L.</span> <span class="tag p">Philip O.</span> <span class="tag p">Sara S.</span></p></div>
+        <div><span class="k">[[Apóyate en||Lean on]]</span><p><span class="tag ss">Juliana P.</span> <span class="tag ss">Laura S.</span></p></div>
+      </div>
+      <p class="note note--next">[[+ 10 min con la lectura 2||+ 10 min on reading 2]]</p>
+    </div>
+  </article>
+
+  <article class="step">
+    <div class="step__t"><h3>[[Vuelve a escuchar||It listens again]] <small>[[En camino||On its way]]</small></h3><p>[[Con la siguiente tarea sabrás si funcionó: quiénes de los que estaban atrás lograron avanzar.||With the next assignment you will know whether it worked: who among those behind moved forward.]]</p></div>
+    <div class="viz viz--again" aria-hidden="true">
+      <svg viewBox="0 0 400 190"><g class="lv"><path d="M60 40H340M60 95H340M60 150H340"/></g><g class="ln"><path pathLength="1" d="M60 150C180 150 220 95 340 95"/><path pathLength="1" d="M60 150C180 150 220 40 340 40"/><path pathLength="1" d="M60 150H340"/></g><g class="pt"><circle cx="60" cy="150" r="6"/><circle cx="340" cy="95" r="6"/><circle cx="340" cy="40" r="6"/><circle cx="340" cy="150" r="6"/></g><text x="60" y="182">[[Tarea 4||Assignment 4]]</text><text x="340" y="182">[[Tarea 5||Assignment 5]]</text></svg>
+    </div>
+  </article>
+</section>
+
+<section class="alt wrap" id="alturas">
+  <div class="alt__t">
+    <h2>[[La clase, un grupo,<br>cada <em data-m="under">estudiante</em>||The class, a group,<br>each <em data-m="under">student</em>]]</h2>
+    <p class="lead">[[Personalizar no es preparar treinta clases distintas. Edutecnik te propone qué hacer en tres alturas: con todos, con un grupo y con cada persona. Para levantar a cada uno desde donde está, no para nivelar.||Personalizing is not preparing thirty different classes. Edutecnik proposes what to do at three heights: with everyone, with a group, and with each person. To lift each one from where they are, not to level them out.]]</p>
+  </div>
+  <div class="alt__cols">
+    <article class="alt__c">
+      <p class="alt__n">1</p>
+      <h3>[[La clase||The class]]</h3>
+      <p class="alt__q">[[¿Qué retomo con todos?||What do I revisit with everyone?]]</p>
+      <div class="alt__viz" aria-hidden="true">
+        <div class="dots24"><i class="ss"></i><i class="ss"></i><i class="s"></i><i class="p"></i><i class="s"></i><i class="p"></i><i class="ss"></i><i class="p"></i><i class="s"></i><i class="p"></i><i class="s"></i><i class="p"></i><i class="ss"></i><i class="p"></i><i class="s"></i><i class="p"></i><i class="s"></i><i class="p"></i><i class="ss"></i><i class="p"></i><i class="s"></i><i class="p"></i><i class="p"></i><i class="ss"></i></div>
+        <p class="alt__say"><span class="k">[[Abre la próxima clase con||Open the next class with]]</span>[[Cómo usar una fuente para sostener una idea. A 11 de 24 les falta.||How to use a source to back an idea. 11 of 24 still need it.]]</p>
+      </div>
+    </article>
+    <article class="alt__c">
+      <p class="alt__n">2</p>
+      <h3>[[Un grupo||A group]]</h3>
+      <p class="alt__q">[[¿Con quiénes trabajo aparte?||Whom do I work with apart?]]</p>
+      <div class="alt__viz" aria-hidden="true">
+        <p class="alt__grp"><span class="k">[[Míralos primero · misma dificultad||Find them first · same difficulty]]</span><span class="tag p">Sofía L.</span> <span class="tag p">Philip O.</span> <span class="tag p">Sara S.</span></p>
+        <p class="alt__grp"><span class="k">[[Apóyate en||Lean on]]</span><span class="tag ss">Juliana P.</span> <span class="tag ss">Laura S.</span></p>
+        <p class="soon">[[Mesas de trabajo que mezclan a quien va firme con quien necesita apoyo, listas para proyectar.||Work tables that mix those who are solid with those who need support, ready to project.]] <small>[[En camino||On its way]]</small></p>
+      </div>
+    </article>
+    <article class="alt__c">
+      <p class="alt__n">3</p>
+      <h3>[[Cada estudiante||Each student]]</h3>
+      <p class="alt__q">[[¿Qué le doy a cada uno?||What do I give each one?]]</p>
+      <div class="alt__viz" aria-hidden="true">
+        <p class="alt__who"><b>Sofía L.</b><span class="path"><i class="p">T1</i><i class="p">T2</i><i class="s">T3 ↑</i></span></p>
+        <p class="alt__row"><span class="k">[[Le costó||Found hard]]</span>[[Usar una fuente como prueba||Using a source as evidence]]</p>
+        <p class="alt__row"><span class="k">[[Le funciona||Works for her]]</span>[[Partir de un ejemplo concreto||Starting from a concrete example]]</p>
+        <p class="note note--alt">[[habla mejor de lo que escribe||speaks better than she writes]]</p>
+        <p class="soon">[[Un reto a su medida y una explicación visual de lo que no entendió.||A challenge at her level and a visual explanation of what she missed.]] <small>[[En camino||On its way]]</small></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="each" id="cada-uno"><div class="wrap">
+  <h2>[[La misma pregunta,<br>tres conversaciones <em>distintas</em>||The same question,<br>three <em>different</em> conversations]]</h2>
+  <p class="lead">[[Personalizar es levantar a cada persona desde donde está: apoyo para quien se quedó, un reto mayor para quien va adelante. Aquí, tres respuestas a «¿Por qué cayó Roma?».||To personalize is to lift each person from where they are: support for those behind, a bigger challenge for those ahead. Here, three answers to «Why did Rome fall?».]]</p>
+  <div class="talk">
+    <div class="talk__tabs" role="tablist" aria-label="[[Estudiantes||Students]]">
+      <button role="tab" id="t0" aria-controls="p0" aria-selected="true"><b>Sofía L.</b><span class="p">[[Parcialmente||Partially]]</span></button>
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1"><b>Daniel R.</b><span class="s">[[Satisfactorio||Satisfactory]]</span></button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><b>Juliana P.</b><span class="ss">[[Sobresaliente||Outstanding]]</span></button>
+    </div>
+    <div class="talk__p" role="tabpanel" id="p0" aria-labelledby="t0"><div class="ans"><span class="k">[[Escribió||Wrote]]</span><p class="hand">[[La crisis económica: el ejército costaba demasiado y subieron los impuestos.||The economic crisis: the army cost too much and taxes went up.]]</p></div><div class="fb"><span class="k">[[Comentario propuesto||Proposed comment]]</span><p>[[Explicaste bien una causa. Ahora sostenla: busca en la lectura 2 un dato sobre los impuestos y úsalo como prueba.||You explained one cause well. Now back it up: find a fact about taxes in reading 2 and use it as evidence.]]</p></div></div>
+    <div class="talk__p" role="tabpanel" id="p1" aria-labelledby="t1" hidden><div class="ans"><span class="k">[[Escribió||Wrote]]</span><p class="hand">[[Según la lectura 2, los impuestos se triplicaron. Además hubo invasiones.||According to reading 2, taxes tripled. There were also invasions.]]</p></div><div class="fb"><span class="k">[[Comentario propuesto||Proposed comment]]</span><p>[[Ya usas una fuente. Falta conectarla: ¿por qué unos impuestos más altos debilitaron al imperio? Explica ese paso.||You already use a source. Now connect it: why did higher taxes weaken the empire? Explain that step.]]</p></div></div>
+    <div class="talk__p" role="tabpanel" id="p2" aria-labelledby="t2" hidden><div class="ans"><span class="k">[[Escribió||Wrote]]</span><p class="hand">[[Según la lectura 2, los impuestos se triplicaron y muchos campesinos dejaron sus tierras; con menos cosechas, no había con qué pagar al ejército.||According to reading 2, taxes tripled and many farmers left their land; with smaller harvests, there was nothing to pay the army with.]]</p></div><div class="fb"><span class="k">[[Comentario propuesto||Proposed comment]]</span><p>[[Tu argumento está completo: causa, fuente y consecuencia. Un reto: la lectura 4 dice que la caída fue más lenta de lo que parece. ¿Cómo le responderías?||Your argument is complete: cause, source, and consequence. A challenge: reading 4 says the fall was slower than it looks. How would you answer it?]]</p></div></div>
+  </div>
+</div></section>
+
+<section class="dash" id="clase"><div class="wrap">
+  <div class="dash__t">
+    <h2>[[Tu clase,<br>de un <em>vistazo</em>||Your class,<br>at a <em>glance</em>]]</h2>
+    <p class="lead">[[Cada tarea calificada alimenta una imagen de la clase entera: qué se domina, qué está costando, quién va adelante y a quién conviene mirar primero. Sin armar tablas.||Every graded assignment feeds a picture of the whole class: what is mastered, what is hard, who is ahead and whom to look at first. No spreadsheets to build.]]</p>
+  </div>
+  <div class="dash__grid">
+    <article class="tile tile--map">
+      <p class="k">[[Mapa de la clase · Tarea 3 · 24 estudiantes||Class map · Assignment 3 · 24 students]]</p>
+      <h3>[[Dónde se atasca la clase||Where the class gets stuck]]</h3>
+      <div class="hm" id="hm" data-rows="[[Identifica causas|Explica cómo influyen|Usa fuentes como evidencia||Identifies causes|Explains how they mattered|Uses sources as evidence]]"></div>
+      <p class="legend2"><span><i class="ss"></i>[[Sobresaliente||Outstanding]]</span><span><i class="s"></i>[[Satisfactorio||Satisfactory]]</span><span><i class="p"></i>[[Parcialmente||Partially]]</span></p>
+    </article>
+    <article class="tile tile--rhythm">
+      <p class="k">[[Ritmo||Pace]]</p>
+      <h3>[[Quién va adelante y quién se está quedando||Who is ahead and who is falling behind]]</h3>
+      <div class="lane"><span>[[Adelante||Ahead]] <b>8</b></span><div><i class="ss" style="--i:0" title="Juliana P.">JP</i><i class="ss" style="--i:1" title="Laura S.">LS</i><i class="ss" style="--i:2" title="Wei L.">WL</i><i class="ss" style="--i:3" title="Daniel R.">DR</i><i class="ss" style="--i:4" title="Clara T.">CT</i><i class="ss" style="--i:5" title="Ana M.">AM</i><i class="ss" style="--i:6" title="Mateo G.">MG</i><i class="ss" style="--i:7" title="Valentina R.">VR</i></div></div>
+      <div class="lane"><span>[[Al ritmo||On pace]] <b>11</b></span><div><i class="s" style="--i:0" title="Nicol S.">NS</i><i class="s" style="--i:1" title="Lucas F.">LF</i><i class="s" style="--i:2" title="Isabel C.">IC</i><i class="s" style="--i:3" title="Diego A.">DA</i><i class="s" style="--i:4" title="Martina Q.">MQ</i><i class="s" style="--i:5" title="Samuel B.">SB</i><i class="s" style="--i:6" title="Elena V.">EV</i><i class="s" style="--i:7" title="Tomás R.">TR</i><i class="s" style="--i:8" title="Andrés K.">AK</i><i class="s" style="--i:9" title="Paula N.">PN</i><i class="s" style="--i:10" title="Iván D.">ID</i></div></div>
+      <div class="lane lane--slow"><span>[[Se está quedando||Falling behind]] <b>5</b></span><div><i class="p" style="--i:0" title="Sofía L.">SL</i><i class="p" style="--i:1" title="Philip O.">PO</i><i class="p" style="--i:2" title="Sara S.">SS</i><i class="p" style="--i:3" title="Omar H.">OH</i><i class="p" style="--i:4" title="Camila J.">CJ</i></div></div>
+      <p class="lift">[[Para levantar esta franja: <b>Usa fuentes como evidencia</b>||To lift this band: <b>Uses sources as evidence</b>]]</p>
+    </article>
+    <article class="tile tile--trend">
+      <p class="k">[[De una tarea a la otra||From one assignment to the next]]</p>
+      <h3>[[Usa fuentes como evidencia||Uses sources as evidence]]</h3>
+      <p class="big"><span class="up">+25</span> [[puntos desde la tarea 2||points since assignment 2]]</p>
+      <div class="trend"><svg viewBox="0 0 320 130" preserveAspectRatio="none" aria-hidden="true"><path class="grid" d="M0 20H320M0 65H320M0 110H320"/><path class="l2" d="M6 32 L160 26 L314 24"/><path class="l1" d="M6 98 L160 86 L314 56"/></svg><i class="dotp" style="left:1.88%;top:75.38%"></i><i class="dotp" style="left:50.00%;top:66.15%"></i><i class="dotp end" style="left:98.12%;top:43.08%"></i><b class="tv" style="left:98.12%;top:43.08%">54 %</b><b class="tv tv--m" style="left:50%;top:66.15%">29 %</b></div>
+      <p class="axis"><span>[[Tarea 1||Assignment 1]]</span><span>[[Tarea 2||Assignment 2]]</span><span>[[Tarea 3||Assignment 3]]</span></p>
+      <p class="legend2"><span><i class="l1c"></i>[[Usa fuentes||Uses sources]]</span><span><i class="l2c"></i>[[Identifica causas||Identifies causes]]</span></p>
+    </article>
+    <article class="tile tile--find">
+      <p class="k">[[Hallazgo||Finding]]</p>
+      <p class="big"><b>11</b> [[de 24||of 24]]</p>
+      <h3>[[todavía no usan una fuente para sostener su idea||still do not use a source to back their idea]]</h3>
+      <div class="row24" aria-hidden="true"><i class="p" style="--i:0"></i><i class="p" style="--i:1"></i><i class="p" style="--i:2"></i><i class="p" style="--i:3"></i><i class="p" style="--i:4"></i><i class="p" style="--i:5"></i><i class="p" style="--i:6"></i><i class="p" style="--i:7"></i><i class="p" style="--i:8"></i><i class="p" style="--i:9"></i><i class="p" style="--i:10"></i><i class="s" style="--i:11"></i><i class="s" style="--i:12"></i><i class="s" style="--i:13"></i><i class="s" style="--i:14"></i><i class="s" style="--i:15"></i><i class="s" style="--i:16"></i><i class="s" style="--i:17"></i><i class="s" style="--i:18"></i><i class="s" style="--i:19"></i><i class="s" style="--i:20"></i><i class="s" style="--i:21"></i><i class="s" style="--i:22"></i><i class="s" style="--i:23"></i></div>
+      <div class="action"><span class="k">[[Edutecnik propone||Edutecnik proposes]]</span><p>[[Abrir el jueves con 15 minutos de «cómo usar una fuente», y sentar a cada uno junto a alguien que ya lo hace.||Open Thursday with 15 minutes on “how to use a source”, and seat each of them next to someone who already does it.]]</p><p class="btns"><span>[[Aprobar||Approve]]</span><span>[[Cambiar||Change]]</span></p></div>
+    </article>
+  </div>
+  <p class="dash__soon">[[Reportes para directores de programa: cómo avanza cada curso, con evidencia.||Reports for program directors: how each course is progressing, with evidence.]] <small>[[En camino||On its way]]</small></p>
+</div></section>
+
+<section class="grade wrap" id="calificar">
+  <div class="grade__t">
+    <h2>[[Tú pones la <em data-m="double ink">vara</em>||You set the <em data-m="double ink">bar</em>]]</h2>
+    <p class="lead">[[Calificas cinco trabajos como siempre lo haces. Edutecnik aprende de esas decisiones y propone una valoración para los demás.||You grade five papers the way you always do. Edutecnik learns from those decisions and proposes a grade for the rest.]]</p>
+    <p>[[Cuando duda, te lo dice y te muestra por qué. Ninguna nota cuenta hasta que tú la guardas.||When it is unsure, it says so and shows you why. No grade counts until you save it.]]</p>
+  </div>
+  <div class="gt" aria-hidden="true">
+    <p class="gt__c">[[Criterio: <b>Argumenta con evidencia</b>||Criterion: <b>Argues with evidence</b>]]</p>
+    <p class="gt__g ink">[[1 · Calificas tú||1 · You grade]]</p>
+    <ul class="mine"><li style="--d:0"><span>Ana M.</span><i>[[Satisfactorio||Satisfactory]]</i></li><li style="--d:1"><span>Daniel R.</span><i>[[Satisfactorio||Satisfactory]]</i></li><li style="--d:2"><span>Juliana P.</span><i>[[Sobresaliente||Outstanding]]</i></li><li style="--d:3"><span>Philip O.</span><i>[[Parcialmente||Partially]]</i></li><li style="--d:4"><span>Wei L.</span><i>[[Sobresaliente||Outstanding]]</i></li></ul>
+    <p class="gt__g">[[2 · Edutecnik propone el resto. Donde duda, te pregunta||2 · Edutecnik proposes the rest. Where unsure, it asks you]]</p>
+    <ul><li style="--d:6"><span>Nicol S.</span><i>[[Satisfactorio||Satisfactory]]</i></li><li style="--d:7"><span>Omar H.</span><i class="doubt">[[¿Satisfactorio o Parcialmente?||Satisfactory or Partially?]]<small>[[Usa una fuente, pero no la explica||Uses a source but does not explain it]]</small></i><span class="note note--grade">[[Parcialmente: le falta explicarla||Partially: needs to explain it]]</span></li><li style="--d:8"><span>Clara T.</span><i>[[Sobresaliente||Outstanding]]</i></li><li style="--d:9"><span>Sara S.</span><i>[[Parcialmente||Partially]]</i></li></ul>
+  </div>
+</section>
+
+<section class="trust wrap" id="confianza">
+  <h2>[[Edutecnik propone.<br>El profesor <em class="u">decide<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5 C 40 5.5, 110 4.2, 197 6.8"/></svg></em>.||Edutecnik proposes.<br>The teacher <em class="u">decides<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9.5 C 40 5.5, 110 4.2, 197 6.8"/></svg></em>.]]</h2>
+  <dl>
+    <div><dt>[[Nada sale solo||Nothing goes out by itself]]</dt><dd>[[Ningún comentario ni nota llega a un estudiante sin que tú lo apruebes.||No comment or grade reaches a student without your approval.]]</dd></div>
+    <div><dt>[[Tu criterio||Your criteria]]</dt><dd>[[Se trabaja con tu rúbrica, tu material y tu manera de calificar.||The work follows your rubric, your material, and your way of grading.]]</dd></div>
+    <div><dt>[[Siempre con evidencia||Always with evidence]]</dt><dd>[[Cada propuesta muestra en qué parte del trabajo se apoya, para que puedas comprobarla.||Each proposal shows which part of the work it rests on, so you can check it.]]</dd></div>
+    <div><dt>[[Toda la clase de una vez||The whole class at once]]</dt><dd>[[Subes los trabajos de toda la clase, escaneados o en foto, y tú confirmas de quién es cada uno.||You upload the whole class's work, scanned or photographed, and you confirm whose each one is.]]</dd></div>
+    <div><dt>[[Claridad||Plain dealing]]</dt><dd>[[Edutecnik usa inteligencia artificial para leer y proponer. Puede equivocarse; por eso la última palabra es tuya.||Edutecnik uses artificial intelligence to read and propose. It can be wrong, which is why the last word is yours.]]</dd></div>
+  </dl>
+</section>
+
+<section class="start" id="contacto"><div class="wrap start__in">
+  <div>
+    <h2>[[Empieza con<br>un curso <em>real</em>||Start with<br>a <em>real</em> course]]</h2>
+    <p class="lead">[[Basta con el programa de tu curso y un correo institucional. No necesitas conectar ninguna plataforma.||All you need is your syllabus and an institutional email. There is no platform to connect.]]</p>
+    <div class="ctas"><a class="btn" href="https://app.edutecnik.com/auth?lang=[[es||en]]">[[Probar gratis con tu curso||Try it free with your course]]</a><a class="mail" href="mailto:acceso@edutecnik.com?subject=Edutecnik%20-%20[[institución||institution]]">[[¿Eres una institución? Hablemos||Are you an institution? Let's talk]]</a></div>
+    <p class="fine">[[Entras con tu correo o tu cuenta de Google. La prueba gratis alcanza más o menos para una tarea de tu curso; si quieres más, lo pides desde la misma app.||Sign in with your email or Google account. The free trial covers roughly one assignment for your class; if you want more, ask from inside the app.]]</p>
+  </div>
+  <ul>
+    <li><b>[[Profesores||Instructors]]</b>[[Conocer a cada estudiante y preparar la clase que necesita.||Know each student and prepare the class they need.]]</li>
+    <li><b>[[Directores de programa||Program directors]]</b>[[Conversar sobre lo que se está aprendiendo, con evidencia. Escríbenos para explorarlo.||Talk about what is being learned, with evidence. Write to us to explore it.]]</li>
+    <li><b>Canvas <small>[[En camino||On its way]]</small></b>[[Usar Edutecnik desde la plataforma de tu universidad.||Use Edutecnik from your university's platform.]]</li>
+  </ul>
+</div></section>
+</main>
+<footer class="wrap footer"><a class="brand" href="#top"><img src="/assets/edutecnik-mark.png" alt="">Edutecnik</a><span>© 2026 Edutecnik. [[Los datos de esta página son ejemplos.||The data on this page is illustrative.]]</span></footer>
+<script src="/main.js?v=31" defer></script>
+</body>
+</html>
