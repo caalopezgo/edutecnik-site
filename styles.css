@@ -298,3 +298,9 @@ em[data-m~=hl]{background:linear-gradient(rgba(184,234,224,.8),rgba(184,234,224,
 .note--alt{font-size:22px;text-align:right}
 .soon{font-size:14px;color:var(--ink6);border:1px dashed #b9bbc6;border-radius:6px;padding:10px 12px}.soon small{margin-left:4px}
 @media(max-width:900px){.alt__t{grid-template-columns:1fr;gap:18px}.alt__cols{grid-template-columns:1fr}.alt__c{border-left:0;border-top:1px solid var(--line);padding:24px 0 12px}.alt__c:first-child{border-top:0}}
+/* The idea, on a strong band: words light up in white as they are read. */
+.idea{--bg:#0d74ce;padding-block:clamp(130px,17vw,230px)}
+.idea__t{color:#fff;font-size:clamp(30px,4.2vw,56px)}
+.idea__t span{transition:color .45s,filter .45s,opacity .45s}
+.js .idea__t span{color:rgba(255,255,255,.22);filter:blur(1.5px)}
+.js .idea__t span.lit{color:#fff;filter:none}
