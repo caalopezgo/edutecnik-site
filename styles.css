@@ -24,11 +24,12 @@ small{font:500 12px 'Inter Tight',sans-serif;color:var(--ink6);border:1px dashed
 .btn--sm{min-height:38px;padding:0 14px;font-size:14px}
 .btn--quiet{background:#fff;color:var(--ink);border:1px solid var(--line)}.btn--quiet:hover{background:var(--soft);border-color:#b9bbc6}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
-.header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid transparent;transition:border-color .2s}
+.header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.78);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s,transform .35s var(--ease)}
+.header.hide{transform:translateY(-100%)}
 .header.on{border-color:var(--line)}
 .header__in{display:flex;align-items:center;height:68px;gap:36px}
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.01em}.brand img{height:26px}
-.nav{display:flex;gap:26px;font-size:15px;color:var(--ink6)}.nav a:hover{color:var(--ink)}
+.nav{display:flex;gap:26px;font-size:15px;color:var(--ink6)}.nav a{position:relative;transition:color .2s}.nav a:hover,.nav a.here{color:var(--ink)}.nav a:after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--ai);transform:scaleX(0);transition:transform .3s var(--ease)}.nav a.here:after{transform:none}
 .header__end{margin-left:auto;display:flex;align-items:center;gap:18px}
 .lang{position:relative}.lang__b{display:grid;place-items:center;width:38px;height:38px;border:0;background:none;border-radius:6px;color:var(--ink6);cursor:pointer}.lang__b:hover,.lang__b[aria-expanded=true]{background:var(--s3);color:var(--ink)}.lang__b svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.4}.lang__m{position:absolute;right:0;top:calc(100% + 6px);min-width:150px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 30px -12px rgba(28,32,36,.25);padding:4px;z-index:30}.lang__m a{display:flex;justify-content:space-between;gap:12px;padding:9px 12px;border-radius:5px;font-size:14px;color:var(--ink)}.lang__m a:hover{background:var(--soft)}.lang__m a[aria-current]{font-weight:600}.lang__m a[aria-current]:after{content:"✓";color:var(--act)}
 /* hero */

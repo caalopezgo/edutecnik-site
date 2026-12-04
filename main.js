@@ -116,8 +116,15 @@
   idea.innerHTML = idea.textContent.split(' ').map(function (w) { return '<span>' + w + '</span>'; }).join(' ');
   var words = $('span', idea), cycle = document.querySelector('.cycle'), thread = document.getElementById('thread');
   var header = document.getElementById('header');
+  var lastY = scrollY;
   function onScroll() {
     header.classList.toggle('on', scrollY > 4);
+    /* The bar steps aside while reading down and comes back as soon as the reader scrolls up. */
+    var dy = scrollY - lastY;
+    if (Math.abs(dy) > 6) {
+      header.classList.toggle('hide', dy > 0 && scrollY > 140 && document.querySelector('.lang__m').hidden);
+      lastY = scrollY;
+    }
     var r = idea.getBoundingClientRect(), vh = innerHeight;
     var f = reduced ? 1 : (vh * 0.85 - r.top) / (r.height + vh * 0.3);
     words.forEach(function (w, i) { w.classList.toggle('lit', i / words.length < f); });
@@ -235,6 +242,17 @@
       return '<i class="' + c + '" style="--i:' + (r * 24 + i) + '"></i>';
     }).join('') + '</div></div>';
   }).join('');
+
+  /* The bar shows which part of the page is being read. */
+  var navLinks = $('.nav a'), byId = {};
+  navLinks.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var here = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      navLinks.forEach(function (a) { a.classList.toggle('here', a === byId[e.target.id]); });
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  $('main > section[id]').forEach(function (sec) { here.observe(sec); });
 
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
