@@ -243,6 +243,28 @@
     }).join('') + '</div></div>';
   }).join('');
 
+  /* Links inside the page glide there: a soft start, a soft landing, about a second whatever the
+     distance, with the section resting at the top of the screen. */
+  $('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var id = a.getAttribute('href'), el = id.length > 1 ? document.querySelector(id) : null;
+      if (!el && id !== '#top') return;
+      e.preventDefault();
+      var from = scrollY, top = id === '#top' ? 0 : el.getBoundingClientRect().top + scrollY;
+      /* Going down the bar steps aside, so the section can sit at the very top; going up it stays. */
+      var to = top > from ? top : Math.max(0, top - 68);
+      var dist = to - from, dur = reduced ? 0 : Math.min(1300, 650 + Math.abs(dist) * 0.06), t0 = performance.now();
+      document.documentElement.style.scrollBehavior = 'auto';
+      (function glide(now) {
+        var f = dur ? Math.min(1, (now - t0) / dur) : 1;
+        var k = f < 0.5 ? 4 * f * f * f : 1 - Math.pow(-2 * f + 2, 3) / 2;
+        scrollTo(0, from + dist * k);
+        if (f < 1) requestAnimationFrame(glide);
+        else { document.documentElement.style.scrollBehavior = ''; history.pushState(null, '', id); }
+      })(t0);
+    });
+  });
+
   /* The bar shows which part of the page is being read. */
   var navLinks = $('.nav a'), byId = {};
   navLinks.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
