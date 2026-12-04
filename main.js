@@ -128,8 +128,8 @@
     var r = idea.getBoundingClientRect(), vh = innerHeight;
     var f = reduced ? 1 : (vh * 0.85 - r.top) / (r.height + vh * 0.3);
     words.forEach(function (w, i) { w.classList.toggle('lit', i / words.length < f); });
-    var c = cycle.getBoundingClientRect();
-    thread.style.transform = 'scaleY(' + Math.max(0, Math.min(1, (vh * 0.6 - c.top - 210) / (c.height - 340))) + ')';
+    var c = thread.parentNode.getBoundingClientRect();
+    thread.style.transform = 'scaleY(' + Math.max(0, Math.min(1, (vh * 0.6 - c.top) / c.height)) + ')';
   }
   addEventListener('scroll', onScroll, { passive: true });
   addEventListener('resize', onScroll);
