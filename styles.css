@@ -306,3 +306,6 @@ em[data-m~=hl]{background:linear-gradient(rgba(184,234,224,.8),rgba(184,234,224,
 .js .idea__t span.lit{color:#fff;filter:none}
 .cycle{padding-top:clamp(90px,12vw,150px)}
 .thread{top:calc(clamp(90px,12vw,150px) + 230px)}
+.signin{font-size:14px;color:var(--ink7);padding:8px 6px}.signin:hover{color:var(--ink)}
+.fine{margin-top:14px;font-size:14px;max-width:34em;color:#e3dcff}.fine a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:560px){.header__end{gap:2px}.header__end .btn--sm{padding:0 10px;font-size:13px}.signin{padding:8px 6px;font-size:13px}.lang__b{width:34px}}
