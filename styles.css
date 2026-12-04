@@ -277,3 +277,24 @@ em[data-m~=hl]{background:linear-gradient(rgba(184,234,224,.8),rgba(184,234,224,
 .dash{background:#008573;color:#fff}.dash h2{color:#fff}.dash .lead{color:#d6f5ee}
 .dash .tile{border-color:transparent;box-shadow:0 24px 48px -30px rgba(0,40,30,.6)}
 .dash__soon{color:#d6f5ee}.dash__soon small{color:#d6f5ee;border-color:rgba(255,255,255,.45)}
+/* Three heights: the class, a group, each student. */
+.alt{padding-block:clamp(90px,12vw,150px)}
+.alt__t{display:grid;grid-template-columns:auto minmax(0,30em);gap:clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+.alt__cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.alt__c{padding:28px clamp(18px,2.6vw,36px) 8px;border-left:1px solid var(--line);opacity:0;transform:translateY(16px);transition:opacity .7s,transform .8s var(--ease)}
+.alt__c:first-child{border-left:0;padding-left:0}.alt__c:last-child{padding-right:0}
+.alt__cols.in .alt__c{opacity:1;transform:none}.alt__cols.in .alt__c:nth-child(2){transition-delay:.15s}.alt__cols.in .alt__c:nth-child(3){transition-delay:.3s}
+.alt__n{font:400 40px/1 var(--serif);color:var(--ai)}
+.alt__c h3{font:400 clamp(26px,2.4vw,32px)/1.1 var(--serif);letter-spacing:-.015em;margin-top:14px}
+.alt__q{color:var(--ink6);margin-top:4px}
+.alt__viz{margin-top:24px;display:grid;gap:14px;font-size:15px}
+.dots24{display:grid;grid-template-columns:repeat(12,1fr);gap:5px;max-width:260px}.dots24 i{aspect-ratio:1;border-radius:50%;background:var(--lv)}
+.dots24 i:not(.p){opacity:.25}
+.alt__say{border-left:2px solid var(--ai-l);padding-left:14px}.alt__say .k{color:var(--ai);font-weight:600}
+.alt__grp .k,.alt__row .k{margin-bottom:6px}.alt__row .k{margin-bottom:2px}
+.alt__grp .tag{background:var(--s3)}.alt__grp .tag.p{background:var(--p-s);color:var(--p-t)}.alt__grp .tag.ss{background:var(--ss-s);color:var(--ss-t)}
+.alt__who{display:flex;justify-content:space-between;align-items:center;gap:10px}.alt__who b{font-weight:600}
+.path{display:flex;gap:4px}.path i{font:600 11px 'Inter Tight',sans-serif;font-style:normal;padding:3px 7px;border-radius:4px;background:var(--lv);color:#fff}
+.note--alt{font-size:22px;text-align:right}
+.soon{font-size:14px;color:var(--ink6);border:1px dashed #b9bbc6;border-radius:6px;padding:10px 12px}.soon small{margin-left:4px}
+@media(max-width:900px){.alt__t{grid-template-columns:1fr;gap:18px}.alt__cols{grid-template-columns:1fr}.alt__c{border-left:0;border-top:1px solid var(--line);padding:24px 0 12px}.alt__c:first-child{border-top:0}}
